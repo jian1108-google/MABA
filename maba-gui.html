@@ -1,0 +1,906 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MABA - Multi-Agent Builder App</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            color: #333;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+            color: white;
+        }
+
+        .header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+
+        .tabs {
+            display: flex;
+            background: white;
+            border-radius: 10px 10px 0 0;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            overflow-x: auto;
+        }
+
+        .tab {
+            padding: 15px 25px;
+            cursor: pointer;
+            border: none;
+            background: transparent;
+            font-size: 1rem;
+            font-weight: 500;
+            color: #666;
+            transition: all 0.3s ease;
+            white-space: nowrap;
+        }
+
+        .tab:hover {
+            background: #f8f9fa;
+            color: #333;
+        }
+
+        .tab.active {
+            background: #667eea;
+            color: white;
+            border-radius: 10px 10px 0 0;
+        }
+
+        .tab-content {
+            background: white;
+            border-radius: 0 0 10px 10px;
+            padding: 30px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            min-height: 600px;
+        }
+
+        .tab-panel {
+            display: none;
+        }
+
+        .tab-panel.active {
+            display: block;
+        }
+
+        .section {
+            margin-bottom: 30px;
+            padding: 20px;
+            border: 1px solid #e9ecef;
+            border-radius: 8px;
+            background: #f8f9fa;
+        }
+
+        .section h3 {
+            color: #495057;
+            margin-bottom: 15px;
+            font-size: 1.3rem;
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: 500;
+            color: #495057;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ced4da;
+            border-radius: 5px;
+            font-size: 1rem;
+            transition: border-color 0.3s ease;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: #667eea;
+            box-shadow: 0 0 0 2px rgba(102, 126, 234, 0.25);
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 100px;
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+        }
+
+        .btn {
+            background: #667eea;
+            color: white;
+            border: none;
+            padding: 12px 24px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1rem;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            margin-right: 10px;
+            margin-bottom: 10px;
+        }
+
+        .btn:hover {
+            background: #5a6fd8;
+            transform: translateY(-1px);
+        }
+
+        .btn:active {
+            transform: translateY(0);
+        }
+
+        .btn-secondary {
+            background: #6c757d;
+        }
+
+        .btn-secondary:hover {
+            background: #5a6268;
+        }
+
+        .btn-success {
+            background: #28a745;
+        }
+
+        .btn-success:hover {
+            background: #218838;
+        }
+
+        .response {
+            margin-top: 20px;
+            padding: 15px;
+            border-radius: 5px;
+            font-family: 'Courier New', monospace;
+            font-size: 0.9rem;
+            white-space: pre-wrap;
+            max-height: 400px;
+            overflow-y: auto;
+        }
+
+        .response.success {
+            background: #d4edda;
+            border: 1px solid #c3e6cb;
+            color: #155724;
+        }
+
+        .response.error {
+            background: #f8d7da;
+            border: 1px solid #f5c6cb;
+            color: #721c24;
+        }
+
+        .response.info {
+            background: #d1ecf1;
+            border: 1px solid #bee5eb;
+            color: #0c5460;
+        }
+
+        .loading {
+            display: none;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .spinner {
+            border: 4px solid #f3f3f3;
+            border-top: 4px solid #667eea;
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            animation: spin 1s linear infinite;
+            margin: 0 auto 10px;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        .file-upload {
+            position: relative;
+            display: inline-block;
+            cursor: pointer;
+            background: #667eea;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 5px;
+            transition: background 0.3s ease;
+        }
+
+        .file-upload:hover {
+            background: #5a6fd8;
+        }
+
+        .file-upload input[type="file"] {
+            position: absolute;
+            left: -9999px;
+        }
+
+        .file-list {
+            margin-top: 10px;
+            padding: 10px;
+            background: #e9ecef;
+            border-radius: 5px;
+            font-size: 0.9rem;
+        }
+
+        .status-indicator {
+            display: inline-block;
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            margin-right: 8px;
+        }
+
+        .status-online {
+            background: #28a745;
+        }
+
+        .status-offline {
+            background: #dc3545;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            border: 1px solid #e9ecef;
+            border-radius: 8px;
+            padding: 20px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        .card h4 {
+            color: #495057;
+            margin-bottom: 15px;
+            font-size: 1.2rem;
+        }
+
+        .metric {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 0;
+            border-bottom: 1px solid #e9ecef;
+        }
+
+        .metric:last-child {
+            border-bottom: none;
+        }
+
+        .metric-label {
+            font-weight: 500;
+            color: #6c757d;
+        }
+
+        .metric-value {
+            font-weight: 600;
+            color: #495057;
+        }
+
+        @media (max-width: 768px) {
+            .form-row {
+                grid-template-columns: 1fr;
+            }
+            
+            .tabs {
+                flex-direction: column;
+            }
+            
+            .tab {
+                border-radius: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🏗️ MABA - Multi-Agent Builder App</h1>
+            <p>Comprehensive Construction Management Platform with AI-Powered Agents</p>
+            <div style="margin-top: 15px;">
+                <span class="status-indicator" id="serverStatus"></span>
+                <span id="serverStatusText">Checking server status...</span>
+            </div>
+        </div>
+
+        <div class="tabs">
+            <button class="tab active" onclick="showTab('dashboard')">📊 Dashboard</button>
+            <button class="tab" onclick="showTab('contractors')">👷 Contractors</button>
+            <button class="tab" onclick="showTab('materials')">🏗️ Materials</button>
+            <button class="tab" onclick="showTab('help')">❓ Help & Q&A</button>
+            <button class="tab" onclick="showTab('guidance')">📚 Construction Guidance</button>
+            <button class="tab" onclick="showTab('regulatory')">🏛️ Regulatory</button>
+        </div>
+
+        <div class="tab-content">
+            <!-- Dashboard Tab -->
+            <div id="dashboard" class="tab-panel active">
+                <div class="section">
+                    <h3>📊 System Overview</h3>
+                    <div class="grid">
+                        <div class="card">
+                            <h4>Server Status</h4>
+                            <div class="metric">
+                                <span class="metric-label">Status</span>
+                                <span class="metric-value" id="serverStatusValue">Checking...</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-label">Version</span>
+                                <span class="metric-value" id="serverVersion">-</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-label">Agents</span>
+                                <span class="metric-value" id="agentCount">-</span>
+                            </div>
+                        </div>
+                        <div class="card">
+                            <h4>Quick Actions</h4>
+                            <button class="btn" onclick="testAllAgents()">🧪 Test All Agents</button>
+                            <button class="btn btn-secondary" onclick="checkHealth()">❤️ Health Check</button>
+                            <button class="btn btn-success" onclick="loadDashboardData()">📈 Load Dashboard Data</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="section">
+                    <h3>📈 Dashboard Data</h3>
+                    <button class="btn" onclick="loadDashboardData()">Load Dashboard Overview</button>
+                    <button class="btn btn-secondary" onclick="loadProjectTimeline()">Load Project Timeline</button>
+                    <button class="btn btn-secondary" onclick="loadRiskAssessment()">Load Risk Assessment</button>
+                    <button class="btn btn-secondary" onclick="loadBudgetSummary()">Load Budget Summary</button>
+                    <div id="dashboardResponse" class="response" style="display: none;"></div>
+                </div>
+            </div>
+
+            <!-- Contractors Tab -->
+            <div id="contractors" class="tab-panel">
+                <div class="section">
+                    <h3>🔍 Search Licensed Contractors</h3>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="contractorState">State</label>
+                            <select id="contractorState">
+                                <option value="New Jersey">New Jersey</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="contractorType">Contractor Type</label>
+                            <select id="contractorType">
+                                <option value="General Contractor">General Contractor</option>
+                                <option value="Electrical Contractor">Electrical Contractor</option>
+                                <option value="Plumbing Contractor">Plumbing Contractor</option>
+                                <option value="HVAC Contractor">HVAC Contractor</option>
+                                <option value="Roofing Contractor">Roofing Contractor</option>
+                                <option value="Home Improvement Contractor">Home Improvement Contractor</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="contractorLocation">Location</label>
+                            <input type="text" id="contractorLocation" placeholder="e.g., Newark, NJ">
+                        </div>
+                        <div class="form-group">
+                            <label for="contractorRadius">Radius (miles)</label>
+                            <input type="number" id="contractorRadius" value="25" min="1" max="100">
+                        </div>
+                    </div>
+                    <button class="btn" onclick="searchContractors()">🔍 Search Contractors</button>
+                    <button class="btn btn-secondary" onclick="getTopContractors()">🏆 Get Top Contractors</button>
+                    <button class="btn btn-secondary" onclick="getNJDatabaseInfo()">📋 NJ Database Info</button>
+                    <div id="contractorResponse" class="response" style="display: none;"></div>
+                </div>
+
+                <div class="section">
+                    <h3>🤖 AI Analysis</h3>
+                    <div class="form-group">
+                        <label for="contractorId">Contractor ID</label>
+                        <input type="text" id="contractorId" placeholder="e.g., nj_gc_001">
+                    </div>
+                    <button class="btn" onclick="analyzeContractor()">🧠 AI Analysis</button>
+                    <button class="btn btn-secondary" onclick="analyzeReviews()">📝 Analyze Reviews</button>
+                    <button class="btn btn-secondary" onclick="verifyLicense()">✅ Verify License</button>
+                    <div id="contractorAnalysisResponse" class="response" style="display: none;"></div>
+                </div>
+            </div>
+
+            <!-- Materials Tab -->
+            <div id="materials" class="tab-panel">
+                <div class="section">
+                    <h3>🔍 Search Materials</h3>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="materialCategory">Category</label>
+                            <select id="materialCategory">
+                                <option value="">All Categories</option>
+                                <option value="lumber">Lumber</option>
+                                <option value="concrete">Concrete</option>
+                                <option value="electrical">Electrical</option>
+                                <option value="plumbing">Plumbing</option>
+                                <option value="hvac">HVAC</option>
+                                <option value="insulation">Insulation</option>
+                                <option value="drywall">Drywall</option>
+                                <option value="flooring">Flooring</option>
+                                <option value="roofing">Roofing</option>
+                                <option value="paint">Paint</option>
+                                <option value="hardware">Hardware</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="materialLocation">Location</label>
+                            <input type="text" id="materialLocation" placeholder="e.g., Newark, NJ">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="materialKeywords">Keywords (comma separated)</label>
+                        <input type="text" id="materialKeywords" placeholder="e.g., 2x4, construction, framing">
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="materialMinPrice">Min Price ($)</label>
+                            <input type="number" id="materialMinPrice" placeholder="0">
+                        </div>
+                        <div class="form-group">
+                            <label for="materialMaxPrice">Max Price ($)</label>
+                            <input type="number" id="materialMaxPrice" placeholder="1000">
+                        </div>
+                    </div>
+                    <button class="btn" onclick="searchMaterials()">🔍 Search Materials</button>
+                    <button class="btn btn-secondary" onclick="getMaterialRecommendations()">💡 Get Recommendations</button>
+                    <button class="btn btn-secondary" onclick="getSuppliers()">🏪 Get Suppliers</button>
+                    <div id="materialResponse" class="response" style="display: none;"></div>
+                </div>
+
+                <div class="section">
+                    <h3>💰 Price Comparison</h3>
+                    <div class="form-group">
+                        <label for="compareMaterials">Material IDs (comma separated)</label>
+                        <input type="text" id="compareMaterials" placeholder="e.g., lumber_2x4_001, concrete_mix_001">
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="compareLocation">Location</label>
+                            <input type="text" id="compareLocation" placeholder="e.g., Newark, NJ">
+                        </div>
+                        <div class="form-group">
+                            <label for="compareQuantity">Quantity</label>
+                            <input type="number" id="compareQuantity" value="1" min="1">
+                        </div>
+                    </div>
+                    <button class="btn" onclick="comparePrices()">💰 Compare Prices</button>
+                    <button class="btn btn-secondary" onclick="optimizeCosts()">🎯 Optimize Costs</button>
+                    <div id="priceResponse" class="response" style="display: none;"></div>
+                </div>
+            </div>
+
+            <!-- Help Tab -->
+            <div id="help" class="tab-panel">
+                <div class="section">
+                    <h3>❓ Ask Construction Questions</h3>
+                    <div class="form-group">
+                        <label for="questionTitle">Question Title</label>
+                        <input type="text" id="questionTitle" placeholder="Brief title of your question">
+                    </div>
+                    <div class="form-group">
+                        <label for="questionDescription">Description</label>
+                        <textarea id="questionDescription" placeholder="Detailed description of your question or issue"></textarea>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="questionCategory">Category</label>
+                            <select id="questionCategory">
+                                <option value="general_construction">General Construction</option>
+                                <option value="electrical">Electrical</option>
+                                <option value="plumbing">Plumbing</option>
+                                <option value="hvac">HVAC</option>
+                                <option value="framing">Framing</option>
+                                <option value="insulation">Insulation</option>
+                                <option value="drywall">Drywall</option>
+                                <option value="flooring">Flooring</option>
+                                <option value="roofing">Roofing</option>
+                                <option value="painting">Painting</option>
+                                <option value="permits">Permits</option>
+                                <option value="safety">Safety</option>
+                                <option value="materials">Materials</option>
+                                <option value="tools">Tools</option>
+                                <option value="troubleshooting">Troubleshooting</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="questionPriority">Priority</label>
+                            <select id="questionPriority">
+                                <option value="low">Low</option>
+                                <option value="medium">Medium</option>
+                                <option value="high">High</option>
+                                <option value="urgent">Urgent</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="questionLocation">Location</label>
+                            <input type="text" id="questionLocation" placeholder="City, State">
+                        </div>
+                        <div class="form-group">
+                            <label for="questionProjectType">Project Type</label>
+                            <select id="questionProjectType">
+                                <option value="residential">Residential</option>
+                                <option value="commercial">Commercial</option>
+                                <option value="industrial">Industrial</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="questionImages">Upload Images (optional)</label>
+                        <div class="file-upload">
+                            <input type="file" id="questionImages" multiple accept="image/*">
+                            Choose Images
+                        </div>
+                        <div id="imageList" class="file-list" style="display: none;"></div>
+                    </div>
+                    <button class="btn" onclick="askQuestion()">❓ Ask Question</button>
+                    <button class="btn btn-secondary" onclick="askQuestionWithImages()">📸 Ask with Images</button>
+                    <button class="btn btn-secondary" onclick="getRecentQuestions()">📋 Recent Questions</button>
+                    <div id="helpResponse" class="response" style="display: none;"></div>
+                </div>
+
+                <div class="section">
+                    <h3>🔍 Find Experts</h3>
+                    <div class="form-group">
+                        <label for="expertQuestionId">Question ID</label>
+                        <input type="text" id="expertQuestionId" placeholder="Enter question ID">
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="expertType">Expert Type</label>
+                            <select id="expertType">
+                                <option value="all">All Experts</option>
+                                <option value="builder">Experienced Builders</option>
+                                <option value="contractor">Licensed Contractors</option>
+                                <option value="specialist">Specialists</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="expertLocation">Location</label>
+                            <input type="text" id="expertLocation" placeholder="e.g., Newark, NJ">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="expertMaxDistance">Max Distance (miles)</label>
+                        <input type="number" id="expertMaxDistance" value="50" min="1" max="200">
+                    </div>
+                    <button class="btn" onclick="findExperts()">🔍 Find Experts</button>
+                    <button class="btn btn-secondary" onclick="getExpertNetwork()">👥 Expert Network</button>
+                    <div id="expertResponse" class="response" style="display: none;"></div>
+                </div>
+            </div>
+
+            <!-- Construction Guidance Tab -->
+            <div id="guidance" class="tab-panel">
+                <div class="section">
+                    <h3>📚 Construction Phases</h3>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="guidanceHouseSize">House Size</label>
+                            <select id="guidanceHouseSize">
+                                <option value="small">Small</option>
+                                <option value="medium">Medium</option>
+                                <option value="large">Large</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="guidanceProjectType">Project Type</label>
+                            <select id="guidanceProjectType">
+                                <option value="residential">Residential</option>
+                                <option value="commercial">Commercial</option>
+                                <option value="industrial">Industrial</option>
+                            </select>
+                        </div>
+                    </div>
+                    <button class="btn" onclick="getConstructionPhases()">📋 Get Phases</button>
+                    <button class="btn btn-secondary" onclick="getCustomPlan()">🎯 Get Custom Plan</button>
+                    <div id="guidanceResponse" class="response" style="display: none;"></div>
+                </div>
+
+                <div class="section">
+                    <h3>🧮 Material Calculator</h3>
+                    <div class="form-group">
+                        <label for="calcMaterialType">Material Type</label>
+                        <select id="calcMaterialType">
+                            <option value="concrete">Concrete</option>
+                            <option value="lumber">Lumber</option>
+                            <option value="insulation">Insulation</option>
+                            <option value="drywall">Drywall</option>
+                            <option value="paint">Paint</option>
+                        </select>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="calcLength">Length (ft)</label>
+                            <input type="number" id="calcLength" placeholder="20" step="0.1">
+                        </div>
+                        <div class="form-group">
+                            <label for="calcWidth">Width (ft)</label>
+                            <input type="number" id="calcWidth" placeholder="30" step="0.1">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="calcDepth">Depth/Thickness (in)</label>
+                        <input type="number" id="calcDepth" placeholder="0.5" step="0.1">
+                    </div>
+                    <button class="btn" onclick="calculateMaterials()">🧮 Calculate Materials</button>
+                    <button class="btn btn-secondary" onclick="getToolRecommendations()">🔧 Tool Recommendations</button>
+                    <button class="btn btn-secondary" onclick="getSafetyProtocols()">🛡️ Safety Protocols</button>
+                    <div id="calcResponse" class="response" style="display: none;"></div>
+                </div>
+            </div>
+
+            <!-- Regulatory Tab -->
+            <div id="regulatory" class="tab-panel">
+                <div class="section">
+                    <h3>🏛️ Township Integration</h3>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="townshipName">Township Name</label>
+                            <input type="text" id="townshipName" placeholder="e.g., Newark">
+                        </div>
+                        <div class="form-group">
+                            <label for="townshipProjectType">Project Type</label>
+                            <select id="townshipProjectType">
+                                <option value="residential">Residential</option>
+                                <option value="commercial">Commercial</option>
+                                <option value="industrial">Industrial</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="townshipAddress">Project Address</label>
+                        <input type="text" id="townshipAddress" placeholder="123 Main St, Newark, NJ">
+                    </div>
+                    <button class="btn" onclick="getTownshipRequirements()">📋 Get Requirements</button>
+                    <button class="btn btn-secondary" onclick="requestTownshipDocuments()">📄 Request Documents</button>
+                    <button class="btn btn-secondary" onclick="getPermits()">📜 Get Permits</button>
+                    <div id="regulatoryResponse" class="response" style="display: none;"></div>
+                </div>
+
+                <div class="section">
+                    <h3>📜 Permit Management</h3>
+                    <div class="form-group">
+                        <label for="permitId">Permit ID</label>
+                        <input type="text" id="permitId" placeholder="e.g., permit_001">
+                    </div>
+                    <div class="form-group">
+                        <label for="permitTownship">Township</label>
+                        <input type="text" id="permitTownship" placeholder="e.g., Newark">
+                    </div>
+                    <button class="btn" onclick="submitPermit()">📤 Submit Permit</button>
+                    <button class="btn btn-secondary" onclick="scheduleInspection()">📅 Schedule Inspection</button>
+                    <button class="btn btn-secondary" onclick="checkPermitStatus()">✅ Check Status</button>
+                    <div id="permitResponse" class="response" style="display: none;"></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="loading" id="loading">
+            <div class="spinner"></div>
+            <div>Processing request...</div>
+        </div>
+    </div>
+
+    <script>
+        const API_BASE_URL = 'http://localhost:8001';
+        let currentQuestionId = null;
+
+        // Initialize the application
+        document.addEventListener('DOMContentLoaded', function() {
+            checkServerStatus();
+            setupFileUpload();
+        });
+
+        // Tab management
+        function showTab(tabName) {
+            document.querySelectorAll('.tab-panel').forEach(panel => panel.classList.remove('active'));
+            document.querySelectorAll('.tab').forEach(tab => tab.classList.remove('active'));
+            document.getElementById(tabName).classList.add('active');
+            event.target.classList.add('active');
+        }
+
+        // Server status check
+        async function checkServerStatus() {
+            try {
+                const response = await fetch(`${API_BASE_URL}/`);
+                const data = await response.json();
+                document.getElementById('serverStatus').className = 'status-indicator status-online';
+                document.getElementById('serverStatusText').textContent = 'Server Online';
+                document.getElementById('serverStatusValue').textContent = 'Online';
+                document.getElementById('serverVersion').textContent = data.version || '1.0.0';
+                document.getElementById('agentCount').textContent = data.agents ? data.agents.length : '6';
+            } catch (error) {
+                document.getElementById('serverStatus').className = 'status-indicator status-offline';
+                document.getElementById('serverStatusText').textContent = 'Server Offline';
+                document.getElementById('serverStatusValue').textContent = 'Offline';
+            }
+        }
+
+        // Test functions (simplified for brevity)
+        async function checkHealth() { 
+            try { const response = await fetch(`${API_BASE_URL}/health`); showResponse('dashboardResponse', await response.json(), 'success'); } catch (e) { showResponse('dashboardResponse', {error: e.message}, 'error'); }}
+        
+        function showResponse(elementId, data, type) {
+            const element = document.getElementById(elementId);
+            element.style.display = 'block';
+            element.className = `response ${type}`;
+            element.textContent = JSON.stringify(data, null, 2);
+        }
+
+        // API Functions
+        async function loadDashboardData() {
+            try {
+                const response = await fetch(`${API_BASE_URL}/api/dashboard/overview`);
+                const data = await response.json();
+                showResponse('dashboardResponse', data, 'success');
+            } catch (e) { showResponse('dashboardResponse', {error: e.message}, 'error'); }
+        }
+
+        async function loadProjectTimeline() {
+            try {
+                const response = await fetch(`${API_BASE_URL}/api/dashboard/project-timeline`);
+                const data = await response.json();
+                showResponse('dashboardResponse', data, 'success');
+            } catch (e) { showResponse('dashboardResponse', {error: e.message}, 'error'); }
+        }
+
+        async function searchContractors() {
+            try {
+                const data = {
+                    state: document.getElementById('contractorState').value,
+                    contractor_type: document.getElementById('contractorType').value,
+                    location: document.getElementById('contractorLocation').value,
+                    radius: parseInt(document.getElementById('contractorRadius').value)
+                };
+                const response = await fetch(`${API_BASE_URL}/api/contractor-intelligence/search`, {
+                    method: 'POST',
+                    headers: {'Content-Type': 'application/json'},
+                    body: JSON.stringify(data)
+                });
+                const result = await response.json();
+                showResponse('contractorResponse', result, 'success');
+            } catch (e) { showResponse('contractorResponse', {error: e.message}, 'error'); }
+        }
+
+        async function searchMaterials() {
+            try {
+                const data = {
+                    category: document.getElementById('materialCategory').value,
+                    keywords: document.getElementById('materialKeywords').value.split(',').map(k => k.trim()),
+                    location: document.getElementById('materialLocation').value,
+                    budget_range: {
+                        min: parseFloat(document.getElementById('materialMinPrice').value) || 0,
+                        max: parseFloat(document.getElementById('materialMaxPrice').value) || 1000
+                    }
+                };
+                const response = await fetch(`${API_BASE_URL}/api/material-intelligence/search`, {
+                    method: 'POST',
+                    headers: {'Content-Type': 'application/json'},
+                    body: JSON.stringify(data)
+                });
+                const result = await response.json();
+                showResponse('materialResponse', result, 'success');
+            } catch (e) { showResponse('materialResponse', {error: e.message}, 'error'); }
+        }
+
+        async function askQuestion() {
+            try {
+                const data = {
+                    user_id: 'test_user',
+                    title: document.getElementById('questionTitle').value,
+                    description: document.getElementById('questionDescription').value,
+                    category: document.getElementById('questionCategory').value,
+                    priority: document.getElementById('questionPriority').value,
+                    location: document.getElementById('questionLocation').value,
+                    project_type: document.getElementById('questionProjectType').value
+                };
+                const response = await fetch(`${API_BASE_URL}/api/construction-help/ask-question`, {
+                    method: 'POST',
+                    headers: {'Content-Type': 'application/json'},
+                    body: JSON.stringify(data)
+                });
+                const result = await response.json();
+                showResponse('helpResponse', result, 'success');
+            } catch (e) { showResponse('helpResponse', {error: e.message}, 'error'); }
+        }
+
+        async function getConstructionPhases() {
+            try {
+                const houseSize = document.getElementById('guidanceHouseSize').value;
+                const projectType = document.getElementById('guidanceProjectType').value;
+                const response = await fetch(`${API_BASE_URL}/api/construction/phases?house_size=${houseSize}&project_type=${projectType}`);
+                const data = await response.json();
+                showResponse('guidanceResponse', data, 'success');
+            } catch (e) { showResponse('guidanceResponse', {error: e.message}, 'error'); }
+        }
+
+        async function getTownshipRequirements() {
+            try {
+                const township = document.getElementById('townshipName').value;
+                const projectType = document.getElementById('townshipProjectType').value;
+                const response = await fetch(`${API_BASE_URL}/api/regulatory/township/requirements?township_name=${township}&project_type=${projectType}`);
+                const data = await response.json();
+                showResponse('regulatoryResponse', data, 'success');
+            } catch (e) { showResponse('regulatoryResponse', {error: e.message}, 'error'); }
+        }
+
+        // Stub functions for other buttons that need UI work
+        const stubFunctions = [
+            'testAllAgents', 'loadRiskAssessment', 'loadBudgetSummary',
+            'getTopContractors', 'getNJDatabaseInfo', 'analyzeContractor', 'analyzeReviews', 'verifyLicense',
+            'getMaterialRecommendations', 'getSuppliers', 'comparePrices', 'optimizeCosts',
+            'askQuestionWithImages', 'getRecentQuestions', 'findExperts', 'getExpertNetwork',
+            'getCustomPlan', 'calculateMaterials', 'getToolRecommendations', 'getSafetyProtocols',
+            'requestTownshipDocuments', 'getPermits', 'submitPermit', 'scheduleInspection', 'checkPermitStatus'
+        ];
+        
+        stubFunctions.forEach(func => {
+            if (typeof window[func] === 'undefined') {
+                window[func] = function() {
+                    alert(`${func} - Implementation coming soon. Basic functionality available above!`);
+                };
+            }
+        });
+
+        function setupFileUpload() {
+            const fileInput = document.getElementById('questionImages');
+            const fileList = document.getElementById('imageList');
+            if (fileInput && fileList) {
+                fileInput.addEventListener('change', function() {
+                    if (this.files.length > 0) {
+                        fileList.style.display = 'block';
+                        fileList.innerHTML = 'Selected files: ' + Array.from(this.files).map(f => f.name).join(', ');
+                    }
+                });
+            }
+        }
+    </script>
+</body>
+</html>

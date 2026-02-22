@@ -1,0 +1,5 @@
+{
+  "name": "StructurAI",
+  "description": "A Multi-Agent Builder App (MABA) designed to streamline construction project management. It provides a comprehensive dashboard for tracking regulatory filings, managing contractors, visualizing project timelines, and monitoring daily tasks through a modular, agent-based architecture.",
+  "requestFramePermissions": []
+}

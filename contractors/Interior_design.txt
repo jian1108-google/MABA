@@ -1,0 +1,874 @@
+full_name|first_name|middle_name|last_name|name_suffix|profession_name|license_type_name|license_no|issue_date|expiration_date|addr_line_1|addr_line_2|addr_city|addr_state|addr_zipcode|addr_county|addr_email|license_status_name|
+ABBY RUTH JOCHNOWITZ|Abby|Ruth|Jochnowitz||Interior Designers|Interior Designer|21ID00014700|6/6/2007|9/30/2026|42 Prospect Street||Bernardsville|NJ|07924|Somerset|designants@gmail.com|Active|
+ADAM WEINER|ADAM||WEINER||Interior Designers|Interior Designer|21ID00029600|1/25/2008|9/30/2026|12 Little Pond Road||Wayne|NJ|07470|Passaic|awaia@aol.com|Active|
+ADRIAN C BOND|Adrian|C|Bond||Interior Designers|Interior Designer||||657 Essex Street||Plainfield|NJ|07060|Union||Deleted|
+ADRIENNE A FAULKNER|Adrienne|A|Faulkner||Interior Designers|Interior Designer|21ID00048300|8/1/2016|9/30/2026|Faulkner Design Group|3100 Monticello Avenue|Dallas|TX|75205|Dallas|adrienne@faulknerdesign.com|Active|
+AILEEN E EDWARDS|Aileen|E|Edwards||Interior Designers|Interior Designer||||Aileen Edwards Interiors|27 Twombly Court|Morristown|NJ|07960|Morris||Deleted|
+ALAN A OSTROWSKI|Alan|A|Ostrowski||Interior Designers|Interior Designer||||38 Leonhardt Court ||Saddle Brook|NJ|07663|Bergen||Deleted|
+ALAN S ASARNOW|Alan|S|Asarnow||Interior Designers|Interior Designer|21ID00018200|8/1/2007|9/30/2012|35 Rodney Street||Glen Rock|NJ|07452|Bergen|asackdcr@yahoo.com|Expired|
+ALAN SCOTT ANDREAS|Alan|Scott|Andreas||Interior Designers|Interior Designer||||106 Greenwood Avenue||Madison|NJ|07940|Morris||Deleted|
+ALBERT B ANIKWE|Albert|B|Anikwe||Interior Designers|Interior Designer|21ID00043900|1/29/2010|9/30/2026|AB2A Interior Architecture|208 Lenox Avenue  # 171|Westfield|NJ|07090|Union|ab2a1@verizon.net|Active|
+ALBERT ZACCONE|Albert||Zaccone||Interior Designers|Interior Designer|21ID00000700|11/8/2006|9/30/2026|6 Casson Lane||North Haledon|NJ|07508|Passaic|afzaia@optonline.net|Active|
+ALBERTA INFANTOLINO|Alberta||Infantolino||Interior Designers|Interior Designer||||916 Cole Drive||Brielle|NJ|08730|Monmouth||Deleted|
+ALESSANDRA G CERZA-LARCHER|Alessandra|G|Cerza-Larcher||Interior Designers|Interior Designer|21ID00009400|3/9/2007|9/30/2012|784 MorrisTrnpk-#315||Short Hills|NJ|07078|Essex|AlessandraGrace@gmail.com|Expired|
+ALFONSO DILAURO|Alfonso||DiLauro||Interior Designers|Interior Designer||||5 Delikat Lane||Sayreville|NJ|08872|Middlesex||Pending|
+ALFREDO R TREVINO|ALFREDO|R|TREVINO||Interior Designers|Interior Designer|21ID00029500|1/25/2008|9/30/2026|30 Pin Oak Drive||Lawrenceville|NJ|08648|Mercer|ALFTRE@AOL.COM|Active|
+ALICE LAWRENCE|Alice||Lawrence||Interior Designers|Interior Designer||||Lawrence - Mayer - Wilson, Interiors Inc.|709 Riverview Drive|Brielle|NJ|08730|Monmouth||Deleted|
+ALICE MOSZCZYNSKI|Alice||Moszczynski||Interior Designers|Interior Designer|21ID00052800|5/7/2025|9/30/2026|12 Stonehedge Lane||Madison|NJ|07940|Morris|amoszczy@alumni.risd.edu|Active|
+ALICIA L SHEARER|Alicia|L|Shearer||Interior Designers|Interior Designer|21ID00016700|6/14/2007|9/30/2026|3639 Heron Point Court||Bonita Springs|FL|34134|Lee|aliciashearer@yahoo.com|Active|
+ALISA NICOLE HIRSH|Alisa|Nicole|Hirsh||Interior Designers|Interior Designer|21ID00052400|3/21/2025|9/30/2026|900 Forest Park Ln|Unit 9202|Old Bridge|NJ|08857|Middlesex|alisa1082@gmail.com|Active|
+ALLEN R KOPELSON|ALLEN|R|KOPELSON||Interior Designers|Interior Designer|21ID00042400|5/27/2009|9/30/2024|Nadaskay Kopelson Architects|95 Washington Street|Morristown|NJ|07960|Morris|kopelsona@nkarchitects.com|Expired|
+ALLYSON LIFFNER ARCHIBALD|Allyson|Liffner|Archibald||Interior Designers|Interior Designer|21ID00026300|11/5/2007|9/30/2026|300 Roswell Farms Road||Roswell|GA|30075|Fulton|alarchibald@gmail.com|Active|
+AMARJEET S CHATRATH|Amarjeet|S|Chatrath||Interior Designers|Interior Designer|21ID00017600|8/1/2007|9/30/2020|21 Buttonwood Lane||Freehold|NJ|07728|Monmouth||Expired|
+AMERICO G CRINCOLI|Americo|G|Crincoli||Interior Designers|Interior Designer||||2716 Oakwood Place||Linden|NJ|07036|Union||Deleted|
+AMIRA ZAKI|Amira||Zaki||Interior Designers|Interior Designer|21ID00050700|7/20/2022|9/30/2026|17 Rodney Road||East Brunswick|NJ|08816|Middlesex|amirazaki09@gmail.com|Active|
+AMY L TIMPERMAN|Amy|L|Timperman||Interior Designers|Interior Designer|21ID00046400|2/8/2012|9/30/2014|25 Jensen Street||East Brunswick|NJ|08816|Middlesex|amylynneburke@yahoo.co|Expired|
+AMY MLADJEN|Amy||Mladjen||Interior Designers|Interior Designer|21ID00050900|10/17/2022|9/30/2026|200 Forrestal  Road, Suite 3A||Princeton|NJ|08540|Mercer|amym@msarchitectsllc.com|Active|
+AMY S GREENBERG|Amy|S|Greenberg||Interior Designers|Interior Designer||||Mason Barrister Incorporated|2 West Northfield Road|Livingston|NJ|07039|Essex||Deleted|
+ANDREA C CECCHI|Andrea|C|Cecchi||Interior Designers|Interior Designer||||34 Woodfern Road||Summit|NJ|07901|Union||Deleted|
+ANDREA E HELANDER|Andrea|E|Helander||Interior Designers|Interior Designer||||957 Woodmere Drive||Westfield|NJ|07090|Union||Deleted|
+ANDREA JACOBY|Andrea||Jacoby||Interior Designers|Interior Designer|21ID00017200|8/1/2007|9/30/2012|Andrea Jacoby Interiors LLC|37 Crestview Terrace|Montvale|NJ|07645|Bergen|andrea@andreajacoby.com|Expired|
+ANDREW F COLANNINO|Andrew|F|Colannino||Interior Designers|Interior Designer|21ID00003300|11/30/2006|9/30/2026|Modern Millwork Kitchen & Bath Studio|624 Washington Avenue|Belleville|NJ|07109|Essex|andy@modernmillwork.net|Active|
+ANDREW F TROCCHIA|Andrew|F|Trocchia||Interior Designers|Interior Designer||||119 Maple Avenue||Fair Haven|NJ|07704|Monmouth||Deleted|
+ANDREW J MERIZIO|Andrew|J|Merizio||Interior Designers|Interior Designer|21ID00017700|8/1/2007|9/30/2026|36 Van Cleef Dr||Whitehouse Station|NJ|08889|Hunterdon|ajmlam4@aol.com|Active|
+ANDREW W OUTERBRIDGE|Andrew|W|Outerbridge||Interior Designers|Interior Designer||||7 Aqua Terrace||Pennington|NJ|08534|Mercer||Deleted|
+ANGELA C SANTITORO|Angela|C|Santitoro||Interior Designers|Interior Designer||||3 Lilac Drive||Ewing|NJ|08638|Mercer||Deleted|
+ANGELO P BUTERA|ANGELO|P|BUTERA||Interior Designers|Interior Designer|21ID00037000|4/14/2008|9/30/2026|456 High Street||Mount Holly|NJ|08060|Burlington|apb@ryebread.com|Active|
+ANGOWSKI JOYCE A REISER|Angowski Joyce|A|Reiser||Interior Designers|Interior Designer||||1614 Otter Drive||Toms River|NJ|08755|Ocean||Pending|
+ANN LIND BOWERS|Ann|Lind|Bowers||Interior Designers|Interior Designer|21ID00043000|8/18/2009|9/30/2026|561 holland road||far hills|NJ|07931|NJ|ann@annlindbowers.com|Active|
+ANNA MARIA MANNARINO|Anna Maria||Mannarino||Interior Designers|Interior Designer||||131 Crawfords Cr. Rd.||Holmdel|NJ|07733|Monmouth||Deleted|
+ANNE GARDINIER|Anne||Gardinier||Interior Designers|Interior Designer||||98 Pawnee Avenue||Oakland|NJ|07436|Bergen||Deleted|
+ANNETTE H BESHAR|Annette|H|Beshar||Interior Designers|Interior Designer|21ID00009000|3/9/2007|9/30/2020|444 Victoria Terrace||Fort Lauderdale|FL|33301|Broward|ahbeshar@gmail.com|Expired|
+ANTHONY J IOVINO|ANTHONY|J|IOVINO||Interior Designers|Interior Designer|21ID00011800|4/20/2007|9/30/2026|875 Grange Road||Teaneck|NJ|07666|Bergen|AIOVINO@AIARCHS.COM|Active|
+ANTHONY JOHN ERCOLINO|ANTHONY|JOHN|ERCOLINO||Interior Designers|Interior Designer|21ID00017100|8/1/2007|9/30/2010|1231 Deal Road||Ocean|NJ|07712|Monmouth||Inactive|
+ANTHONY R FEO|Anthony|R|Feo||Interior Designers|Interior Designer|21ID00047500|7/22/2014|9/30/2026|PO box 15|3 church street|Oldwick|NJ|08858|Hunterdon|tonybaldwindesign@aol.com|Active|
+ANTHONY R GIORGIO|Anthony|R|Giorgio||Interior Designers|Interior Designer||||204 Tenth Avenue||Haddon Heights|NJ|08035|Camden||Deleted|
+ANTHONY T CHIANESE|ANTHONY|T|CHIANESE||Interior Designers|Interior Designer|21ID00019000|9/11/2007|9/30/2014|9 Madaket Lane||Pennington|NJ|08534|Mercer|atcarch@comcast.net|Inactive|
+APARNA VIJAYAN|Aparna||Vijayan||Interior Designers|Interior Designer||||208 Hillside Avenue||Wyckoff|NJ|07481|Bergen||Deleted|
+APRIL TONI CARUSO-LEDDY|April|Toni|Caruso-Leddy||Interior Designers|Interior Designer|21ID00025500|11/5/2007|9/30/2026|58 Lakeshore Drive||Oakland|NJ|07436|Bergen|wranglerled@gmail.com|Active|
+ARLENE LYNN SOMMER|Arlene|Lynn|Sommer||Interior Designers|Interior Designer|21ID00010700|4/20/2007|9/30/2024|12 Davenport Place||Morristown|NJ|07960|NJ|alsommer25@gmail.com|Expired|
+ARLENE M REILLY|Arlene|M|Reilly||Interior Designers|Interior Designer||||Bernards Decorating Inc.|28 Quimby Lane|Bernardsville|NJ|07924|Somerset||Deleted|
+ARNALDO UNTORIA|ARNALDO||UNTORIA||Interior Designers|Interior Designer|21ID00023400|10/29/2007|9/30/2014|3906 Galloping Hill Lane||Toms River|NJ|08755|Ocean||Expired|
+ARTHUR J SIMON|Arthur|J|Simon||Interior Designers|Interior Designer|21ID00006100|12/15/2006|9/30/2024|DFI Inc|t/a Designs for Interiors|Madison|NJ|07940|Morris|designsforinteriors@verizon.net|Expired|
+ARVIND TIKKU|ARVIND||TIKKU||Interior Designers|Interior Designer|21ID00041400|11/24/2008|9/30/2026|867 Nancy Way||Westfield|NJ|07090|Union|atikku@ikon5architects.com|Active|
+ASHBY WILLIAMS|Ashby||Williams||Interior Designers|Interior Designer|21ID00051700|9/15/2023|9/30/2026|1 Park Pl, Ste 250||Annapolis|MD|21401|Anne Arundel|Awilliams@bigwaha.com|Active|
+ATULKUMAR W PAUNIKAR|Atulkumar|W|Paunikar||Interior Designers|Interior Designer||||2048 Carmel Drive||Jamison|PA|18929|Bucks||Deleted|
+AUDREY LEIGH NEVINS|Audrey|Leigh|Nevins||Interior Designers|Interior Designer|21ID00009500|3/9/2007|9/30/2026|102 Hathaway Lane||Essex Fells|NJ|07021|Essex|dsgn@optonline.net|Active|
+AUDREY LEIGH SWEELEY|Audrey|Leigh|Sweeley||Interior Designers|Interior Designer|21ID00051400|5/15/2023|9/30/2026|5001 Sprucewood Ave||North Chesterfield|VA|23234|Chesterfield|asweeley@pshplus.com|Active|
+AVERY MARIE VITTORIA|Avery|Marie|Vittoria||Interior Designers|Interior Designer|21ID00052000|7/15/2024|9/30/2026|74 Maple St.|Unit 405|Jersey City|NJ|07304|Hudson|averyvittoria@gmail.com|Active|
+BARBARA A ABBOTT|Barbara|A|Abbott||Interior Designers|Interior Designer|21ID00001000|11/16/2006|9/30/2024|BarbaraAbbott.Com & Co|2135 Highway 35|Holmdel|NJ|07733|Monmouth|b@barbaraabbott.com|Expired|
+BARBARA A HEILMANN|Barbara|A|Heilmann||Interior Designers|Interior Designer|21ID00028200|11/21/2007|9/30/2022|12 Hillside Lane||West Milford|NJ|07480|Passaic||Inactive|
+BARBARA A HILL|Barbara|A|Hill||Interior Designers|Interior Designer||||412B Laurelbook Drive||Brick|NJ|08724|Ocean||Deleted|
+BARBARA A NOUD|Barbara|A|Noud||Interior Designers|Interior Designer|21ID00016900|6/14/2007|9/30/2020|16 Chadwell Place||Morristown|NJ|07960|Morris|barbnoud@optonline.net|Expired|
+BARBARA A PELLY|Barbara|A|Pelly||Interior Designers|Interior Designer|21ID00001600|11/29/2006|9/30/2014|743 Rolling Hill Dr||Rivervale|NJ|07675|Bergen|pelly.barbara@gmail.com|Expired|
+BARBARA A WILLIAMSON|Barbara|A|Williamson||Interior Designers|Interior Designer|21ID00043100|8/18/2009|9/30/2010|94 Louis Drive ||Montville|NJ|07045|Morris||Expired|
+BARBARA DIANE OSTROM|Barbara|Diane|Ostrom||Interior Designers|Interior Designer|21ID00009300|3/9/2007|9/30/2026|28 Hopper Farm Road||Upper Saddle River|NJ|07458|Bergen|barbaraostrom@optonline.net|Active|
+BARBARA E BATORY|Barbara|E|Batory||Interior Designers|Interior Designer||||13 Leeds Road||Moorestown|NJ|08057|Burlington||Deleted|
+BARBARA E VINCENTSEN|Barbara|E|Vincentsen||Interior Designers|Interior Designer|21ID00031400|1/25/2008|9/30/2020|Vincentsen-Blasi Architecture, LLC|115 FLC Rd|Hawley|PA|18428|Wayne|vincentsenarch@aol.com|Expired|
+BARBARA G MELL|Barbara|G|Mell||Interior Designers|Interior Designer||||140 Old Orchard Lane||Asbury Park|NJ|07712|Monmouth||Deleted|
+BARBARA KAGAN LITTMAN|Barbara|Kagan|Littman||Interior Designers|Interior Designer|21ID00015400|6/6/2007|9/30/2018|480 Harrison Avenue||Highland Park|NJ|08904|Middlesex|blittman@aol.com|Expired|
+BARBARA L SCHOENFELD|Barbara|L|Schoenfeld||Interior Designers|Interior Designer|21ID00024300|10/29/2007|9/30/2020|Robinson Interiors LLC|614 Colts Neck Road|Freehold|NJ|07728|Monmouth|barbara@robinsoninteriorsllc.com|Expired|
+BARBARA T BUSCH|Barbara|T|Busch||Interior Designers|Interior Designer|21ID00002600|11/30/2006|9/30/2016|142 North 5th Avenue||Highland Park|NJ|08904|Middlesex|btbusch.interiors@verizon.net|Expired|
+BARBARA VANDERKOLK GARDNER|Barbara|Vanderkolk|Gardner||Interior Designers|Interior Designer|21ID00045900|7/13/2011|9/30/2012|Collins Interiors |19 Rivulet Way|Mercerville|NJ|08619|Mercer||Expired|
+BARRIE L BRONSON|Barrie|L|Bronson||Interior Designers|Interior Designer||||12 Old Quarry Road||Cedar Grove|NJ|07009|Essex||Pending|
+BARRY BANNETT|Barry||Bannett||Interior Designers|Interior Designer|21ID00043300|8/18/2009|9/30/2026|1998 Springdale Road|Suite 101|Cherry Hill|NJ|08003|Camden|bbannett@thebannettgroup.com|Active|
+BARRY R TUNBRIDGE|Barry|R|Tunbridge||Interior Designers|Interior Designer||||Du-Craft Kitchen & Bath Design LLC|910 17th Avenue|Wall|NJ|07719|Monmouth||Deleted|
+BEN P LEE|Ben|P|Lee||Interior Designers|Interior Designer|21ID00016100|6/6/2007|9/30/2026|5 Wellington Dr.||Wayne|NJ|07470|Passaic|leeb@nkarchitects.com|Active|
+BERNADETTE B PALLANT|Bernadette|B|Pallant||Interior Designers|Interior Designer||||19 Glen Alpin Road||Morristown|NJ|07960|Morris||Deleted|
+BETH INSABELLA WALSH|Beth|Insabella|Walsh||Interior Designers|Interior Designer|21ID00040300|10/22/2008|9/30/2026|Insabella Design|160 White Road|Little Silver|NJ|07739|Monmouth|beth@insabelladesign.com|Active|
+BETTY ANN MACALUSO|Betty Ann||Macaluso||Interior Designers|Interior Designer||||87 Fairmount Avenue||Chester|NJ|07930|Morris||Deleted|
+BHARTI A PARIKH|Bharti|A|Parikh||Interior Designers|Interior Designer||||Interior Design Services|8 Eleanor's Way |Newark|DE|19711|New Castle||Deleted|
+BLANCHE L GARCIA|Blanche|L|Garcia||Interior Designers|Interior Designer|21ID00045000|3/22/2010|9/30/2026|34 JACOBUS AVE||LITTLE FALLS|NJ|07424|Passaic|blanchegarcia369@gmail.com|Active|
+BLANE E STEINMAN|Blane|E|Steinman||Interior Designers|Interior Designer||||PO Box 133||Dennisville|NJ|08214|Cape May||Deleted|
+BLANKA JURECKY|Blanka||Jurecky||Interior Designers|Interior Designer|21ID00004900|12/15/2006|9/30/2018|Blanka Jurecky Interiors|22 Kira Lane|Englewood|NJ|07631|Bergen|blanka@cidsmail.com|Retired|
+BLASE J WEIMER|BLASE|J|WEIMER||Interior Designers|Interior Designer|21ID00021300|10/4/2007|9/30/2026|The Architects Alliance|111 Mulberry Street|Newark|NJ|07102|Essex|weimer@archall.org|Active|
+BONNIE B MANSON|Bonnie|B|Manson||Interior Designers|Interior Designer|21ID00047300|1/28/2014|9/30/2022||116 McArthur Ridge Court|Nashville|TN|37220|Davidson|bonniebmanson@gmail.com|Retired|
+BONNIE J HUFNAGEL|Bonnie|J|Hufnagel||Interior Designers|Interior Designer||||285 Lafayette Avenue - Apt 49||Hawthorne|NJ|07506|Passaic||Deleted|
+BONNIE J SCHOEN|Bonnie|J|Schoen||Interior Designers|Interior Designer||||16 Heather Lane||Bloomingdale|NJ|07403|Passaic||Deleted|
+BRAD D HECHT|Brad|D|Hecht||Interior Designers|Interior Designer|21ID00006300|12/15/2006|9/30/2008|Brad Hecht Designs LLC|6 Bittern Court|Voorhees|NJ|08043|Camden||Expired|
+BRETT H MARGULIS|Brett|H|Margulis||Interior Designers|Interior Designer||||136 King George Road||Pennington|NJ|08534|Mercer||Deleted|
+BRIAN C BOUTILIER|Brian|C|Boutilier||Interior Designers|Interior Designer|21ID00029100|1/25/2008|9/30/2010|26 Arthur's Court||Berkeley Heights|NJ|07922|Union|bboutilier@comcast.net|Expired|
+BRIANNA N DAZIO|Brianna|N|Dazio||Interior Designers|Interior Designer|21ID00050200|10/4/2021|9/30/2026|2 Amy Way||Red Bank|NJ|07701|Monmouth|bri.dazio@gmail.com|Active|
+BRIDGET A MCMULLIN|Bridget|A|McMullin||Interior Designers|Interior Designer|21ID00013000|4/20/2007|9/30/2026|632 N 2ND ST|#49|PHILADELPHIA|PA|19123|Philadelphia|admin@mcmullindesign.com|Active|
+BRIDGET A SOYKA-SMITH|Bridget|A|Soyka-Smith||Interior Designers|Interior Designer|21ID00037300|4/14/2008|9/30/2026|52 Watchung Avenue||Upper Montclair|NJ|07043|Essex|Bridget@soykasmith.com|Active|
+BRUCE A BRATTSTROM|BRUCE|A|BRATTSTROM||Interior Designers|Interior Designer|21ID00036600|4/8/2008|9/30/2026|Studio One Architecture LLC|89 Main Street|Newton|NJ|07860|Sussex|soallc@aol.com|Active|
+CAMILLE MARIE WALDRON|Camille|Marie|Waldron||Interior Designers|Interior Designer|21ID00035400|3/27/2008|9/30/2020|Camille Waldron Interior LLC|668 Farmdale Road|Franklin Lakes|NJ|07417|Bergen||Expired|
+CARLOS R RODRIGUEZ|CARLOS|R|RODRIGUEZ||Interior Designers|Interior Designer|21ID00025100|11/5/2007|9/30/2026|1961 Browning Road||Pennsauken|NJ|08110|Camden|crrarch@verizon.net|Active|
+CARMEN MENDEZ-TORRES|Carmen||Mendez-Torres||Interior Designers|Interior Designer||||30 Bogert Road||Pine Brook|NJ|07058|Morris||Deleted|
+CAROL A GAMBALE|Carol|A|Gambale||Interior Designers|Interior Designer|21ID00013200|4/20/2007|9/30/2022|1635 lacebark Court||Toms River|NJ|08755|Ocean|weststreetinteriors@yahoo.com|Expired|
+CAROL B BARON|Carol|B|Baron||Interior Designers|Interior Designer||||9 Exeter Court||Princeton|NJ|08540|Mercer||Deleted|
+CAROL B LANG|Carol|B|Lang||Interior Designers|Interior Designer|21ID00046900|5/23/2013|9/30/2026|1 Forrest Avenue||Fair Haven|NJ|07704|Monmouth|carol@carollang.com|Active|
+CAROL G FRANKLIN|Carol|G|Franklin||Interior Designers|Interior Designer|21ID00021900|10/4/2007|9/30/2024|433 Highwood Avenue||Leonia|NJ|07605|Bergen|carol@CFAInteriors.com|Expired|
+CAROL J HARVEY|Carol|J|Harvey||Interior Designers|Interior Designer||||372 South Dennis Road||Cape May Court House|NJ|08210|Cape May||Deleted|
+CAROLE ANN GORHAN|Carole Ann||Gorhan||Interior Designers|Interior Designer||||13 Guest Drive||Morganville|NJ|07751|Monmouth||Deleted|
+CAROLE J ROACH|Carole|J|Roach||Interior Designers|Interior Designer||||26 East Charles Street||Palmyra|NJ|08065|Burlington||Denied|
+CAROLINE A. FUSELLA|Caroline|A.|Fusella||Interior Designers|Interior Designer|21ID00002500|11/30/2006|9/30/2026|Design Alternatives Inc|3532 Route 35N|Lavallette|NJ|08735|Ocean|cfusella@verizon.net|Active|
+CAROLINE E SHELLY|Caroline|E|Shelly||Interior Designers|Interior Designer|21ID00046100|7/13/2011|9/30/2026|HF Planners, LLC|7 Camila Dr|Pittstown|NJ|08867|Hunterdon|cshelly@hfplanners.com|Active|
+CAROLOU CALISSI|Carolou||Calissi||Interior Designers|Interior Designer|21ID00026400|11/21/2007|9/30/2026|2100 Linwood Avenue|Apt. 2B|Fort Lee|NJ|07024|Bergen|carolouc@comcast.net|Active|
+CAROLYN DELL|Carolyn||Dell||Interior Designers|Interior Designer||||182 Second Street||Clifton|NJ|07011|Passaic||Withdrawn|
+CAROLYN E BRONSON|Carolyn|E|Bronson||Interior Designers|Interior Designer||||7 Corvair Place||Wayne|NJ|07470|Passaic||Deleted|
+CARRIE M OESMANN|Carrie|M|Oesmann||Interior Designers|Interior Designer||||Bailiwick Design|1 Andrea Court|Budd Lake|NJ|07828|Morris||Deleted|
+CASEY D MURPHY|Casey|D|Murphy||Interior Designers|Interior Designer|21ID00050300|10/4/2021|9/30/2026|HF Planners LLC|3322 US 22 - Ste 1005|Branchburg|NJ|08876|Somerset|cmurphy@hfplanners.com|Active|
+CATHERINE COMERFORD|Catherine||Comerford||Interior Designers|Interior Designer|21ID00020700|10/4/2007|9/30/2012|81 Main Ave|Floor 2|Ocean Grove|NJ|07756|Monmouth||Expired|
+CATHERINE EPPES FLETCHER|Catherine|Eppes|Fletcher||Interior Designers|Interior Designer|21ID00051200|5/15/2023|9/30/2026|207 N Foushee Street||Richmond|VA|23220|Henrico|cfletcher@PSHPlus.com|Active|
+CATHERINE M KELLY|Catherine|M|Kelly||Interior Designers|Interior Designer||||Interior Renovations|1500 County Rte 517|Hackettstown|NJ|07840|Warren||Deleted|
+CATHERINE WALDRON BALTO|Catherine||Waldron Balto||Interior Designers|Interior Designer|21ID00044500|3/4/2010|9/30/2022|80 Church Street||Little Silver|NJ|077391407|Monmouth|cathybalto@aol.com|Inactive|
+CATHRYN L O'DONNELL|Cathryn|L|O'Donnell||Interior Designers|Interior Designer||||77 Robbins Court||Brick|NJ|08724|Ocean||Deleted|
+CELESTE L CHIRICHELLO|Celeste|L|Chirichello||Interior Designers|Interior Designer|21ID00046000|7/13/2011|9/30/2016|1004 Buckingham Circle||Middletown|NJ|07748|Monmouth|cchirichello@brookdalecc.edu|Expired|
+CHARLES A MATZ III|CHARLES|A|MATZ III||Interior Designers|Interior Designer|21ID00023500|10/29/2007|9/30/2016|350 Fifth Ave|59fl|New York|NY|10118|New York|matz@charlesmatz.com|Expired|
+CHARLES J MAIRA|Charles|J|Maira||Interior Designers|Interior Designer||||473 Stockham Avenue||Morrisville|PA|19067|Bucks||Deleted|
+CHARLES L KOCH|CHARLES|L|KOCH||Interior Designers|Interior Designer|21ID00021200|10/4/2007|9/30/2026|545 Mountain Avenue||Township of Washington|NJ|07676|Bergen|ckoch@environetics-nj.com|Active|
+CHERYL A COSTA-PRICE|Cheryl|A|Costa-Price||Interior Designers|Interior Designer|21ID00018000|8/1/2007|9/30/2010|16 Hickory Road||Summit|NJ|07901|Union||Inactive|
+CHERYL KRAFT BUCKMAN|Cheryl|Kraft|Buckman||Interior Designers|Interior Designer|21ID00024400|10/29/2007|9/30/2026|1127 Watchung Ave||Plainfield|NJ|07060|Union|ckraft@buckmanarch.com|Active|
+CHRISTIBETH PALOMBO|Christibeth||Palombo||Interior Designers|Interior Designer|21ID00036500|4/8/2008|9/30/2026|Christi's Design Services|1005 Midwood Drive|Toms River|NJ|08753|Ocean|ceebpalombo@outlook.com|Active|
+CHRISTINE BETSY|Christine||Betsy||Interior Designers|Interior Designer||||160 Elmwood Road||Marlton|NJ|08053|Burlington||Pending|
+CHRISTINE M KING|Christine|M|King||Interior Designers|Interior Designer|21ID00030300|1/25/2008|9/30/2014|277 Broadway||Hillsdale|NJ|07642|Bergen|k.christine88@yahoo.com|Inactive|
+CHRISTOPHER CHOUINARD|CHRISTOPHER||CHOUINARD||Interior Designers|Interior Designer|21ID00013300|4/20/2007|9/30/2026|2336 Seneca Road||Scotch Plains|NJ|07076|Union|cpchouinard@comcast.net|Active|
+CHRISTOPHER J MURPHY|Christopher|J|Murphy||Interior Designers|Interior Designer||||138 Passaic Avenue||Roseland|NJ|07068|Essex||Deleted|
+CHRISTOPHER VISCONTI|Christopher||Visconti||Interior Designers|Interior Designer|21ID00037400|4/28/2008|9/30/2026|100 Mallard Dr||Lewes|DE|19958|sussex|vdassc@msn.com|Active|
+CLAIRE J GABERT|Claire|J|Gabert||Interior Designers|Interior Designer|21ID00009100|3/9/2007|9/30/2018|264 Bolton Road||East Windsor|NJ|08520|Mercer|gabertdesigns@comcast.net|Expired|
+CLAUDETTE B MARTIN|Claudette|B|Martin||Interior Designers|Interior Designer|21ID00007200|12/15/2006|9/30/2016|Claudette Ballard Martin Inc.|t/a Bath and Interior Design by Claudette|Linwood|NJ|08221|Atlantic|claudettesdesign@msn.com|Inactive|
+CLAUDIA F MCCABE|Claudia|F|McCabe||Interior Designers|Interior Designer||||16 Hutchinson Ave||Hawthorne|NJ|07506|Passaic||Deleted|
+CLAUDINE C PARLOFF|Claudine|C|Parloff||Interior Designers|Interior Designer|21ID00027300|11/21/2007|9/30/2026|2500 Virginia Ave NW|Apt 1001-S|Washington|DC|20037|DC|claudineparloff@gmail.com|Active|
+CLAUDINE W WILLIAMS|Claudine|W|Williams||Interior Designers|Interior Designer||||47 Kyle Eay||Ewing|NJ|08628|Mercer||Pending|
+COLLETTE VALKUSKY|Collette||Valkusky||Interior Designers|Interior Designer|21ID00052600|5/7/2025|9/30/2026|114 st francis ln||wenonah|NJ|08090|gloucester|collettevalkusky@gmail.com|Active|
+CONRAD J RONCATI|Conrad|J|Roncati||Interior Designers|Interior Designer|21ID00041700|1/9/2009|9/30/2014|430 Homans Ave||Closter|NJ|07624|Bergen||Expired|
+CONSUMER AFFAIRS TESTER|Consumer|Affairs|Tester||Interior Designers|Interior Designer|21ID99999900|6/25/2012|9/30/2024|124 Halsey Street||Newark|NJ|07101|Essex||Expired|
+CORINNA SCHNIEDERS|Corinna||Schnieders||Interior Designers|Interior Designer||||402 Upper Mountain Avenue||Montclair|NJ|07043|Essex|cschniederssmith@gmail.com|Pending|
+CRAIG L EREZUMA|Craig|L|Erezuma||Interior Designers|Interior Designer||||Erezuma Architects|235 Main Street, Suite 235|Madison|NJ|07940|Morris||Denied|
+CRISTI A DEFINO|Cristi|A|DeFino||Interior Designers|Interior Designer||||Cadesigns|7 Rowlands Road|Flemington|NJ|08822|Hunterdon||Deleted|
+CRISTINA M COLACCI|Cristina|M|Colacci||Interior Designers|Interior Designer|21ID00048400|1/23/2017|9/30/2026|72 Lindbergh Pkwy||Waldwick|NJ|07463|Bergen|cristinacardiff@yahoo.com|Active|
+CYNTHIA G HOARE|Cynthia|G|Hoare||Interior Designers|Interior Designer||||4 Calasis Road||Mendham|NJ|07945|Morris||Deleted|
+CYNTHIA HARRIMAN|Cynthia||Harriman||Interior Designers|Interior Designer|21ID00023100|10/29/2007|9/30/2026|Eastern Design Group|38 Lakewood Drive|Denville|NJ|07834|Morris|info@easterndesigngroup.net|Active|
+CYNTHIA MARIA PERALTA|Cynthia|Maria|Peralta||Interior Designers|Interior Designer|21ID00050500|4/20/2022|9/30/2026|239 Old Tappan Rd|2nd Floor|Old Tappan|NJ|07675|Bergen|cpbdesignsllc@gmail.com|Active|
+CYNTHIA NICOLE BARLOW|Cynthia|Nicole|Barlow||Interior Designers|Interior Designer|21ID00051900|4/12/2024|9/30/2026|419 Park Ave||Collingswood|NJ|08108|Camden|cindynbarlow@gmail.com|Active|
+CYNTHIA REISS SCHWARTZ|Cynthia|Reiss|Schwartz||Interior Designers|Interior Designer|21ID00026200|11/5/2007|9/30/2026|11 Maywood Court||North Caldwell|NJ|07006|Essex|crsdesignsllc@gmail.com|Active|
+DANE C DANIELSON|Dane|C|Danielson||Interior Designers|Interior Designer||||2130 Montrose Street||Philadelphia|PA|19146|Philadelphia|dane@primerdesigngroup.com|Pending|
+DANIEL M MCGOVERN|Daniel|M|McGovern||Interior Designers|Interior Designer||||244 South Pleasant Avenue||Ridgewood|NJ|07450|Bergen||Deleted|
+DANIEL R MILLEN JR|DANIEL|R|MILLEN JR||Interior Designers|Interior Designer|21ID00007000|12/15/2006|9/30/2016|139 Fulton Street||Trenton|NJ|08611|Mercer|dmillen00@yahoo.com|Deceased|
+DANIEL SCOTT MASCIONE|Daniel|Scott|Mascione||Interior Designers|Interior Designer||||132 W. Poplar Avenue||Linwood|NJ|08221|Atlantic||Deleted|
+DANIELLE M LOZZI|Danielle|M|Lozzi||Interior Designers|Interior Designer|21ID00048700|8/1/2017|9/30/2026|40 Browning Terrace||Old Bridge|NJ|08857|Middlesex|dmocasio87@gmail.com|Active|
+DANIELLE M MIKOLAY|Danielle|M|Mikolay||Interior Designers|Interior Designer|21ID00047700|11/26/2014|9/30/2016|117 Oak Street||Dover|NJ|07801|Morris|dcmikolay@yahoo.com|Expired|
+DARRYL K PARKER|Darryl|K|Parker||Interior Designers|Interior Designer|21ID00035600|4/3/2008|9/30/2026|476 County Road 614||Asbury|NJ|08802|Hunterdon|wave50@peoplepc.com|Active|
+DARRYL K TUCKER|Darryl|K|Tucker||Interior Designers|Interior Designer|21ID00005500|12/15/2006|9/30/2026|Helicon Hall Design Associates|2100 Linwood Ave #4M|Fort Lee|NJ|07024|Bergen|heliconhalldesign@earthlink.neth|Active|
+DAVID A PHILLIPS|David|A|Phillips||Interior Designers|Interior Designer||||55 Lincoln Avenue||Rutherford|NJ|07070|Bergen||Deleted|
+DAVID A SCHAF|David|A|Schaf||Interior Designers|Interior Designer||||400 Deal Lake Drive - 6F||Asbury Park|NJ|07712|Monmouth||Deleted|
+DAVID A ZISA|David|A|Zisa||Interior Designers|Interior Designer||||Greenbaum Interiors|101 Washington Street|Paterson|NJ|07405|Morris||Deleted|
+DAVID D DOERNBERG|David|D|Doernberg||Interior Designers|Interior Designer||||323 Maolis Avenue||Glen Ridge|NJ|07028|Essex||Deleted|
+DAVID DEL VECCHIO|David||Del Vecchio||Interior Designers|Interior Designer|21ID00007400|12/15/2006|9/30/2026|20 Burchfield Avenue||Cranford|NJ|07016|Union|ddvaia@gmail.com|Active|
+DAVID J TAYLOR|David|J|Taylor||Interior Designers|Interior Designer||||467 Coral Lane||Manahawkin|NJ|08050|Ocean||Deleted|
+DAVID JABLONKA|DAVID||JABLONKA||Interior Designers|Interior Designer|21ID00010800|4/20/2007|9/30/2026|257 South Ridgewood Road||South Orange|NJ|07079|Essex|jablonkara@aol.com|Active|
+DAVID L HAWKINS|David|L|Hawkins||Interior Designers|Interior Designer||||David Hawkins Design Management Inc|641 W Market Street|Akron|OH|44303|Summit|david@davidhawkinsdesign.com|Pending|
+DAVID L LESESNE|David|L|Lesesne||Interior Designers|Interior Designer|21ID00037500|4/28/2008|9/30/2012|379 Thornden Street||South Orange|NJ|07079|Essex||Expired|
+DAVID L LESESNE|David|L|Lesesne||Interior Designers|Interior Designer||||379 Thornden Street||South Orange|NJ|07079|Essex|david.lesesne@tscdesign.com|Reinstatement Pending|
+DAVID LAWRENCE STEFFENHAGEN|David|Lawrence|Steffenhagen||Interior Designers|Interior Designer|21ID00039100|8/26/2008|9/30/2020|PO Box 981||Far Hills|NJ|07931|Somerset|david@davidsteffenhagen.com|Expired|
+DAVID N COCHRAN|David|N|Cochran||Interior Designers|Interior Designer|21ID00010900|4/20/2007|9/30/2010|10 Grant Street||Long Branch|NJ|07740|Monmouth||Inactive|
+DAVID N LUGARA|David|N|Lugara||Interior Designers|Interior Designer||||2 Osage Drive||Cranford|NJ|07016|Union||Pending|
+DAVID R CRAWFORD|DAVID|R|CRAWFORD||Interior Designers|Interior Designer|21ID00030800|1/25/2008|9/30/2024|25 Hamilton Drive||Laurel Springs|NJ|08021|Camden|dcrawford@drcarchitect.com|Expired|
+DAVID RUDZENSKI|DAVID||RUDZENSKI||Interior Designers|Interior Designer|21ID00020300|9/11/2007|9/30/2026|110 Kresson-Gibbsboro Road|Suite 8|Voorhees|NJ|08043|Camden||Active|
+DAVID W BUCKMAN|DAVID|W|BUCKMAN||Interior Designers|Interior Designer|21ID00024500|10/29/2007|9/30/2026|1127 Watchung Ave||Plainfield|NJ|07060|Union|dbuckman@buckmanarch.com|Active|
+DAVIS F TAMBURIN|Davis|F|Tamburin||Interior Designers|Interior Designer||||183 Mountain Avenue||Pompton Plains|NJ|07444|Morris||Deleted|
+DAWN E REINHARDT|Dawn|E|Reinhardt||Interior Designers|Interior Designer||||106 Fourth Avenue||Bradley Beach|NJ|07720|Monmouth||Deleted|
+DAWN R PARUTA|Dawn|R|Paruta||Interior Designers|Interior Designer|21ID00047800|4/21/2015|9/30/2016|39 Woodland Road||Chatham|NJ|07928|Morris||Expired|
+DEANNA D'ADDARIO MARTINEZ|Deanna|D'Addario|Martinez||Interior Designers|Interior Designer|21ID00053300|12/19/2025|9/30/2026|10 County Center Road|Suite 315|White Plains|NY|10607|Westchester|deannadmartinez@hotmail.com|Active|
+DEASY E CAMPIONE|Deasy|E|Campione||Interior Designers|Interior Designer|21ID00048500|1/25/2017|9/30/2026|494 Sussex Road||Wood-Ridge|NJ|07075|Bergen|deasycampione@gmail.com|Active|
+DEBORAH A LEAMANN|Deborah|A|Leamann||Interior Designers|Interior Designer||||1020 River Road||Trenton|NJ|08628|Mercer||Deleted|
+DEBORAH E ANDERSON|Deborah|E|Anderson||Interior Designers|Interior Designer||||28 McCatharn Road||Lebanon|NJ|08833|Hunterdon||Pending|
+DEBORAH J WARNER|Deborah|J|Warner||Interior Designers|Interior Designer||||26 Cornwall Drive||Westfield|NJ|07090|Union||Deleted|
+DEBORAH LEE WALSH|Deborah|Lee|Walsh||Interior Designers|Interior Designer|21ID00041100|11/18/2008|9/30/2022|6 Hiawatha Avenue||Oceanport|NJ|07757|Monmouth|dlwalsh1005@gmail.com|Expired|
+DEBRA A RYAN|Debra|A|Ryan||Interior Designers|Interior Designer|21ID00006400|12/15/2006|9/30/2012|515 Trinity Place #3HN||Westfield|NJ|07090|Union||Inactive|
+DEBRA LYNN BARRESSE|Debra|Lynn|Barresse||Interior Designers|Interior Designer|21ID00009700|3/9/2007|9/30/2026|190 Hopewell-Pennington Road||Hopewell|NJ|08525|Mercer|dbarresse@gmail.com|Active|
+DEBRAH TOSI-ZUCK|Debrah||Tosi-Zuck||Interior Designers|Interior Designer|21ID00004600|12/15/2006|9/30/2012|19 Deer Path Drive||Flanders|NJ|07836|Morris||Expired|
+DENISE B PERSICO|Denise|B|Persico||Interior Designers|Interior Designer|21ID00014100|6/6/2007|9/30/2024|217 Prospect Street  Apt. B||Westfield|NJ|07090|NJ|ddbpersicoasid@gmail.com|Expired|
+DENISE DEMASSI VALTIN|Denise|DeMassi|Valtin||Interior Designers|Interior Designer|21ID00016000|6/6/2007|9/30/2024|121 Sherman Ridge Road||Wantage|NJ|07461|Sussex|cdvaltin@gmail.com|Expired|
+DENISE WHITING JONES|Denise|Whiting|Jones||Interior Designers|Interior Designer|21ID00041600|12/17/2008|9/30/2026|J2 Studio, LLP|PO Box 208|Millington|NJ|07946|Morris|denise@J2DesignStudio.com|Active|
+DENNIS J KOWAL|DENNIS|J|KOWAL||Interior Designers|Interior Designer|21ID00041900|2/11/2009|9/30/2026|52 W. Main Street||Somerville|NJ|08876|Somerset|denniskowal@kowalarchitects.com|Active|
+DIANA CATHERINE LOGUERCIO|Diana|Catherine|LoGuercio||Interior Designers|Interior Designer|21ID00032500|2/19/2008|9/30/2022|675 5th Avenue||River Edge|NJ|07661|Bergen|aldl675@aol.com|Expired|
+DIANA L MARINO|Diana|L|Marino||Interior Designers|Interior Designer|21ID00047200|1/28/2014|9/30/2026|4 Laurel Drive||Long Valley|NJ|07853|Morris|1963marinod@gmail.com|Active|
+DIANE A PICYK|Diane|A|Picyk||Interior Designers|Interior Designer|21ID00043400|10/20/2009|9/30/2026|32 Circle Drive||Park Ridge|NJ|07656|Bergen|diane.picyk.interiors@gmail.com|Active|
+DIANE GOTE|Diane||Gote||Interior Designers|Interior Designer|21ID00000100|5/24/2006|9/30/2026|Design Works Inc.|392 Morris Avenue|Summit|NJ|07901|Union|dianeg@designworksnj.com|Active|
+DIANE M DUROCHER|Diane|M|Durocher||Interior Designers|Interior Designer|21ID00023200|10/29/2007|9/30/2026|375 South Central Avenue||Ramsey|NJ|07446|Bergen|diane@dianedurocherinteriors.com|Active|
+DIANE MAVIS BOYER|Diane|Mavis|Boyer||Interior Designers|Interior Designer|21ID00015900|6/6/2007|9/30/2022|271 grove ave||verona|NJ|07044|Essex|dboyer@dianeboyerinteriors.com|Expired|
+DIANE PEZZOLLA|Diane||Pezzolla||Interior Designers|Interior Designer|21ID00033700|3/17/2008|9/30/2026|9 Stonyridge Drive||Lincoln Park|NJ|07035|Morris|dpezzolla412@gmail.com|Active|
+DIANE TALLEY EVANS|Diane|Talley|Evans||Interior Designers|Interior Designer|21ID00038200|5/13/2008|9/30/2026|1448 Mercado Avenue||Coral Gables|FL|33146|Miami-Dade|evansail@comcast.net|Active|
+DIANNE CARCHESIO|Dianne||Carchesio||Interior Designers|Interior Designer||||105 Agress Road||Millstone Township|NJ|08510|Monmouth||Deleted|
+DIANNE M O'CONNOR|Dianne|M|O'Connor||Interior Designers|Interior Designer|21ID00034100|3/19/2008|9/30/2022|27 Ashland Road||Summit|NJ|07901|Union||Expired|
+DIANNE S DOLGOFF|Dianne|S|Dolgoff||Interior Designers|Interior Designer||||246 Fairmount Avenue||Glen Rock|NJ|07452|Bergen||Deleted|
+DIETRICH RALPH KATZ|Dietrich|Ralph|Katz||Interior Designers|Interior Designer||||Timberline Designs|451 Route 33|Millstone Township|NJ|08535|Monmouth||Deleted|
+DINO F ZISA|Dino|F|Zisa||Interior Designers|Interior Designer||||32 Quail Run||Long Valley|NJ|07853|Morris||Deleted|
+DOLORES B JOHNSON|Dolores|B|Johnson||Interior Designers|Interior Designer||||1672 Ramapo Way||Scotch Plains|NJ|07076|Union||Deleted|
+DONALD D TURNER|DONALD|D|TURNER||Interior Designers|Interior Designer|21ID00022500|10/4/2007|9/30/2026|77 Hickory Drive||Oakland|NJ|07436|Bergen|dturneraia@verizon.net|Active|
+DONALD J PASSMAN|Donald|J|Passman||Interior Designers|Interior Designer||||6 Bay Berry Drive||Holmdel|NJ|07733|Monmouth||Pending|
+DONALD S CHAPMAN|Donald|S|Chapman||Interior Designers|Interior Designer||||18 Beechwood Lane||Berkeley Heights|NJ|07922|Union||Deleted|
+DONG Y JO|Dong|Y|Jo||Interior Designers|Interior Designer||||CPT Interior LLC|17 Papoubek Street|Little Ferry|NJ|07643|Bergen||Deleted|
+DONNA A BRIEN|Donna|A|Brien||Interior Designers|Interior Designer||||282 North 4th Street||Paterson|NJ|07522|Passaic||Deleted|
+DONNA D LANDI|Donna|D|Landi||Interior Designers|Interior Designer||||Donna Landi Interiors LLC|381 Heights Road|Wyckoff|NJ|07481|Bergen||Withdrawn|
+DONNA G LYNCH|Donna|G|Lynch||Interior Designers|Interior Designer||||Custom Interior Motives Inc|15 North Ridge Road|Denville|NJ|07834|Morris||Deleted|
+DONNA L LANG|Donna|L|Lang||Interior Designers|Interior Designer||||187 Watchung Avenue||Chatham|NJ|07928|Morris||Deleted|
+DONNA L PENNA|Donna|L|Penna||Interior Designers|Interior Designer||||Donna L. Penna Interiors|139 River Road|Clifton|NJ|07014|Passaic||Deleted|
+DONNA LOMBARDI|Donna||Lombardi||Interior Designers|Interior Designer|21ID00036700|4/14/2008|9/30/2026|3 Linwood Terrace||Caldwell|NJ|07006|Essex|dneb.lombardi@verizon.net|Active|
+DONNA M MASSEY|Donna|M|Massey||Interior Designers|Interior Designer|21ID00024700|10/29/2007|9/30/2022|Exquisite Design, LLC|51 Berkshire Drive|Sewell|NJ|08080|Gloucester|exqdesign@comcast.net|Expired|
+DORIAN DEHAAN|Dorian||DeHaan||Interior Designers|Interior Designer|21ID00051100|5/2/2023|9/30/2026|1389 Kings Highway||Chester|NY|10918|Orange|doriandehaan@gmail.com|Active|
+DORIS R COLEMAN|Doris|R|Coleman||Interior Designers|Interior Designer|21ID00041500|12/17/2008|9/30/2016|465 West End Avenue #1B||New York|NY|10024|New York||Expired|
+DOROTHY HELEN BOCCHINO|Dorothy|Helen|Bocchino||Interior Designers|Interior Designer|21ID00030100|1/25/2008|9/30/2018|DBK Interiors Incorporated|106 Terrace Ave|Rochelle Park|NJ|07662|Bergen|dbkinteriors@verizon.net|Expired|
+DOUGLAS T GUSEMAN|Douglas|T|Guseman||Interior Designers|Interior Designer|21ID00002900|11/30/2006|9/30/2026|623 Central Avenue||Ocean City|NJ|08226|Cape May|dguseman@thehylandgrp.com|Active|
+E. JEANNE COSTINE|E. Jeanne||Costine||Interior Designers|Interior Designer|21ID00010500|4/20/2007|9/30/2022|PO Box 33||Monmouth Beach|NJ|07750|Monmouth|ejeanne@ejeanneinteriors.com|Expired|
+EDMUND H GAUNT JR.|Edmund|H|Gaunt Jr.||Interior Designers|Interior Designer|21ID00039300|8/26/2008|9/30/2018|Kaplan Gaunt DeSantis|241 Maple Avenue-3rd Floor|Red Bank|NJ|07701|Monmouth||Expired|
+EDUARDO N DEL VALLE|Eduardo|N|Del Valle||Interior Designers|Interior Designer||||737 Parker Street||Newark|NJ|07104|Essex||Deleted|
+EDWARD ANTHONY ARCARI|EDWARD|ANTHONY|ARCARI||Interior Designers|Interior Designer|21ID00011200|4/20/2007|9/30/2026|One Katherine Street||Little Ferry|NJ|07643|Bergen|earcari@aiarchs.com|Active|
+EILEEN S MCCANDLISH|Eileen|S|McCandlish||Interior Designers|Interior Designer||||Saums Interiors|75 Princeton Avenue|Hopewell|NJ|08525|Mercer||Deleted|
+EILEEN THERESA MASCIARELLI|Eileen|Theresa|Masciarelli||Interior Designers|Interior Designer|21ID00035200|3/27/2008|9/30/2024|6159 Palomino Drive||Allentown|PA|18106|Lehigh|ileenmasci@aol.com|Inactive|
+EILEEN ULRICH|Eileen||Ulrich||Interior Designers|Interior Designer|21ID00017800|8/1/2007|9/30/2024|PO Box 3272||South Amboy|NJ|08879|Middlesex|sunnyday1717@gmail.com|Expired|
+ELAINE M DILLON|Elaine|M|Dillon||Interior Designers|Interior Designer||||29 Seven Oaks Circle||Madison|NJ|07940|Morris||Deleted|
+ELAINE W MINERVINI|Elaine|W|Minervini||Interior Designers|Interior Designer||||Esprit Decor|107 James Street|Westwood|NJ|07675|Bergen||Pending|
+ELEANOR A BRACHFELD|Eleanor|A|Brachfeld||Interior Designers|Interior Designer||||Designs By Ellie Inc|22 Farm Tree Road|Manalapan|NJ|07726|Monmouth||Denied|
+ELINA ELNATANOVA|Elina||Elnatanova||Interior Designers|Interior Designer||||11 Redcoat Dr.||East Brunswick|NJ|08816|Middlesex|studio@er-design-llc.com|Pending|
+ELISE J BLATT|Elise|J|Blatt||Interior Designers|Interior Designer|21ID00020400|9/11/2007|9/30/2026|41 Watchung Plaza|83|Montclair|NJ|07042|Essex|studiosquare@comcast.net|Active|
+ELIZABETH H MCALPIN|Elizabeth|H|McAlpin||Interior Designers|Interior Designer|21ID00045600|3/21/2011|9/30/2020|5 Armstrong Road||Morristown|NJ|07960|Morris||Expired|
+ELIZABETH J SCHMITT|Elizabeth|J|Schmitt||Interior Designers|Interior Designer|21ID00015000|6/6/2007|9/30/2012|Elizabeth J Schmitt|151 Dakota Drive|Lafayette|NJ|07848|Sussex|topcats4@earthlink.net|Expired|
+ELIZABETH L HUMPHRY|Elizabeth|L|Humphry||Interior Designers|Interior Designer|21ID00001800|11/29/2006|9/30/2026|5 Rogers Rd||Far Hills|NJ|07931|Somerset|lizhumphry@chathaminteriors.com|Active|
+ELIZABETH M IMBRO|Elizabeth|M|Imbro||Interior Designers|Interior Designer|21ID00004500|12/15/2006|9/30/2016|1209 Lakeside Drive East||Highland Lakes|NJ|07422|Sussex|lizimbro@ptd.net|Expired|
+ELIZABETH MACKEN SAN FILIPPO|Elizabeth|Macken|San Filippo||Interior Designers|Interior Designer|21ID00034200|3/19/2008|9/30/2026|12 Hickory Lane||Freehold|NJ|07728|Monmouth|beth@sanfilippo.com|Active|
+ELIZABETH V DRAKE|Elizabeth|V|Drake||Interior Designers|Interior Designer|21ID00030700|1/25/2008|9/30/2020|124 Cold Hill Road||Mendham|NJ|07945|Morris|edrake@elizabeth-drake.com|Expired|
+ELKE B MERZ|Elke|B|Merz||Interior Designers|Interior Designer|21ID00014800|6/6/2007|9/30/2014|A&A design|1 Harris Park|Red Bank|NJ|07701|Monmouth|elkebmerz@aol.com|Expired|
+ELLEN BROUNSTEIN|Ellen||Brounstein||Interior Designers|Interior Designer||||235 Regaita Drive||Jupiter|FL|33477|Palm Beach||Withdrawn|
+ELLEN MULLER|Ellen||Muller||Interior Designers|Interior Designer|21ID00027600|11/21/2007|9/30/2012|1501 Ocean Ave|1811|Asbury Park|NJ|07712|Monmouth|emuller@mullerassociates.com|Expired|
+EMILIA KARAKOWSKI|Emilia||Karakowski||Interior Designers|Interior Designer|21ID00003600|11/30/2006|9/30/2008|1763 New Bedford Road||Wall|NJ|07719|Monmouth||Expired|
+ENRICO MIGLIORELLI|Enrico||Migliorelli||Interior Designers|Interior Designer||||27 Walthery Avenue||Ridgewood|NJ|07450|Bergen||Deleted|
+ERIC ALLEN COHEN|Eric|Allen|Cohen||Interior Designers|Interior Designer||||EA Cohen Architecture LLC|608 Cookman Avenue|Asbury Park|NJ|07712|Monmouth||Deleted|
+ERIC L WAGNER|Eric|L|Wagner||Interior Designers|Interior Designer|21ID00024800|10/29/2007|9/30/2012|Kellenyi Johnson Wagner|21 Peters Place|Red Bank|NJ|07701|Monmouth|EWAGNER@KJW.COM|Expired|
+ERIC L WAGNER|Eric|L|Wagner||Interior Designers|Interior Designer||||Kellenyi Johnson Wagner|21 Peters Place|Red Bank|NJ|07701|Monmouth|EWAGNER@KJW.COM|Reinstatement Pending|
+ERICA LYNN GORDON|Erica|Lynn|Gordon||Interior Designers|Interior Designer|21ID00034400|3/19/2008|9/30/2026|204 Central Avenue||Ocean City|NJ|08226|cape may|gordon.erica@gmail.com|Active|
+ERIN JIMENEZ|Erin||Jimenez||Interior Designers|Interior Designer|21ID00048000|2/11/2016|9/30/2018|33 Winthrop Road||Edison|NJ|08817|Middlesex|erinjmnz@gmail.com|Expired|
+ERIN MICHELLE BRODHEAD|Erin|Michelle|Brodhead||Interior Designers|Interior Designer|21ID00051800|2/12/2024|9/30/2026|3005 241st Ave SE||Sammamish|WA|98075|King|erin@eb-creative.com|Active|
+ERIN O'DONNELL|Erin||O'Donnell||Interior Designers|Interior Designer|21ID00053100|12/12/2025|9/30/2026|72 Morris Court||South Amboy|NJ|08879|Middlesex|efodonnell24@gmail.com|Active|
+ETTA H LITROFF|Etta|H|Litroff||Interior Designers|Interior Designer||||52 Woodcrest Drive||Woodcliff Lake|NJ|07677|Bergen||Deleted|
+FANG ZHAO|Fang||Zhao||Interior Designers|Interior Designer|21ID00023700|10/29/2007|9/30/2010|21 Rider Court||Newark|NJ|07103|Essex||Expired|
+FAY W LOGAN|FAY|W|LOGAN||Interior Designers|Interior Designer|21ID00012800|4/20/2007|9/30/2018|136 Westervelt Avenue||Tenafly|NJ|07670|Bergen|faywlogan@gmail.com|Expired|
+FELICIA R ZWEBNER|Felicia|R|Zwebner||Interior Designers|Interior Designer||||Art de Triomphe, LLC|588 South Forest Drive|Teaneck|NJ|07666|Bergen||Pending|
+FERN R STRICH|Fern|R|Strich||Interior Designers|Interior Designer||||40-18 Marie Court||Fair Lawn|NJ|07410|Bergen||Deleted|
+FERNANDO FERNANDEZ|FERNANDO||FERNANDEZ||Interior Designers|Interior Designer|21ID00020100|9/11/2007|9/30/2010|2302 Palisade Avenue||Weehawken|NJ|07086|Hudson||Expired|
+FERRUCCIO J BABARCICH|Ferruccio|J|Babarcich||Interior Designers|Interior Designer|21ID00022900|10/4/2007|9/30/2016|1539 13th Street||Fort Lee|NJ|07024|Bergen|fb.pfd@verizon.net|Expired|
+FLORENCE BERCARICH|Florence||Bercarich||Interior Designers|Interior Designer||||26 Valley Road||Sparta|NJ|07871|Sussex||Deleted|
+FLORENCE JEFFERS BARBER|Florence|Jeffers|Barber||Interior Designers|Interior Designer||||1420 locust st,|#310|PHILADELPHIA|PA|19102|PHILADELPHIA|fjb@flossbarber.com|Pending|
+FRANCES L CRANDALL|Frances|L|Crandall||Interior Designers|Interior Designer||||4 Carriage Trail||Princeton|NJ|08540|Somerset||Deleted|
+FRANCES M MAENZA|Frances|M|Maenza||Interior Designers|Interior Designer||||20 Wood Glen Way||Boonton|NJ|07005|Morris||Deleted|
+FRANCES P VISCUSO|Frances|P|Viscuso||Interior Designers|Interior Designer||||19 Eckert Farm Road||Saddle River|NJ|07458|Bergen||Pending|
+FRANCINE PARAGANO|Francine||Paragano||Interior Designers|Interior Designer||||21 Pleasant Valley Road||Mendham|NJ|07945|Morris||Deleted|
+FRANCIS C KLEIN|FRANCIS|C|KLEIN||Interior Designers|Interior Designer|21ID00018900|9/11/2007|9/30/2026|14 Summit Street||Glen Ridge|NJ|07028|Essex|francis@franciscklein.com|Active|
+FRANK ALAN MESSINEO|Frank|Alan|Messineo||Interior Designers|Interior Designer|21ID00034500|3/19/2008|9/30/2026|Solutions Architecture|96 Pompton Ave|Verona|NJ|07044|Essex|fm@solutions-arch.com|Active|
+FRANK C GRAMIERI|Frank|C|Gramieri||Interior Designers|Interior Designer|21ID00008300|3/9/2007|9/30/2022|1100 CORNWALL ROAD|SUITE 212|Monmouth Junction|NJ|08852|Middlesex|fgramieri@gdsinc.net|Expired|
+FRANK DELLEDONNE|Frank||DelleDonne||Interior Designers|Interior Designer||||12 Arden Place||Summit|NJ|07901|Union||Pending|
+FRANK J BELL III|Frank|J|Bell III||Interior Designers|Interior Designer|21ID00043700|12/10/2009|9/30/2012|37 Quakertown Road||Pittstown|NJ|08867|Hunterdon|frank@bellarchitect.com|Expired|
+FRANK J MINNELLA|Frank|J|Minnella||Interior Designers|Interior Designer|21ID00001200|11/16/2006|9/30/2014|9 Carlisle Road||Branchburg|NJ|08876|Somerset||Expired|
+FRANK M TRUILO|Frank|M|Truilo||Interior Designers|Interior Designer|21ID00020000|9/11/2007|9/30/2012|Frank Truilo Architect LLC|8 Martin Place|Chatham|NJ|07928|Morris||Inactive|
+FRANK M WARR|FRANK|M|WARR||Interior Designers|Interior Designer|21ID00021000|10/4/2007|9/30/2022|124 Main St||Newton|NJ|07860|Sussex|frankw@hqwllc.com|Expired|
+FRANK X MOYA|Frank|X|Moya||Interior Designers|Interior Designer||||301 East 76st Street|Apt. 9-10|New York|NY|10021|New York||Deleted|
+FRED R KLENK|Fred|R|Klenk||Interior Designers|Interior Designer|21ID00029900|1/25/2008|9/30/2026|684 Route 208||Franklin Lakes|NJ|07417|Bergen|fred@klenkarchitect.com|Active|
+FREDERICK H ROOT|Frederick|H|Root||Interior Designers|Interior Designer||||10 Joliet Street||Oldwick|NJ|08858|Hunterdon||Deleted|
+FREDERICK T WAWRA|Frederick|T|Wawra||Interior Designers|Interior Designer||||70 Tamarack Road||Belvidere|NJ|07823|Warren||Deleted|
+GABRIEL MASSA|Gabriel||Massa||Interior Designers|Interior Designer|21ID00008600|3/9/2007|9/30/2012|27 Buttonwood Drive||Shrewsbury|NJ|07702|Monmouth||Expired|
+GAIL WHITING|Gail||Whiting||Interior Designers|Interior Designer|21ID00038700|7/29/2008|9/30/2026|PO Box 252||Bedminster|NJ|07921|Somerset|gwhiting@designconsultantsnj.com|Active|
+GALE YOUNGWORTH|Gale||Youngworth||Interior Designers|Interior Designer|21ID00014200|6/6/2007|9/30/2020|480 Valley Rd||Upper Montclair|NJ|07043|Essex|Gale@youngworthdesign.com|Expired|
+GALINA UBOGIY|Galina||Ubogiy||Interior Designers|Interior Designer|21ID00035100|3/27/2008|9/30/2026|15 Copperfield Court||Ocean|NJ|07712|Monmouth|galina@galinadesigngroup.com|Active|
+GARY C MEEHAN|Gary|C|Meehan||Interior Designers|Interior Designer||||1530 Palisade Avenue 20P||Fort Lee|NJ|07024|Bergen||Deleted|
+GARY J LAPERA|GARY|J|LAPERA||Interior Designers|Interior Designer|21ID00005600|12/15/2006|9/30/2024|19 East Delaware Avenue||Pennington|NJ|08534|Mercer|grylapera@yahoo.com|Expired|
+GARY KLIESCH|GARY||KLIESCH||Interior Designers|Interior Designer|21ID00025000|10/29/2007|9/30/2026|GK+A Architects|36 Ames Avenue|Rutherford|NJ|07070|Bergen|gkliesch@gkanda.biz|Active|
+GEORGE F SINCOX|George|F|Sincox||Interior Designers|Interior Designer|21ID00036800|4/14/2008|9/30/2022|414 First Street||Westfield|NJ|07090|Union|sincoxaia@att.net|Expired|
+GEORGE J KIMMERLE|George|J|Kimmerle||Interior Designers|Interior Designer||||47 Roxitilus Road||Mendham|NJ|07945|Morris||Deleted|
+GEORGIE L SKOVER|Georgie|L|Skover||Interior Designers|Interior Designer||||66 Cedar Lane||Princeton|NJ|08540|Mercer||Deleted|
+GEORGINA M DELILLO|Georgina|M|DeLillo||Interior Designers|Interior Designer||||31 Cloverhill Place||Montclair|NJ|07042|Essex||Deleted|
+GERARD RAYMOND MADDALENA|Gerard|Raymond|Maddalena||Interior Designers|Interior Designer|21ID00010600|4/20/2007|9/30/2026|4 Meadow Court||New Providence|NJ|07974|Union||Active|
+GERI D POZNER|Geri|D|Pozner||Interior Designers|Interior Designer||||7 Eli Circle||Morganville|NJ|07751|Monmouth||Deleted|
+GINA A BEHRLE|Gina|A|Behrle||Interior Designers|Interior Designer|21ID00007600|12/15/2006|9/30/2026|614 Mountain Road||Kinnelon|NJ|07405|Morris|gina@gbdesignllc.com|Active|
+GINA L JOHNSTON|Gina|L|Johnston||Interior Designers|Interior Designer|21ID00045700|3/21/2011|9/30/2016|16869 SW 65th Avenue #124||Lake Oswego|OR|97035|Clackamas|glj.johnstondesign@gmail.com|Expired|
+GLEN R POTTER|GLEN|R|POTTER||Interior Designers|Interior Designer|21ID00027100|11/21/2007|9/30/2026|517 Homer Terrace||Union|NJ|07083|Union|grpotter@potterarchitects.com|Active|
+GLENN A ARBESFELD|Glenn|A|Arbesfeld||Interior Designers|Interior Designer|21ID00012100|4/20/2007|9/30/2026|127 Dunham Avenue||South Plainfield|NJ|07080|Middlesex|garbesfeld@gmail.com|Active|
+GRACE E LYNCH|Grace|E|Lynch||Interior Designers|Interior Designer|21ID00028000|11/21/2007|9/30/2026|676 Valley Road||Upper Montclair|NJ|07043|Essex||Active|
+GRANT COLSON PEATMAN|Grant|Colson|Peatman||Interior Designers|Interior Designer|21ID00019700|9/11/2007|9/30/2026|15 Dominion Drive||Marlton|NJ|08053|Burlington|gpeatman@gmail.com|Active|
+GREGG S SONNENFELD|Gregg|S|Sonnenfeld||Interior Designers|Interior Designer|21ID00030600|1/25/2008|9/30/2022|53 Main Street||Holmdel|NJ|07733|Monmouth||Expired|
+GREGORY SOMJEN|GREGORY||SOMJEN||Interior Designers|Interior Designer|21ID00019900|9/11/2007|9/30/2026|Parette Somjen Architects LLC|439 Route 46 East|Rockaway|NJ|07866|Morris|gsomjen@planetpsa.com|Active|
+GREGORY WILLIAM FELLER|Gregory|William|Feller||Interior Designers|Interior Designer|21ID00026600|11/21/2007|9/30/2010|673 Schoharle Turnpike||Athens|NY|12015|Greene|greg@fellerdesign.com|Expired|
+GRETA GOSS|Greta||Goss||Interior Designers|Interior Designer||||404 Grove Street||Montclair|NJ|07043|Essex||Deleted|
+GWEN B NAGORSKY|Gwen|B|Nagorsky||Interior Designers|Interior Designer||||Directions in Design Inc|3 Emily Place|Long Valley|NJ|07853|Morris||Deleted|
+HAIDY JOSEPH FOUAD KELA SAID|Haidy|Joseph fouad|Kela Said||Interior Designers|Interior Designer|21ID00052700|5/7/2025|9/30/2026|720 Ringwood Ave||Pompton Lakes|NJ|07442|Passaic|hkela91@gmail.com|Active|
+HANS WEBER|Hans||Weber||Interior Designers|Interior Designer|21ID00007800|12/15/2006|9/30/2024|19 Dogwood Lane||Hazlet|NJ|07730|Monmouth|hweb111@yahoo.com|Expired|
+HAROLD J BANKER|Harold|J|Banker||Interior Designers|Interior Designer|21ID00039600|8/26/2008|9/30/2020|139 Beech Court||Glassboro|NJ|08028|Gloucester|hbanker1@verizon.net|Expired|
+HARRY A DIFAZIO|Harry|A|DiFazio||Interior Designers|Interior Designer||||DiFazio Architects|515 Whitehorse Pike|Haddon Heights|NJ|08035|Camden||Deleted|
+HARRY E WRIGHT|Harry|E|Wright||Interior Designers|Interior Designer||||215 Princeton Avenue||Stratford|NJ|08084|Camden||Pending|
+HEATHER CLAIRE DINSFRIEND|Heather|Claire|Dinsfriend||Interior Designers|Interior Designer|21ID00012700|4/20/2007|9/30/2008|8 Lake Shore Drive||Montville|NJ|07065|Morris||Expired|
+HEATHER CLAIRE DINSFRIEND|Heather|Claire|Dinsfriend||Interior Designers|Interior Designer||||8 Lake Shore Drive||Montville|NJ|07065|Morris||Reinstatement Pending|
+HELEN GELLER|Helen||Geller||Interior Designers|Interior Designer|21ID00025900|11/5/2007|9/30/2026|440 Prospect Ave||Neptune|NJ|07753|Monmouth|hgeller2@gmail.com|Active|
+HELEN M LOGAN|HELEN|M|LOGAN||Interior Designers|Interior Designer|21ID00018500|9/11/2007|9/30/2024|136 Westervelt Avenue|(home address of contact)|Tenafly|NJ|07670|Bergen|fhlogan@optonline.net|Expired|
+HELEN M TORRIS|Helen|M|Torris||Interior Designers|Interior Designer|21ID00049400|4/1/2019|9/30/2022|Abode Consulting|88 Montclair Ave|Montclair|NJ|07042|Essex|htorris@gmail.com|Expired|
+HELENE B TROUM|Helene|B|Troum||Interior Designers|Interior Designer||||Helene Troum Interiors|29 Dexter Drive North|Basking Ridge|NJ|07920|Somerset||Deleted|
+HELENE M REICHLIN|Helene|M|Reichlin||Interior Designers|Interior Designer||||9 Kevin Road||Scotch Plains|NJ|07076|Union||Deleted|
+HELENE S GOODMAN|Helene|S|Goodman||Interior Designers|Interior Designer|21ID00038800|7/29/2008|9/30/2026|Goodman Design Studio|7 Briarwood Road|Rumson|NJ|07760|Monmouth|h.goodman@comcast.net|Active|
+HENRY A KELLER|Henry|A|Keller||Interior Designers|Interior Designer||||PO Box 117||Sparta|NJ|07871|Sussex||Deleted|
+HENRY L TUTTMAN|Henry|L|Tuttman||Interior Designers|Interior Designer||||868 Goffle Road||Hawthorne|NJ|07506|Passaic||Deleted|
+HILLARY B SWEIG|Hillary|B|Sweig||Interior Designers|Interior Designer|21ID00033200|3/13/2008|9/30/2026|343 East 74th Street|18B|New York|NY|10021|New York|TessSweig@aol.com|Active|
+HOLLY N RICKERT|Holly|N|Rickert||Interior Designers|Interior Designer||||565 Covington Place||Wyckoff|NJ|07481|Bergen||Deleted|
+HONG JIN|Hong||Jin||Interior Designers|Interior Designer|21ID00032600|2/19/2008|9/30/2026|14 Rale Terrace||Livingston|NJ|07039|Essex|hjin00@gmail.com|Active|
+HOPE MARY SFERRA|Hope|Mary|Sferra||Interior Designers|Interior Designer|21ID00026800|11/21/2007|9/30/2026|8 Smoke Rise Lane||Bedminster|NJ|07921|Somerset|hope@hopesferrainteriors.com|Active|
+HOWARD DOBELLE|Howard||Dobelle||Interior Designers|Interior Designer|21ID00020200|9/11/2007|9/30/2010|2100 Linwood Avenue #20W||Fort Lee|NJ|07024|Bergen||Expired|
+IRWIN H KIZEL|Irwin|H|Kizel||Interior Designers|Interior Designer||||Jarmel Kizel Architects & Engineers Inc.|42 Okner Parkway|Livingston|NJ|07039|Essex||Deleted|
+IVEE FROMKIN|Ivee||Fromkin||Interior Designers|Interior Designer||||I. Fromkin Interiors|1 Channel Drive|Monmouth Beach|NJ|07750|Monmouth||Denied|
+J.  PAIGE BLOOM|J.  Paige||Bloom||Interior Designers|Interior Designer|21ID00037700|4/28/2008|9/30/2018|698 Sackett Street|Apt. 3R|Brooklyn|NY|11217|Kings|jpaigebloom@gmail.com|Inactive|
+JACK G RUTHAZER|Jack|G|Ruthazer||Interior Designers|Interior Designer||||5 Bancroft Place||Fair Lawn|NJ|07410|Bergen||Pending|
+JACOB I SOLOMON|Jacob|I|Solomon||Interior Designers|Interior Designer||||GK+A Architects |36 Ames Avenue|Rutherford|NJ|07070|Bergen||Deleted|
+JACQUELINE E PRUSKOWSKI|Jacqueline|E|Pruskowski||Interior Designers|Interior Designer||||17 Forest Drive||Warren|NJ|07059|Somerset||Deleted|
+JACQUELINE GERMANY|Jacqueline||Germany||Interior Designers|Interior Designer||||36 Canon Street||West Orange|NJ|07052|Essex||Pending|
+JACQUELINE P RIBLE|Jacqueline|P|Rible||Interior Designers|Interior Designer|21ID00000800|11/16/2006|9/30/2010|3200 Brighton Avenue||Wall|NJ|07719|Monmouth||Inactive|
+JACQUELYN B FISHER|Jacquelyn|B|Fisher||Interior Designers|Interior Designer||||7201 4th Avenue #B12||Brooklyn|NY|11209|Kings||Deleted|
+JAE S PAK|Jae|S|Pak||Interior Designers|Interior Designer||||5 Bradley Place||Closter|NJ|07624|Bergen||Deleted|
+JAEHO SONG|Jaeho||Song||Interior Designers|Interior Designer|21ID00014000|6/6/2007|9/30/2014|523 2nd Street|First Floor|Palisades Park|NJ|07650|Bergen||Expired|
+JAMES A GATSCH JR.|James|A|Gatsch Jr.||Interior Designers|Interior Designer|21ID00022300|10/4/2007|9/30/2010|13 Teak Lane||Princeton|NJ|08540|Mercer|jgatsch@yahoo.com|Inactive|
+JAMES A LAVALLE|James|A|LaValle||Interior Designers|Interior Designer||||49 Branford Circle||Tinton Falls|NJ|07724|Monmouth||Deleted|
+JAMES F BUTLER III|JAMES|F|BUTLER III||Interior Designers|Interior Designer|21ID00006500|12/15/2006|9/30/2026|2 Forest Drive||Middletown|NJ|07748|Monmouth|jfb@st-architects.com|Active|
+JAMES INZERO|James||Inzero||Interior Designers|Interior Designer|21ID00008500|3/9/2007|9/30/2026|500 Bay Ave|Second Floor|Point Pleasant Beach|NJ|08742|Ocean|jinzero72@gmail.com|Active|
+JAMES J MONTEFORTE|JAMES|J|MONTEFORTE||Interior Designers|Interior Designer|21ID00028300|11/21/2007|9/30/2026|733 Highway 35||Ocean|NJ|07712|Monmouth|info@mas-aia.com|Active|
+JAMES P O'BRIEN|JAMES|P|O'BRIEN||Interior Designers|Interior Designer|21ID00019400|9/11/2007|9/30/2026|666 Main Road #10||Towaco|NJ|07082|Morris|jim@jimobrienarchitects.com|Active|
+JAMES R CLINE|James|R|Cline||Interior Designers|Interior Designer|21ID00000400|5/24/2006|9/30/2016|Jim Cline Interiors LLC|201 Coldspring Lane|Bridgewater|NJ|08807|Somerset|jcline@jimclineinteriors.com|Expired|
+JAMIE FEORINO|Jamie||Feorino||Interior Designers|Interior Designer|21ID00011400|4/20/2007|9/30/2026|26 Crossway||Clinton|NJ|08809|Hunterdon|pumpkin26@comcast.net|Active|
+JANE A CASALE|Jane|A|Casale||Interior Designers|Interior Designer|21ID00041800|2/11/2009|9/30/2026|242 South State Street||Newtown|PA|18940|Bucks|jcasale@bfifurniture.com|Active|
+JANE C RIEDEL|Jane|C|Riedel||Interior Designers|Interior Designer|21ID00030500|1/25/2008|9/30/2014|2900 Park Newport|Apt 337|Newport Beach|CA|92660|Orange|coryellinteriors@gmail.com|Inactive|
+JANE R MANNING|Jane|R|Manning||Interior Designers|Interior Designer|21ID00049200|10/4/2018|9/30/2026|Manning Design Group LLC|10 Deal Lake Court|Asbury Park|NJ|07712|Monmouth|jana@manningdesigngroup.com|Active|
+JANET A DIESER|Janet|A|Dieser||Interior Designers|Interior Designer|21ID00031800|1/25/2008|9/30/2024|811 Edge Park Drive||Haddonfield|NJ|08033|Camden|janetdieser@comcast.net|Expired|
+JANET M SCHWARTZ|Janet|M|Schwartz||Interior Designers|Interior Designer|21ID00040100|10/22/2008|9/30/2014|20 Greenbrier Road||Green Brook|NJ|08812|Middlesex|janetschwartz@optonline.net|Inactive|
+JANETTE M RAY|Janette|M|Ray||Interior Designers|Interior Designer|21ID00047400|2/6/2014|9/30/2026|Davis Partnership|2901 Blake Street|Denver|CO|80205|Denver|janette.ray@davispartnership.com|Active|
+JANIS S EVANS|Janis|S|Evans||Interior Designers|Interior Designer||||120 Holland Road||Far Hills|NJ|07931|Somerset||Deleted|
+JASON J BONURA|Jason|J|Bonura||Interior Designers|Interior Designer||||Innovative Home Designs|30 Prescott Street|Jersey City|NJ|07304|Hudson|innovativehomed@gmail.com|Pending|
+JAY I BEISPIEL|Jay|I|Beispiel||Interior Designers|Interior Designer|21ID00004700|12/15/2006|9/30/2026|112 Stephenville Pkwy||Edison|NJ|08820|Middlesex|jaybeispiel@gmail.com|Active|
+JEAN A WHITE|Jean|A|White||Interior Designers|Interior Designer|21ID00008900|3/9/2007|9/30/2024|20 Woodside Avenue||Haledon|NJ|07508|Passaic|jawhite2@optonline.net|Expired|
+JEAN M NERI|Jean|M|Neri||Interior Designers|Interior Designer||||774 Iron Latch Road||Franklin Lakes|NJ|07417|Bergen||Denied|
+JEAN M USTORF|Jean|M|Ustorf||Interior Designers|Interior Designer||||Jean Edwards Interiors|14 North Franklin Turnpike|Ho Ho Kus|NJ|07423|Bergen||Deleted|
+JEANNE M BENNER|Jeanne|M|Benner||Interior Designers|Interior Designer||||223 Ronan Way||Neshanic Station|NJ|08853|Somerset||Deleted|
+JEANNIE E FULTON|Jeannie|E|Fulton||Interior Designers|Interior Designer||||19 Van Nostrand Lane||West Milford|NJ|07480|Passaic||Deleted|
+JEANNINE PODESTA|Jeannine||Podesta||Interior Designers|Interior Designer|21ID00004800|12/15/2006|9/30/2026|PO Box 226||Annandale|NJ|08801|Hunterdon||Active|
+JEFFREY A THOMAS|Jeffrey|A|Thomas||Interior Designers|Interior Designer||||Kitchen Cabinet Gallery T/A Atlantic Woodworking Services|35 Mine Street|Flemington|NJ|08822|Hunterdon||Deleted|
+JEFFREY BROOKS|Jeffrey||Brooks||Interior Designers|Interior Designer||||54 Schooleys Mount Road||Long Valley|NJ|07853|Morris||Deleted|
+JEFFREY E KRACHT|Jeffrey|E|Kracht||Interior Designers|Interior Designer|21ID00004000|12/15/2006|9/30/2012|JK Interiors LLC|61 McCosh Road|Clifton|NJ|070432103|Essex|Jeffrey@JKInteriorsASID.com|Expired|
+JEFFREY L BRYANT|JEFFREY|L|BRYANT||Interior Designers|Interior Designer|21ID00032300|2/19/2008|9/30/2024|1206 Narrumson Road||Manasquan|NJ|08736|Monmouth|jlbryant_aia@hotmail.com|Expired|
+JEFFREY L MCCUE|Jeffrey|L|McCue||Interior Designers|Interior Designer|21ID00028900|12/12/2007|9/30/2012|346 Grove Street|Apt #4R|Jersey City|NJ|07302|Hudson|jlmccue@verizon.net|Expired|
+JEFFREY L MCCUE|Jeffrey|L|McCue||Interior Designers|Interior Designer||||346 Grove Street|Apt #4R|Jersey City|NJ|07302|Hudson|jlmccue@verizon.net|Reinstatement Pending|
+JEFFREY W WYNKOOP|Jeffrey|W|Wynkoop||Interior Designers|Interior Designer||||334 41st Street||Brigantine|NJ|08203|Atlantic||Deleted|
+JENNIFER D PACCA-ZDANKOWSKI|Jennifer|D|Pacca-Zdankowski||Interior Designers|Interior Designer|21ID00022000|10/4/2007|9/30/2008|63 Oaktrail Road||Hillsdale|NJ|07642|Bergen||Inactive|
+JENNIFER I NILSEN|Jennifer|I|Nilsen||Interior Designers|Interior Designer||||3550 Doe Ruh Church Road||East Fallowfield Township|PA|19320|Chester|jinelsen@att.net|Deleted|
+JENNIFER L GLASS|Jennifer|L|Glass||Interior Designers|Interior Designer|21ID00048200|7/29/2016|9/30/2026|Interior Design Associates, Inc.|618 Church Street, Ste 400|Nashville|TN|37219|Davidson||Active|
+JEROME L EBEN|Jerome|L|Eben||Interior Designers|Interior Designer|21ID00021400|10/4/2007|9/30/2026|26 Walker Road||West Orange|NJ|07052|Essex|jlebenaia@gmail.com|Active|
+JESSICA BAUER|Jessica||Bauer||Interior Designers|Interior Designer|21ID00046700|12/21/2012|9/30/2026|Edge Design Studio LLC|54 Linden Avenue|Haddonfield|NJ|08033|Camden|jbauer.eds@gmail.com|Active|
+JILL JEFFERS|Jill||Jeffers||Interior Designers|Interior Designer|21ID00039400|8/26/2008|9/30/2012|207 Churchill Downs Court||Mount Laurel|NJ|08054|Burlington||Expired|
+JILL SCHIPANI|Jill||Schipani||Interior Designers|Interior Designer|21ID00012900|4/20/2007|9/30/2026|87 Ida Lane||Brick|NJ|08724|Ocean|jschipani87@comcast.net|Active|
+JILL T RYAN|Jill|T|Ryan||Interior Designers|Interior Designer|21ID00002300|11/29/2006|9/30/2026|10 Pondview Dr||Tinton Falls|NJ|07724|Monmouth|jill@jillryaninteriors.com|Active|
+JO ANN ALSTON|Jo Ann||Alston||Interior Designers|Interior Designer|21ID00001700|11/29/2006|9/30/2026|43 Hurlingham Club Road||Far Hills|NJ|07931|Somerset|joann@jstephensinteriors.com|Active|
+JO ELLEN JAMESON|Jo Ellen||Jameson||Interior Designers|Interior Designer|21ID00026500|11/21/2007|9/30/2026|100 Meadowbrook Road||Randolph|NJ|07869|Morris|jojameson@optonline.net|Active|
+JOAN A RAVASY|Joan|A|Ravasy||Interior Designers|Interior Designer|21ID00018600|9/11/2007|9/30/2012|188 Cokesbury Road||Lebanon|NJ|08833|Hunterdon|designdiva.aucourant@embarqmail.com|Inactive|
+JOAN A RAVASY|Joan|A|Ravasy||Interior Designers|Interior Designer||||188 Cokesbury Road||Lebanon|NJ|08833|Hunterdon|designdiva.aucourant@embarqmail.com|Reinstatement Pending|
+JOAN E MARTINELLI|Joan|E|Martinelli||Interior Designers|Interior Designer||||106 Hillside Avenue||Monsey|NY|10952|Rockland||Deleted|
+JOAN EISEN|Joan||Eisen||Interior Designers|Interior Designer|21ID00037800|4/28/2008|9/30/2010|3 Tennyson Court||Morristown|NJ|07960|Morris||Inactive|
+JOAN GEIGER NORKUS|Joan|Geiger|Norkus||Interior Designers|Interior Designer|21ID00036100|4/8/2008|9/30/2024|Boxwood LLC|29 North Point Drive|Colts Neck|NJ|07722|Monmouth|boxwoodllc@optonline.net|Expired|
+JOAN M CARUSO-RUMBOS|Joan|M|Caruso-Rumbos||Interior Designers|Interior Designer||||1007 Kresson Road||Cherry Hill|NJ|08003|Camden||Deleted|
+JOANN ELTRINGHAM|Joann||Eltringham||Interior Designers|Interior Designer|21ID00009600|3/9/2007|9/30/2016|44 Highboy Ct||Redbank|NJ|07701|Monmouth||Expired|
+JOANN MARIA MILLER|Joann|Maria|Miller||Interior Designers|Interior Designer||||21 Warwick Road||Parsippany|NJ|07054|Morris||Deleted|
+JOANNA L DAVANZO|Joanna|L|Davanzo||Interior Designers|Interior Designer||||2 Neptune Place||Sea Girt|NJ|08750|Monmouth||Deleted|
+JOANNE C TAORMINA|Joanne|C|Taormina||Interior Designers|Interior Designer||||2235 Laurie Court||Atco|NJ|08004|Camden||Deleted|
+JOHN A BUCHHOLZ|JOHN|A|BUCHHOLZ||Interior Designers|Interior Designer|21ID00039500|8/26/2008|9/30/2026|19077 Aqua Shore Drive||Fort Myers|FL|33913|Lee|mgb8933@hotmail.com|Active|
+JOHN A LIGGERO|John|A|Liggero||Interior Designers|Interior Designer||||Liggero Architecture LLC|469 Ramapo Valley Road|Oakland|NJ|07436|Bergen||Deleted|
+JOHN BURGDORFER|JOHN||BURGDORFER||Interior Designers|Interior Designer|21ID00036300|4/8/2008|9/30/2026|Netta Architects|1084 Route 22 West|Mountainside|NJ|07092|Union|jburgdorfer@nettaarchitects.com|Active|
+JOHN J GLAVIANO|John|J|Glaviano||Interior Designers|Interior Designer||||711 Rachael Drive||Mickleton|NJ|08056|Gloucester||Deleted|
+JOHN J SANTANASTASIO|John|J|Santanastasio||Interior Designers|Interior Designer|21ID00008800|3/9/2007|9/30/2022|331 Boulevard||Pompton Plains|NJ|07444|Morris|jsanti224@hotmail.com|Expired|
+JOHN K MARTIN|John|K|Martin||Interior Designers|Interior Designer||||33 Catamaran Court||Mount Arlington|NJ|07856|Morris||Deleted|
+JOHN M LIGNOS|JOHN|M|LIGNOS||Interior Designers|Interior Designer|21ID00012600|4/20/2007|9/30/2026|SNS Architects & Engineers, PC|1 Paragon Drive|Montvale|NJ|07645|Bergen|jlignos@sns-arch-eng.com|Active|
+JOHN M MATTIE|John|M|Mattie||Interior Designers|Interior Designer||||9 Wilson Way ||Ringoes|NJ|08551|Hunterdon||Deleted|
+JOHN P ZIETKIEWICZ|John|P|Zietkiewicz||Interior Designers|Interior Designer||||1 Hover Drive||Mount Arlington|NJ|07856|Morris||Deleted|
+JOHN S KEEN|John|S|Keen||Interior Designers|Interior Designer|21ID00024900|10/29/2007|9/30/2012|610 Lynnbrook Road||Nashville|TN|37215|Davidson||Expired|
+JOHN S MONTALTO|John|S|Montalto||Interior Designers|Interior Designer||||Massa Montalto Architects PC|3297 Route 66 |Neptune|NJ|07753|Monmouth||Deleted|
+JONATHAN YALIF|Jonathan||Yalif||Interior Designers|Interior Designer|21ID00036200|4/8/2008|9/30/2026|Jonathan Yalif Interior Design Inc.|219 Monmouth Street|Red Bank|NJ|07701|Monmouth|jy@jyinteriordesign.com|Active|
+JOSEPH A LEHMAN|Joseph|A|Lehman||Interior Designers|Interior Designer||||931 Route 73S||Marlton|NJ|08053|Burlington||Deleted|
+JOSEPH E SAPHIRE|Joseph|E|Saphire||Interior Designers|Interior Designer||||104 Denow Road||Lawrenceville|NJ|08648|Mercer||Deleted|
+JOSEPH F MAJOR|Joseph|F|Major||Interior Designers|Interior Designer||||107 Kohout Drive||Mahwah|NJ|07430|Bergen||Denied|
+JOSEPH F SARRA JR|JOSEPH|F|SARRA JR||Interior Designers|Interior Designer|21ID00008000|12/22/2006|9/30/2026|168 Cozy Lake Road||Oak Ridge|NJ|07438|Passaic|Jfsarchitect@optonline.net|Active|
+JOSEPH G MARRA JR|JOSEPH|G|MARRA JR||Interior Designers|Interior Designer|21ID00021500|10/4/2007|9/30/2016|22 Howard Blvd Ste 203||mt. Arlington|NJ|07856|Morris|josephmarraaia@verizon.net|Inactive|
+JOSEPH G TATTONI|JOSEPH|G|TATTONI||Interior Designers|Interior Designer|21ID00025300|11/5/2007|9/30/2026|11 Jefferson Road||Princeton|NJ|08540|Mercer|jtattoni@ikon5architects.com|Active|
+JOSEPH J MATIS|JOSEPH|J|MATIS||Interior Designers|Interior Designer|21ID00032200|2/19/2008|9/30/2024|MPM Studio LLC|8025 Black Horse Pike Suite 107|West Atlantic City|NJ|08232|Atlantic|jmatis@mpmstudio.com|Expired|
+JOSEPH J PALLANTE|Joseph|J|Pallante||Interior Designers|Interior Designer||||9 Preston Drive||Perrineville|NJ|08535|Monmouth||Deleted|
+JOSEPH L HAINES|JOSEPH|L|HAINES||Interior Designers|Interior Designer|21ID00033000|2/19/2008|9/30/2026|Dassa Haines Architectural Group|74 East Passaic Avenue Office 1|Nutley|NJ|07110|Essex|jh@dassahaines.com|Active|
+JOSEPH L MIRAGLIA|Joseph|L|Miraglia||Interior Designers|Interior Designer||||5 East Chestnut Avenue||Merchantville|NJ|08109|Camden||Deleted|
+JOSEPH P DEMARIA|Joseph|P|DeMaria||Interior Designers|Interior Designer||||111 River Road||Flanders|NJ|07836|Morris||Withdrawn|
+JOSEPH P SPECTOR|Joseph|P|Spector||Interior Designers|Interior Designer|21ID00020900|10/4/2007|9/30/2026|25 Parkway East||Bloomfield|NJ|07003|Essex|joseph@spectorinc.com|Active|
+JOSEPHINE MCEWAN|Josephine||McEwan||Interior Designers|Interior Designer||||184 Trotta Drive||New Milford|NJ|07646|Bergen||Deleted|
+JOY A YOUNG|Joy|A|Young||Interior Designers|Interior Designer|21ID00046200|7/13/2011|9/30/2022|56 Sutton Drive||Berkeley Heights|NJ|07922|Union|joyyoungdesign@icloud.com|Expired|
+JOYCE A GRABOW|Joyce|A|Grabow||Interior Designers|Interior Designer||||111 Spring Hill Circle||Wayne|NJ|07470|Passaic||Deleted|
+JUDI E CROOK|Judi|E|Crook||Interior Designers|Interior Designer|21ID00050000|5/26/2021|9/30/2026|Kaleidoscope Interior Design Inc|1601 State Hwy 35 - Ste 309|Middletown|NJ|07748|Monmouth|judijude@hotmail.com|Active|
+JUDI M SCHWARZ|Judi|M|Schwarz||Interior Designers|Interior Designer||||100 Winston Drive 15 DN||Cliffside Park|NJ|07010|Bergen||Denied|
+JUDITH A BOCKIUS|Judith|A|Bockius||Interior Designers|Interior Designer||||1830 Fernwood Drive||Woodbury|NJ|08096|Gloucester||Deleted|
+JUDITH A CHIRICO|Judith|A|Chirico||Interior Designers|Interior Designer||||59 Liberty Drive||Dayton|NJ|08810|Middlesex||Denied|
+JUDITH C MUMMA|JUDITH|C|MUMMA||Interior Designers|Interior Designer|21ID00011900|4/20/2007|9/30/2012|26 Lum Avenue||Chatham|NJ|07928|Morris||Expired|
+JUDITH C NEMETH|Judith|C|Nemeth||Interior Designers|Interior Designer|21ID00016600|6/14/2007|9/30/2010|Judie Nemeth Interiors|12 Village Court|Lawrenceville|NJ|08648|Mercer||Expired|
+JUDITH W FOSSHAGE|Judith|W|Fosshage||Interior Designers|Interior Designer|21ID00009900|3/9/2007|9/30/2020|16 Poplar Road||Demarest|NJ|07627|Bergen|j.fosshage@verizon.net|Expired|
+JUDY J SCHAFFNER|Judy|J|Schaffner||Interior Designers|Interior Designer||||909 Bristol Pike D7||Croydon|PA|19021|Bucks||Pending|
+JUDY L MILLER|Judy|L|Miller||Interior Designers|Interior Designer||||35-05 Southern Drive ||Fair Lawn|NJ|07410|Bergen||Denied|
+JUDY MASHBURN|Judy||Mashburn||Interior Designers|Interior Designer|21ID00035000|3/27/2008|9/30/2016|Judy Masburn LLC|410 Evernia Street|West Palm Beach|FL|33401|Palm Beach|judy@judymashburn.com|Expired|
+JULIA A DEVITA|Julia|A|DeVita||Interior Designers|Interior Designer||||MB3 Interior Design|16 Monmouth Street|Red Bank|NJ|07701|Monmouth||Deleted|
+JULIA A HORNER|Julia|A|Horner||Interior Designers|Interior Designer||||46 Green Heron Drive||Hackettstown|NJ|07840|Warren||Deleted|
+JULIE B ARONSON|Julie|B|Aronson||Interior Designers|Interior Designer|21ID00019200|9/11/2007|9/30/2026|Julie Aronson Design LLC|14 State Park Road|Chester|NJ|07930|Morris|juliearonson7@gmail.com|Active|
+JUNE K COWELL|June|K|Cowell||Interior Designers|Interior Designer||||29 Brookside Avenue||Caldwell|NJ|07006|Essex||Deleted|
+JUSTIN A MIHALIK|Justin|A|Mihalik||Interior Designers|Interior Designer||||31 Park Lane||Essex Fells|NJ|07021|Essex||Deleted|
+KALEENA LILLIAN VASILIK|Kaleena|Lillian|Vasilik||Interior Designers|Interior Designer|21ID00051500|5/15/2023|9/30/2026|50 Ironia Mendham Rd||Randolph|NJ|07869|Morris|kaleena.vasilik@gmail.com|Active|
+KAMLESH M SHAH|Kamlesh|M|Shah||Interior Designers|Interior Designer||||18 Lovell Drive||Plainsboro|NJ|08536|Middlesex||Deleted|
+KARA LYNNE HAAS|Kara|Lynne|Haas||Interior Designers|Interior Designer|21ID00046600|6/14/2012|9/30/2022|Kara Lynne Designs|121 Mountain Lake Rd|Belvidere|NJ|07823|Warren|khaas@karalynnedesigns.com|Inactive|
+KAREN J WENSCHHOF|Karen|J|Wenschhof||Interior Designers|Interior Designer|21ID00049000|12/15/2017|9/30/2026|The Nader Group|111 Mill Street|Hackettstown|NJ|07840|Warren|karen.wenschhof@thenadergroup.com|Active|
+KAREN K ALESSI|Karen|K|Alessi||Interior Designers|Interior Designer||||585 Bloomfield Avenue||West Caldwell|NJ|07006|Essex||Withdrawn|
+KAREN L BANNETT|Karen|L|Bannett||Interior Designers|Interior Designer||||34 Centre Street||Haddonfield|NJ|08033|Camden||Deleted|
+KAREN L CASHMAN|Karen|L|Cashman||Interior Designers|Interior Designer||||254 Plymouth Street||Madison|NJ|07940|Morris||Deleted|
+KAREN L DAROFF|Karen|L|Daroff||Interior Designers|Interior Designer||||1007 Livezey Lane||Philadelphia|PA|19119|Philadelphia||Pending|
+KAREN LEIGH BABB|Karen|Leigh|Babb||Interior Designers|Interior Designer|21ID00031200|1/25/2008|9/30/2026|3305 Seabrook Island Road||Johns Island|SC|29455|Charleston|klbabb@comcast.net|Active|
+KAREN M DUNCAN BONNER|Karen|M|Duncan Bonner||Interior Designers|Interior Designer|21ID00038300|6/17/2008|9/30/2026|P. O. Box 644||Solana Beach|CA|92075|San Diego|obl_architects@msn.com|Active|
+KAREN M TOPJIAN|Karen|M|Topjian||Interior Designers|Interior Designer|21ID00005800|12/15/2006|9/30/2026|38 Regency Circle||Englewood|NJ|07631|Bergen|mcmdesigns@gmail.com|Active|
+KAREN V NICHOLS|Karen|V|Nichols||Interior Designers|Interior Designer|21ID00000900|11/16/2006|9/30/2026|Michael Graves & Assoc|341 Nassau Street|Princeton|NJ|08540|Mercer|knichols@michaelgraves.com|Active|
+KARIN M GOLDSMITH|Karin|M|Goldsmith||Interior Designers|Interior Designer||||12 Yorke Road||Mountain Lakes|NJ|07046|Morris||Deleted|
+KARLA TRINCANELLO|Karla||Trincanello||Interior Designers|Interior Designer|21ID00002200|11/29/2006|9/30/2026|7 Old Farm Road||Cedar Knolls|NJ|07927|Morris|intdecinc@aol.com|Active|
+KATE LAUREN HAAS|Kate|Lauren|Haas||Interior Designers|Interior Designer|21ID00050800|8/8/2022|9/30/2026|15 Bethany Street||New Brunswick|NJ|07092|Middlesex|khaas@digrouparchitecture.com|Active|
+KATHERINE M COWLEY|Katherine|M|Cowley||Interior Designers|Interior Designer||||1108 Lakewood Road||Manasquan|NJ|08736|Monmouth|katherine.m.cawley@gmail.com|Pending|
+KATHLEEN ABRAMS|Kathleen||Abrams||Interior Designers|Interior Designer||||7 Idlewild Lane||Aberdeen|NJ|07747|Monmouth||Deleted|
+KATHLEEN J DICKELMAN|Kathleen|J|Dickelman||Interior Designers|Interior Designer||||950 Mountain Avenue||Bound Brook|NJ|08805|Somerset||Pending|
+KATHLEEN M JORDAN|Kathleen|M|Jordan||Interior Designers|Interior Designer|21ID00003200|11/30/2006|9/30/2026|715 N Graham St|Unit 503|Charlotte|NC|28202|Mecklenburg|katjmac704@gmail.com|Active|
+KATHLEEN M MAMOLEN|Kathleen|M|Mamolen||Interior Designers|Interior Designer|21ID00012500|4/20/2007|9/30/2018|2206 Cornwall Avenue||Northfield|NJ|08225|Atlantic||Expired|
+KATHLEEN S O'BRIEN|Kathleen|S|O'Brien||Interior Designers|Interior Designer||||62 Twin Brooks Road||Saddle River|NJ|07458|Bergen||Deleted|
+KATHRYN J SETTIMO|Kathryn|J|Settimo||Interior Designers|Interior Designer|21ID00050400|2/3/2022|9/30/2026|BiggDesigns LLC|131 E. Commerce Street|Milford|MI|48381|Oakland|ks@biggdesigns.com|Active|
+KAZUE SASAKI|Kazue||Sasaki||Interior Designers|Interior Designer|21ID00038100|5/13/2008|9/30/2014|17 Braidburn Way||Morristown|NJ|07960|Morris|kazuesasakinj@gmail.com|Expired|
+KEITH T CHAMBERS|KEITH|T|CHAMBERS||Interior Designers|Interior Designer|21ID00039000|7/29/2008|9/30/2026|110 Ferris Place||Hackettstown|NJ|07840|Warren|keithaia@chambersai.com|Active|
+KEITH W HOLLING|Keith|W|Holling||Interior Designers|Interior Designer||||1 Grove Lane||Green Pond|NJ|07435|Passaic||Pending|
+KENNETH A GRUSKIN|KENNETH|A|GRUSKIN||Interior Designers|Interior Designer|21ID00018700|9/11/2007|9/30/2026|294 Morris Avenue||Springfield|NJ|07081|Union||Active|
+KENNETH A MULLER|Kenneth|A|Muller||Interior Designers|Interior Designer|21ID00032900|2/19/2008|9/30/2010|Muller Associates|40 East 10th Street|New York|NY|10003|New York||Expired|
+KENNETH J STOYACK|Kenneth|J|Stoyack||Interior Designers|Interior Designer|21ID00037600|4/28/2008|9/30/2026|43 Orchard Street||Nutley|NJ|07110|Essex|kjsaia@rcn.com|Active|
+KENNETH J. FOX|Kenneth|J.|Fox||Interior Designers|Interior Designer|21ID00040200|10/22/2008|9/30/2016|Fox Architectural Design PC|546 State Route 10|Ledgewood|NJ|07852|Morris|design@foxarch.com|Expired|
+KENNETH JP WILKINSON III|Kenneth|JP|Wilkinson III||Interior Designers|Interior Designer|21ID00046300|12/21/2011|9/30/2018|4112 Darlington Street||Palm Beach Gardens|FL|33418|Palm Beach|kennethdavisinc@gmail.com|Expired|
+KERI J WOOD|Keri|J|Wood||Interior Designers|Interior Designer||||10 Scott Court|Apt. A1|Ridgefield Park|NJ|07660|Bergen||Pending|
+KERI T. TICKLE|Keri|T.|Tickle||Interior Designers|Interior Designer|21ID00049300|12/10/2018|9/30/2026|191 Pinckney Road||Little Silver|NJ|07739|Monmouth|keri@tickle-interiors.com|Active|
+KERRY M HART|Kerry|M|Hart||Interior Designers|Interior Designer||||4 Bernard Terrace||Little Silver|NJ|07739|Monmouth||Deleted|
+KEVIN C GORE|Kevin|C|Gore||Interior Designers|Interior Designer|21ID00011500|4/20/2007|9/30/2026|Kevin C Gore Architect|21 Grand Avenue|Palisades Park|NJ|07650|Bergen|kcgore@kcg-arch.com|Active|
+KEVIN G BYRNE|Kevin|G|Byrne||Interior Designers|Interior Designer|21ID00044200|1/29/2010|9/30/2024|400 South Ocean Blvd||Palm Beach|FL|33480|Palm Beach|kevin@kb-id.com|Expired|
+KEVIN WILKES|Kevin||Wilkes||Interior Designers|Interior Designer|21ID00022100|10/4/2007|9/30/2026|43 Reading Blvd||Belle Mead|NJ|08502|Somerset|kwilkes@pdguild.net|Active|
+KHOSRO HOUTAN|Khosro||Houtan||Interior Designers|Interior Designer||||269 Steel Manville Road||Egg Harbor Township|NJ|08234|Atlantic||Deleted|
+KIMBERLEY A SLATER|Kimberley|A|Slater||Interior Designers|Interior Designer||||Saums Interiors|75 Princeton Avenue|Hopewell|NJ|08525|Mercer||Deleted|
+KIMBERLY A BUNN|Kimberly|A|Bunn||Interior Designers|Interior Designer||||260 West Third Street|Suite 4|Moorestown|NJ|08057|Burlington||Deleted|
+KIMBERLY E WARMAN|Kimberly|E|Warman||Interior Designers|Interior Designer||||535 Locust Point Road||Locust|NJ|07760|Monmouth||Deleted|
+KINGSLEY BELCHER KNAUSS|Kingsley|Belcher|Knauss||Interior Designers|Interior Designer|21ID00032800|2/19/2008|9/30/2026|208 Lenox Avenue|#411|westfield|NJ|07090|Union|info@kbkinteriordesign.com|Active|
+KIRAN K DHALIWAL|Kiran|K|Dhaliwal||Interior Designers|Interior Designer|21ID00019600|9/11/2007|9/30/2026|Box 23||Scotch Plains|NJ|07076|Union|kiran@designalternativesllc.com|Active|
+KRISTEN R BENAVIDES|Kristen|R|Benavides||Interior Designers|Interior Designer|21ID00048600|3/28/2017|9/30/2026|200 East Lake Blvd||Medford|NJ|08055|Burlington|kristen@benavidesdesignhouse.com|Active|
+KRISTIN A SALKOWSKI|Kristin|A|Salkowski||Interior Designers|Interior Designer||||21 Falls View ||Watchung|NJ|07069|Somerset||Deleted|
+KRISTIN SCHMITT|Kristin||Schmitt||Interior Designers|Interior Designer|21ID00053000|9/22/2025|9/30/2026|14 Arrowhead Drive||Neshanic Station|NJ|08853|Somerset|kristinschmitt14@gmail.com|Active|
+KRISTINE R SCHILLING|Kristine|R|Schilling||Interior Designers|Interior Designer||||Environments for Healing |525 N. Elmwood Road|Marlton|NJ|08053|Burlington|kristineschilling@comcast.net|Pending|
+KURT M KALAFSKY|Kurt|M|Kalafsky||Interior Designers|Interior Designer||||39 Sally Street||Howell|NJ|07731|Monmouth||Deleted|
+LARISA QUINN|Larisa||Quinn||Interior Designers|Interior Designer||||25 Havermill Road||New City|NY|10956|Rockland||Deleted|
+LAURA GOOMAS|Laura||Goomas||Interior Designers|Interior Designer|21ID00029800|1/25/2008|9/30/2018|LG Interior Design Incorporated|637 Blue Ridge Lane|Mahwah|NJ|07430|Bergen|lginteriordesign@aol.com|Expired|
+LAURA MARIE SPARROW|Laura|Marie|Sparrow||Interior Designers|Interior Designer|21ID00035700|4/3/2008|9/30/2014|Laura Sparrow Interiors|15 Navesink River Road|Red Bank|NJ|07701|Monmouth||Inactive|
+LAURENCE E PARISI|Laurence|E|Parisi||Interior Designers|Interior Designer|21ID00039700|9/5/2008|9/30/2012|2 Horizon Road||Fort Lee|NJ|07024|Bergen|lepdesign@aol.com|Expired|
+LAURIE F BURKE|Laurie|F|Burke||Interior Designers|Interior Designer|21ID00027900|11/21/2007|9/30/2026|L.D. Burke Designs|13938 Jamaica Drive|Seminole|FL|33776|Pinellas|ldburkedesigns@aol.com|Active|
+LEANNE E LARSON|Leanne|E|Larson||Interior Designers|Interior Designer|21ID00041300|11/24/2008|9/30/2014|Meyer Scherer & Rockcastle Ltd.|710 South 2nd Street|Minneapolis|MN|554012294|Hennepin||Expired|
+LEE BROTSKER|Lee||Brotsker||Interior Designers|Interior Designer||||6601 Ventnor Avenue|Suite 206|Ventnor City|NJ|08406|Atlantic||Deleted|
+LELAND C HORSTMANN|Leland|C|Horstmann||Interior Designers|Interior Designer|21ID00044100|1/29/2010|9/30/2018|17 John Lelo Avenue||Milford|NJ|08848|Hunterdon|lelandhorstmann@ptd.net|Expired|
+LEON H MILLER|Leon|H|Miller||Interior Designers|Interior Designer|21ID00033800|3/17/2008|9/30/2026|1320 Trafalgar Street||Teaneck|NJ|07666|Bergen|showcase@interstateshowcase.com|Active|
+LEONARD V MARTELLI|LEONARD|V|MARTELLI||Interior Designers|Interior Designer|21ID00013600|6/6/2007|9/30/2010|123 Willow Grove Drive||Lincroft|NJ|07738|Monmouth||Expired|
+LESA C KNOWLTON|Lesa|C|Knowlton||Interior Designers|Interior Designer||||1103 Prospect Ridge Blvd.||Haddon Heights|NJ|08035|Camden||Deleted|
+LESLIE C SCHULTZ|Leslie|C|Schultz||Interior Designers|Interior Designer|21ID00049800|2/23/2021|9/30/2026|5725 SW 118th Avenue||Cooper City|FL|33330|Broward|leslie@iigdesign.com|Active|
+LESLIE RIKON|Leslie||Rikon||Interior Designers|Interior Designer||||133 Avondale Road||Ridgewood|NJ|07450|Bergen||Deleted|
+LEWIS MYERSON|LEWIS||MYERSON||Interior Designers|Interior Designer|21ID00022200|10/4/2007|9/30/2022|72 Diamond Spring Dr||Monroe Township|NJ|08831|Middlesex|lmyerson49@gmail.com|Inactive|
+LEWIS S MOK|LEWIS|S|MOK||Interior Designers|Interior Designer|21ID00003100|11/30/2006|9/30/2026|12713 Lateral Root Drive||Sarasota|FL|34238|Sarasota|archit0001@aol.com|Active|
+LILA T MUNEM|Lila|T|Munem||Interior Designers|Interior Designer|21ID00033100|2/19/2008|9/30/2012|Lila Munem|100 Browertown Road|Little Falls|NJ|07424|Passaic|lilamunem@msn.com|Expired|
+LILA T MUNEM|Lila|T|Munem||Interior Designers|Interior Designer||||Lila Ray Designs|100 Browertown Road|Little Falls|NJ|07424|Passaic|lilamunem@msn.com|Deleted|
+LINDA A GRANERT|Linda|A|Granert||Interior Designers|Interior Designer|21ID00037900|5/13/2008|9/30/2020|128 Fairmount Road||Ridgewood|NJ|07450|Bergen|ligranert@aol.com|Expired|
+LINDA CAREN GOREN|Linda|Caren|Goren||Interior Designers|Interior Designer|21ID00042600|7/30/2009|9/30/2026|25 Footes Lane||Morristown|NJ|07960|Morris|lindagorenint@aol.com|Active|
+LINDA J LEPRE|Linda|J|Lepre||Interior Designers|Interior Designer||||310 Club Drive||Wall|NJ|07719|Monmouth||Deleted|
+LINDA L DLUGOLECKI|Linda|L|Dlugolecki||Interior Designers|Interior Designer||||Distinctive Art and Interiors Group|28 Freeman Avenue|Denville|NJ|07834|Morris||Deleted|
+LINDA L KREGLOSKI|Linda|L|Kregloski||Interior Designers|Interior Designer|21ID00002700|11/30/2006|9/30/2012|31 Woods End Road||West Orange|NJ|07052|Essex|lkregloski@comcast.net|Expired|
+LINDA LEE MARANT|Linda Lee||Marant||Interior Designers|Interior Designer||||3 Craig Court||Manchester Township|NJ|08759|Ocean||Deleted|
+LINDA LEE POTTER|Linda|Lee|Potter||Interior Designers|Interior Designer|21ID00008700|3/9/2007|9/30/2020|PO Box 284||Buck Hill Falls|PA|18323|Monroe|llp498@aol.com|Expired|
+LINDA M DEL NOBILE|LINDA|M|DEL NOBILE||Interior Designers|Interior Designer|21ID00010200|3/9/2007|9/30/2008|Linda Del Nobile Menze|299 Park Avenue|Park Ridge|NJ|07656|Bergen||Inactive|
+LINDA M DEL NOBILE|LINDA|M|DEL NOBILE||Interior Designers|Interior Designer||||Linda Del Nobile Menze|299 Park Avenue|Park Ridge|NJ|07656|Bergen||Reinstatement Pending|
+LINDA M KRECZKOWSKI|LINDA|M|KRECZKOWSKI||Interior Designers|Interior Designer|21ID00018400|8/1/2007|9/30/2026|Studio 5 Partnership|16-00 Route 208 South|Fair Lawn|NJ|07410|Bergen|lkreczkowski@studio5p.com|Active|
+LINDA MARIE BARRETT WAGNER|Linda|Marie|Barrett Wagner||Interior Designers|Interior Designer|21ID00015200|6/6/2007|9/30/2026|1905 Hunters Lane||Wall|NJ|07719|Monmouth|barrettwagner@verizon.net|Active|
+LINDA MCDONALD|Linda||McDonald||Interior Designers|Interior Designer||||116 West Shore Trail||Sparta|NJ|07871|Sussex||Deleted|
+LINDA MELUSKI|Linda||Meluski||Interior Designers|Interior Designer||||1218 Paddock Place||Toms River|NJ|08755|Ocean||Withdrawn|
+LINDA R KERNIS|Linda|R|Kernis||Interior Designers|Interior Designer||||52 Ethan Allen Road||Freehold|NJ|07728|Monmouth||Denied|
+LINDA S O'SHEA|Linda|S|O'Shea||Interior Designers|Interior Designer|21ID00021700|10/4/2007|9/30/2026|6 Sugan Close Street||New Hope|PA|18938|Bucks|loshea@kean.edu|Active|
+LINDA S PATTEN|Linda|S|Patten||Interior Designers|Interior Designer|21ID00027700|11/21/2007|9/30/2026|c/o The Biber Partnership|60 Morris Tpke|Summit|NJ|07901|Union|lsp702@aol.com|Active|
+LISA HIBBERD|Lisa||Hibberd||Interior Designers|Interior Designer|21ID00044800|3/22/2010|9/30/2012|JBH3 & Associates Inc.|124 E. 7th Avenue|Conshohocken|PA|19428|Montgomery||Inactive|
+LISA JENSEN COZZOLINO|Lisa|Jensen|Cozzolino||Interior Designers|Interior Designer|21ID00038600|7/29/2008|9/30/2022|PO Box 277||Oldwick|NJ|08858|Hunterdon|LJCOZZ@AOL.COM|Expired|
+LLOYD A ROSENBERG|LLOYD|A|ROSENBERG||Interior Designers|Interior Designer|21ID00027800|11/21/2007|9/30/2026|11 East Place||Suffern|NY|10901|Rockland||Active|
+LOIS S CARUSO|Lois|S|Caruso||Interior Designers|Interior Designer|21ID00023900|10/29/2007|9/30/2024|424 Branch Avenue||Little Silver|NJ|07739|Monmouth|loiscarusointeriors@gmail.com|Expired|
+LOIS S CARUSO|Lois|S|Caruso||Interior Designers|Interior Designer|21ID00023900||||||||||Deleted|
+LORI G HAAZ|Lori|G|Haaz||Interior Designers|Interior Designer||||1536 Chalet Drive||Cherry Hill|NJ|08003|Camden||Deleted|
+LORI H MARGOLIS|Lori|H|Margolis||Interior Designers|Interior Designer|21ID00027500|11/21/2007|9/30/2016|Commercial Design Group|43 Greenbriar Drive|Summit|NJ|07901|Union|lori@commercialdesigngrp.com|Expired|
+LORI J FARRUGGIA|Lori|J|Farruggia||Interior Designers|Interior Designer||||114A Oak Street||Weehawken|NJ|07086|Hudson|lfarruggia@gmail.com|Pending|
+LORI KLEIN|Lori||Klein||Interior Designers|Interior Designer|21ID00032000|2/19/2008|9/30/2026|Posen Architects LLC|25 Columbia Street|West Orange|NJ|07052|Essex|lklein@posen.com|Active|
+LORIN J SONENSHINE|Lorin|J|Sonenshine||Interior Designers|Interior Designer|21ID00008200|12/22/2006|9/30/2026|SNS Architects & Engineers|1 Paragon Drive, Suite 250|Montvale|NJ|07645|Bergen||Active|
+LORRAINE GABLER|Lorraine||Gabler||Interior Designers|Interior Designer|21ID00017900|8/1/2007|9/30/2026|1146 Delaware Drive||Bridgewater|NJ|08807|Somerset|ldginteriordesign@gmail.com|Active|
+LOU SWITZER|Lou||Switzer||Interior Designers|Interior Designer||||233 East 69th Street|14th Floor|New York|NY|10021|New York||Deleted|
+LOUIS A DI GERONIMO|Louis|A|Di Geronimo||Interior Designers|Interior Designer|21ID00006600|12/15/2006|9/30/2026|16 Beekman Place||Fair Lawn|NJ|07410|Bergen|ldigeronimo@digeronimo-pc.com|Active|
+LOUIS KEITH GRAZIANO|Louis|Keith|Graziano||Interior Designers|Interior Designer|21ID00041000|11/18/2008|9/30/2026|3045 Reading Avenue||Hammonton|NJ|08037|Atlantic|lgassoc@comcast.net|Active|
+LOUISE C ADDONIZIO|Louise|C|Addonizio||Interior Designers|Interior Designer||||7 Powder Horn Drive||Convent|NJ|07960|Morris||Deleted|
+LUCINDA C DEICHMEISTER|Lucinda|C|Deichmeister||Interior Designers|Interior Designer||||LCD Designs Inc|7 Iroquois Avenue|Oakland|NJ|07436|Bergen||Deleted|
+LUCREZIA L DESANTIS|Lucrezia|L|DeSantis||Interior Designers|Interior Designer||||DeSantis Design Center|83 Magnolia Street|Belleville|NJ|07109|Essex||Deleted|
+LUCY A EICHENWALD|Lucy|A|Eichenwald||Interior Designers|Interior Designer|21ID00010400|4/20/2007|9/30/2018|PO Box 1208||Hobe Sound|FL|33475|Martin|lucyeichenwald@hotmail.com|Inactive|
+LUIS FELIPE LOPEZ|Luis|Felipe|Lopez||Interior Designers|Interior Designer||||325 Marshall Street||Paterson|NJ|07503|Passaic||Deleted|
+LYDIA A MONAGHAN|Lydia|A|Monaghan||Interior Designers|Interior Designer|21ID00048800|10/12/2017|9/30/2026|37 Hillcrest Road||Holmdel|NJ|07733|Monmouth|lydiagallo4@gmail.com|Active|
+LYNN C RONAN|Lynn|C|Ronan||Interior Designers|Interior Designer|21ID00045500|3/21/2011|9/30/2022|Lynn Ronan Design|190 Boulevard|Pompton Plains|NJ|07444|Morris|lynnronandesign@optonline.net|Expired|
+LYNNE M VREELAND|Lynne|M|Vreeland||Interior Designers|Interior Designer|21ID00048100|2/24/2016|9/30/2026|397 Elm St||Stirling|NJ|07980|Morris County|lynnevreeland@vreelandinteriors.com|Active|
+MALCOLM C BURTON|Malcolm|C|Burton||Interior Designers|Interior Designer||||1792 Breakers Drive||Manahawkin|NJ|08050|Ocean||Deleted|
+MARC R PARETTE|Marc|R|Parette||Interior Designers|Interior Designer||||7 Wedgewood Lane||Mendham|NJ|07945|Morris||Deleted|
+MARCELLO A LUZI|Marcello|A|Luzi||Interior Designers|Interior Designer|21ID00040500|10/22/2008|9/30/2016|232 Church Road #2B||Ardmore|PA|19003|Montgomery|mluzi@comcast.net|Expired|
+MARCELLO BENITO DIGERONIMO|Marcello|Benito|DiGeronimo||Interior Designers|Interior Designer|21ID00016200|6/6/2007|9/30/2010|14 Elderberry Rd||Syosset|NY|11791|Nassau|mdigeronimo@hotmail.com|Expired|
+MARCIA M BARKAN|Marcia|M|Barkan||Interior Designers|Interior Designer|21ID00009200|3/9/2007|9/30/2024|280 Prospect Avenue|4E|Hackensack|NJ|07601|Bergen|marciabarkan@aol.com|Expired|
+MARCIA P FARMER|Marcia|P|Farmer||Interior Designers|Interior Designer||||16 Tintle Road||Butler|NJ|07405|Morris||Deleted|
+MARCY A WELLS|Marcy|A|Wells||Interior Designers|Interior Designer||||168 Harding Road||Glen Rock|NJ|07452|Bergen||Deleted|
+MARGARET E SUBHAS|Margaret|E|Subhas||Interior Designers|Interior Designer||||528 Birch Avenue||Westfield|NJ|07090|Union||Deleted|
+MARGARET R JACOBS|Margaret|R|Jacobs||Interior Designers|Interior Designer|21ID00017400|8/1/2007|9/30/2022|MRJ Design Group Incorporated|70 Undercliff Terr  South|West Orange|NJ|07052|Essex|megrjacobs@gmail.com|Expired|
+MARGERY F DONOHUE|Margery|F|Donohue||Interior Designers|Interior Designer||||8 Haggers Lane||Fair Haven|NJ|07704|Monmouth||Deleted|
+MARIA A ZAMPIERI|Maria|A|Zampieri||Interior Designers|Interior Designer|21ID00030900|1/25/2008|9/30/2012|713 Butternut Drive||Franklin Lakes|NJ|07417|Bergen||Expired|
+MARIA BRENDA MANANSALA|Maria|Brenda|Manansala||Interior Designers|Interior Designer|21ID00038000|5/13/2008|9/30/2022|365 Waterside Boulevard||Monroe|NJ|08831|Middlesex|ManabSRID@Hotmail.com|Inactive|
+MARIA K BEVILL|Maria|K|Bevill||Interior Designers|Interior Designer|21ID00046800|1/11/2013|9/30/2024|56 Hillside Road||Chester|NJ|07930|Morris||Expired|
+MARIA L SANTANA-STAGE|Maria|L|Santana-Stage||Interior Designers|Interior Designer|21ID00048900|12/6/2017|9/30/2026|Edge Design Studio LLC|115 Woodland Drive|Bel Air|MD|21014|Harford|msantana.eds@gmail.com|Active|
+MARIA LOUISE EDWARDS|Maria|Louise|Edwards||Interior Designers|Interior Designer|21ID00052300|2/18/2025|9/30/2026|225 Burke Ave||Deptford|NJ|08096|Gloucester|maria.l.edwards@gmail.com|Active|
+MARIA M HORTA|Maria|M|Horta||Interior Designers|Interior Designer||||141 Harbinson Place||East Windsor|NJ|08520|Mercer||Deleted|
+MARIA MAGDALENA GROSS|Maria|Magdalena|Gross||Interior Designers|Interior Designer|21ID00042500|5/27/2009|9/30/2026|Maria M. Gross|Interior Design Associates|Lawrenceville|NJ|08648|Mercer|maria.gross@me.com|Active|
+MARIANNA K SULLIVAN|Marianna|K|Sullivan||Interior Designers|Interior Designer||||53 Baltusrol Way||Short Hills|NJ|07078|Essex||Deleted|
+MARIE DONNELLY|Marie||Donnelly||Interior Designers|Interior Designer|21ID00002000|11/29/2006|9/30/2020|Maximum Design Concepts|22 Skyline Drive|West Orange|NJ|07052|Essex||Expired|
+MARILEE A SCHEMPP|Marilee|A|Schempp||Interior Designers|Interior Designer|21ID00013900|6/6/2007|9/30/2024|Design I Incorporated|13 Ashwood Avenue|Summit|NJ|07901|Union|design_1@verizon.net|Expired|
+MARILYN B PREISS|Marilyn|B|Preiss||Interior Designers|Interior Designer|21ID00007100|12/15/2006|9/30/2014|Briton Preiss Associates|715 45th Street East|Bradenton|FL|34208|Manatee|britonpreiss@verizon.net|Expired|
+MARION H ZUKAS|Marion|H|Zukas||Interior Designers|Interior Designer|21ID00031300|1/25/2008|9/30/2010|120 Stillhouse Road||Millstone Township|NJ|08510|Monmouth||Inactive|
+MARJORIE B ROLLER|Marjorie|B|Roller||Interior Designers|Interior Designer||||9 Brookview Road||Boonton|NJ|07005|Morris||Pending|
+MARJORIE FELDMAN|Marjorie||Feldman||Interior Designers|Interior Designer||||25 Verdon Way||Farmingdale|NJ|07727|Monmouth||Deleted|
+MARK A PAVLIV|MARK|A|PAVLIV||Interior Designers|Interior Designer|21ID00024200|10/29/2007|9/30/2018|415 Ocean Road||Spring Lake|NJ|07762|Monmouth|mp77aia@aol.com|Expired|
+MARK A POLO|Mark|A|Polo||Interior Designers|Interior Designer|21ID00008100|12/22/2006|9/30/2026|290 boulevard||Mountain Lakes|NJ|07046|Morris|Polo@polomainc.com|Active|
+MARK H BERMAN|Mark|H|Berman||Interior Designers|Interior Designer|21ID00001100|11/16/2006|9/30/2026|73 Turtleback Road||Califon|NJ|07830|Hunterdon|mberman@bwaep.com|Active|
+MARK R FITZSIMMONS|MARK|R|FITZSIMMONS||Interior Designers|Interior Designer|21ID00040600|10/27/2008|9/30/2026|234 River Road||Red Bank|NJ|07701|Monmouth|fitzmr@gmail.com|Active|
+MARK S COBUCCI|Mark|S|Cobucci||Interior Designers|Interior Designer|21ID00032100|2/19/2008|9/30/2026|Cornerstone Sales LLC|5 Candleway Court|Manchester|NJ|08759|Ocean|designsbydovetail@gmail.com|Active|
+MARLENE B VAN POZNAK|Marlene|B|Van Poznak||Interior Designers|Interior Designer||||26 Sherwood Drive||Monroe Township|NJ|08831|Middlesex||Deleted|
+MARLENE M WANGENHEIM|Marlene|M|Wangenheim||Interior Designers|Interior Designer||||Interiors By Design Incorporated|21 Harvey Drive|Bernardsville|NJ|07924|Somerset||Deleted|
+MARLYN B ZUCOSKY|Marlyn|B|Zucosky||Interior Designers|Interior Designer||||149 West Cott Road||Princeton|NJ|08540|Mercer||Deleted|
+MARSHA B DRECHSLER|Marsha|B|Drechsler||Interior Designers|Interior Designer|21ID00001900|11/29/2006|9/30/2024|Marsha Drechsler Designs|7425 Leaf Fall Way|Mechanicsville|VA|23111|Hanover|MarshaDDesigns@aol.com|Expired|
+MARSHA L RAYMOND|Marsha|L|Raymond||Interior Designers|Interior Designer|21ID00015700|6/6/2007|9/30/2024|9 Holmehill Lane||Roseland|NJ|07068|Essex|norman.raymond@stifel.com|Expired|
+MARTHA A HATRAK|Martha|A|Hatrak||Interior Designers|Interior Designer|21ID00040400|10/22/2008|9/30/2026|Kroungolds Furniture|@ Designer's Court|Marlton|NJ|08053|Burlington|Mott.kroungolds@comcast.net|Active|
+MARTHA E WELLS|Martha|E|Wells||Interior Designers|Interior Designer||||184 Southern Boulevard||Chatham|NJ|07928|Morris||Pending|
+MARTIN A DESAPIO|MARTIN|A|DESAPIO||Interior Designers|Interior Designer|21ID00018300|8/1/2007|9/30/2026|Martin A DeSapio AIA|270 South Main Street|Flemington|NJ|08822|Hunterdon|mdesapio@desapio.com|Active|
+MARTY M DAVIES|Marty|M|Davies||Interior Designers|Interior Designer||||5146 Hazel Avenue||Philadelphia|PA|19143|Philadelphia||Deleted|
+MARVIN EUGENE CLAWSON|Marvin|Eugene|Clawson||Interior Designers|Interior Designer|21ID00016300|6/6/2007|9/30/2026|421 Elmwood Avenue||Maplewood|NJ|07040|Essex||Active|
+MARVIN JARMEL|Marvin||Jarmel||Interior Designers|Interior Designer|21ID00011000|4/20/2007|9/30/2022|42 Okner Parkway||Livingston|NJ|07039|Essex|mjarmel@jkarch.com|Expired|
+MARY A HAUSMAN|Mary|A|Hausman||Interior Designers|Interior Designer||||80 New Brook Lane||Springfield|NJ|070813020|Union||Pending|
+MARY A PILKINGTON|Mary|A|Pilkington||Interior Designers|Interior Designer||||31 Moak Drive||Hazlet|NJ|07730|Monmouth||Deleted|
+MARY ANN IMBRIACO|Mary Ann||Imbriaco||Interior Designers|Interior Designer|21ID00006000|12/15/2006|9/30/2024|235 Main St., PMB 295||Madison|NJ|07940|Morris|designsforinteriors@verizon.net|Expired|
+MARY ANNE M BIFULCO|Mary Anne|M|Bifulco||Interior Designers|Interior Designer||||45 church Street  # E-6||Montclair|NJ|07042|Essex||Deleted|
+MARY B HOLMGREN|Mary|B|Holmgren||Interior Designers|Interior Designer||||24 Osceola Road||Wayne|NJ|07470|Passaic||Deleted|
+MARY BELLERO FURNALD|Mary|Bellero|Furnald||Interior Designers|Interior Designer||||Bellero Design Associates LLC|17 School Street|Califon|NJ|07830|Hunterdon|mfurnald@gmail.com|Pending|
+MARY C SCHMIDT|Mary|C|Schmidt||Interior Designers|Interior Designer||||Mary Schmidt Designs|5049 Shelby Drive|Birmingham|AL|35242|Shelby|mary@maryschmidtdesigns.com|Pending|
+MARY FRAN BRASSARD|Mary Fran||Brassard||Interior Designers|Interior Designer||||Brassard Design Associates|50 Church Street|Little Silver|NJ|07739|Monmouth||Pending|
+MARY J LENNER|Mary|J|Lenner||Interior Designers|Interior Designer|21ID00042000|2/27/2009|9/30/2014|19 Highview Avenue||Totowa|NJ|07512|Passaic|atdesignerr0203@gmail.com|Inactive|
+MARY LEE E YOUNG|Mary Lee|E|Young||Interior Designers|Interior Designer||||Expo Design Center|744 Route 2025 |Bridgewater|NJ|08807|Somerset||Deleted|
+MARY M FRIEND|Mary|M|Friend||Interior Designers|Interior Designer|21ID00035500|4/3/2008|9/30/2026|3 Denise Drive||Allentown|NJ|08501|Monmouth|mmf.interiors@gmail.com|Active|
+MARY PITARRESI|Mary||Pitarresi||Interior Designers|Interior Designer||||3 Cottage Court||Berkeley Heights|NJ|07922|Union||Deleted|
+MARY RENE CLAWSON|MARY|RENE|CLAWSON||Interior Designers|Interior Designer|21ID00034000|3/17/2008|9/30/2026|421 Elmwood Avenue||Maplewood|NJ|07040|Essex||Active|
+MARY ROSE SFERRA|Mary|Rose|Sferra||Interior Designers|Interior Designer|21ID00038400|6/23/2008|9/30/2026|M.R. Sferra Interior Design|463 Jefferson Avenue|Haworth|NJ|07641|Bergen|mary.sferra@verizon.net|Active|
+MARYANN ANDRIOLI|Maryann||Andrioli||Interior Designers|Interior Designer||||4 Maude La RDI||Hackettstown|NJ|07840|Warren||Deleted|
+MARY-CATHERINE MCCARTHY|Mary-Catherine||McCarthy||Interior Designers|Interior Designer||||1993 Campbell Road||Wall|NJ|07719|Monmouth||Deleted|
+MARYJO CESTONE|MaryJo||Cestone||Interior Designers|Interior Designer||||22 Cliff Street||Verona|NJ|07044|Essex||Deleted|
+MARY-JO SCHROETTER|Mary-Jo||Schroetter||Interior Designers|Interior Designer||||Lawrence - Mayer - Wilson, Interiors, Inc.|709 Riverview Drive|Brielle|NJ|08730|Monmouth||Deleted|
+MARYLOU K JAROSIEWICZ|MaryLou|K|Jarosiewicz||Interior Designers|Interior Designer|21ID00044600|3/4/2010|9/30/2026|40 Bergen Mills Road||Monroe Township|NJ|08831|Middlesex|mljaro@verizon.net|Active|
+MATTHEW BARRY JARMEL|Matthew|Barry|Jarmel||Interior Designers|Interior Designer|21ID00028600|12/12/2007|9/30/2008|Jarmel Kizel Architects & Engineers Incorporated|42 Okner Parkway|Livingston|NJ|07039|Essex||Expired|
+MATTHEW ROSENBAUM|MATTHEW||ROSENBAUM||Interior Designers|Interior Designer|21ID00024000|10/29/2007|9/30/2026|64 River Road||Summit|NJ|07901|Union|matt@sr-architects.com|Active|
+MEDIATRIX C SANTOS|Mediatrix|C|Santos||Interior Designers|Interior Designer||||1 Summit Court||Hackensack|NJ|07601|Bergen||Deleted|
+MEGAN ELIZABETH BALLATO|Megan|Elizabeth|Ballato||Interior Designers|Interior Designer||||36 colony drive||West Sayville|NY|11796|Suffolk|meg.ballato@gmail.com|Pending|
+MEL ISRAEL|Mel||Israel||Interior Designers|Interior Designer||||126 Shore Drive||Long Branch|NJ|07740|Monmouth||Pending|
+MELANIE S ADAMS|Melanie|S|Adams||Interior Designers|Interior Designer|21ID00045400|11/18/2010|9/30/2014|10 Alden St||Cranford|NJ|07016|Union|madams@lalunadg.com|Expired|
+MELISSA A CANDELA|Melissa|A|Candela||Interior Designers|Interior Designer|21ID00044700|3/22/2010|9/30/2026|17 First Street||Allendale|NJ|07401|Bergen|melissacan1970@gmail.com|Active|
+MELISSA BENSCH|Melissa||Bensch||Interior Designers|Interior Designer|21ID00053200|12/15/2025|9/30/2026|14 Faxon Drive||Robbinsville|NJ|08691|Mercer|mbensch16@gmail.com|Active|
+MICHAEL A DEMLING|Michael|A|Demling||Interior Designers|Interior Designer|21ID00038900|7/29/2008|9/30/2014|315 Jefferson Avenue||Linwood|NJ|08221|Atlantic|mdemling@mdaarchitects.com|Expired|
+MICHAEL A GUARINI|Michael|A|Guarini||Interior Designers|Interior Designer|21ID00032700|2/19/2008|9/30/2016|Michael A. Guarini|589 Jamaica Blvd|Toms River|NJ|08757|Ocean||Expired|
+MICHAEL A MELESURGO|Michael|A|Melesurgo||Interior Designers|Interior Designer|21ID00031100|1/25/2008|9/30/2012|9 Blue Hills Terrace||Green Brook|NJ|08812|Middlesex||Expired|
+MICHAEL ANTHONY MORITZ|Michael|Anthony|Moritz||Interior Designers|Interior Designer|21ID00052200|1/29/2025|9/30/2026|114 Elm Street|2nd Floor|Westfield|NJ|07090|union|michael@stonewaterarchitecture.com|Active|
+MICHAEL B POWERS|Michael|B|Powers||Interior Designers|Interior Designer|21ID00001300|11/14/2006|9/30/2008|851 Dixie Lane||Plainfield|NJ|07062|Union||Inactive|
+MICHAEL G SORIANO|MICHAEL|G|SORIANO||Interior Designers|Interior Designer|21ID00029000|12/12/2007|9/30/2026|2210 Conrad way||Somerset|NJ|08873|Somerset|Soriano@CornerstoneAG.com|Active|
+MICHAEL GRAVES|MICHAEL||GRAVES||Interior Designers|Interior Designer|21ID00005700|12/15/2006|9/30/2016|Michael Graves & Assoc.|341 Nassau Street|Princeton|NJ|08540|Mercer|jbird@michaelgraves.com|Deceased|
+MICHAEL H JAEGER|Michael|H|Jaeger||Interior Designers|Interior Designer|21ID00028100|11/21/2007|9/30/2010|114 Kings Mountain Road||Freehold|NJ|07728|Monmouth||Expired|
+MICHAEL J BRUNO|Michael|J|Bruno||Interior Designers|Interior Designer||||17 Taylor Road||Matawan|NJ|07747|Monmouth||Deleted|
+MICHAEL J WOZNY|MICHAEL|J|WOZNY||Interior Designers|Interior Designer|21ID00030400|1/25/2008|9/30/2026|2 Stone Mill Road||Annandale|NJ|08801|Hunterdon|michael_wozny@eiassociates.com|Active|
+MICHAEL L CURREN|Michael|L|Curren||Interior Designers|Interior Designer|21ID00010100|3/9/2007|9/30/2026|1 Hilltop Road||Mendham|NJ|07945|Morris|currendesign@gmail.com|Active|
+MICHAEL MANGINI|Michael||Mangini||Interior Designers|Interior Designer|21ID00025200|11/5/2007|9/30/2026|4 Glen Aire Drive||Egg Harbor Township|NJ|08234|Atlantic|mxmdesign@icloud.com|Active|
+MICHAEL MARIOTTI|Michael||Mariotti||Interior Designers|Interior Designer|21ID00047100|10/9/2013|9/30/2018|537 Kinderkamack Road||Oradell|NJ|07649|Bergen|michael@michaelmariotti.com|Expired|
+MICHAEL T CALLORI|Michael|T|Callori||Interior Designers|Interior Designer|21ID00002800|11/30/2006|9/30/2026|Callori Architects|344 Broad Avenue|Leonia|NJ|07605|Bergen|mcallori@aol.com|Active|
+MICHELE S TOWNSEND|Michele|S|Townsend||Interior Designers|Interior Designer||||165 Stateville Quarry Road||Lafayette|NJ|07848|Sussex||Deleted|
+MICHELLE HENRY|Michelle||Henry||Interior Designers|Interior Designer|21ID00016800|6/14/2007|9/30/2010|1301 Bay Avenue||Point Pleasant|NJ|08742|Ocean||Expired|
+MICHELLE HILLARY FEIGELIS|MICHELLE|HILLARY|FEIGELIS||Interior Designers|Interior Designer|21ID00015600|6/6/2007|9/30/2026|6204 Golf Villas Drive||Boynton Beach|FL|33437|Palm Beach|Michelle.Feigelis@gmail.com|Active|
+MICHELLE R LAMBERTI|Michelle|R|Lamberti||Interior Designers|Interior Designer|21ID00041200|11/18/2008|9/30/2016|21 Ozone Avenue||Cedar Grove|NJ|07009|Essex|michelle.lamberti@gmail.com|Expired|
+MIKAEL T KANE|Mikael|T|Kane||Interior Designers|Interior Designer||||421 Cattell Avenue||Collingswood|NJ|08107|Camden||Deleted|
+MONICA STACHIELCZYK|Monica||Stachielczyk||Interior Designers|Interior Designer||||2 Mac Millan Court||Mahwah|NJ|07430|Bergen||Deleted|
+MONIQUE R VAN PERLSTEIN|Monique|R|Van Perlstein||Interior Designers|Interior Designer||||93 Lambertville-Hopewell Road||Hopewell|NJ|08525|Mercer||Denied|
+MYLES MENDOZA|Myles||Mendoza||Interior Designers|Interior Designer|21ID00039900|10/22/2008|9/30/2026|Designmaster Group LLC|7706 Marine Road|North Bergen|NJ|07047|Hudson|designmasterltd@verizon.net|Active|
+NAN MICHELLE RUSHTON|Nan|Michelle|Rushton||Interior Designers|Interior Designer|21ID00045200|5/14/2010|9/30/2026|26 Dowling Avenue||Audubon|NJ|081061434|Camden|nan@nanrushton.com|Active|
+NANCY A MCNEILLY|Nancy|A|McNeilly||Interior Designers|Interior Designer|21ID00035800|4/3/2008|9/30/2010|McNeilly and Associates|346 Main Street|Chatham|NJ|07928|Morris||Expired|
+NANCY A MCNEILLY|Nancy|A|McNeilly||Interior Designers|Interior Designer||||McNeilly and Associates|346 Main Street|Chatham|NJ|07928|Morris||Reinstatement Pending|
+NANCY A MORGAN|Nancy|A|Morgan||Interior Designers|Interior Designer||||Morgan & Associates|219 Mission Road|Hackettstown|NJ|07840|Warren||Deleted|
+NANCY B BALDWIN|Nancy|B|Baldwin||Interior Designers|Interior Designer||||24 Sioux Avenue||Rockaway|NJ|07866|Morris||Deleted|
+NANCY C STEPANIAN|Nancy|C|Stepanian||Interior Designers|Interior Designer||||11 Buttonwood Lane||Chatham|NJ|07928|Morris||Deleted|
+NANCY M LAKE|Nancy|M|Lake||Interior Designers|Interior Designer||||27 S Cadillac Drive||Somerville|NJ|08876|Somerset||Deleted|
+NANCY SMALL ASSELTA|Nancy|Small|Asselta||Interior Designers|Interior Designer|21ID00018100|8/1/2007|9/30/2026|1051 East Landis Avenue||Vineland|NJ|08360|Cumberland|smallasselta@aol.com|Active|
+NATALIE GIOIA|Natalie||Gioia||Interior Designers|Interior Designer|21ID00051600|5/25/2023|9/30/2026|1001 2nd Ave.|Unit 303|Asbury Park|NJ|07712|Monmouth|gioia.ndesign@gmail.com|Active|
+NEIL K JOHNSON|Neil|K|Johnson||Interior Designers|Interior Designer|21ID00031700|1/25/2008|9/30/2010|Neil K Johnson Architect|123 East Main Street, Suite 4|Moorestown|NJ|08057|Burlington||Inactive|
+NELLIE S TROIANI|Nellie|S|Troiani||Interior Designers|Interior Designer|21ID00005100|12/15/2006|9/30/2016|37 Lenape Trail||Denville|NJ|07834|Morris|nellinnovative@verizon.net|Inactive|
+NICHOLAS D GRADONE|Nicholas|D|Gradone||Interior Designers|Interior Designer||||608 Wildwood Road||Allenhurst|NJ|07711|Monmouth||Deleted|
+NICHOLAS J TRICARICO|NICHOLAS|J|TRICARICO||Interior Designers|Interior Designer|21ID00027200|11/21/2007|9/30/2026|917 Four Seasons Drive||Wayne|NJ|07470|Passaic|njt@tricarico.com|Active|
+NICHOLAS M SALLEROLI|Nicholas|M|Salleroli||Interior Designers|Interior Designer||||43 Melinda Lane||Hewitt|NJ|07421|Passaic||Deleted|
+NICHOLAS P D'ARGENIO|Nicholas|P|D'Argenio||Interior Designers|Interior Designer|21ID00047000|7/24/2013|9/30/2026|1006 Tweedbrook Road||Wilmington|DE|19810|New Castle|nickdargenio@verizon.net|Active|
+NICOLE M GOETTING|Nicole|M|Goetting||Interior Designers|Interior Designer|21ID00049600|11/5/2020|9/30/2026|18 Edgemont Avenue||Summit|NJ|07901|Union|decampnm@gmail.com|Active|
+NICOLE TRICARICO|Nicole||Tricarico||Interior Designers|Interior Designer|21ID00023000|10/29/2007|9/30/2026|502 Valley Road||Wayne|NJ|07470|Passaic|nicolet@tricarico.com|Active|
+NIKKI WILSON|Nikki||Wilson||Interior Designers|Interior Designer||||Lawrence - Mayer - Wilson Interiors, Inc.|709 Riverview Drive|Brielle|NJ|08730|Monmouth||Deleted|
+NITZA SHAWRIYEH|Nitza||Shawriyeh||Interior Designers|Interior Designer||||7 East 85th Street #6C||New York|NY|10028|New York||Deleted|
+NOEL P PUGH|Noel|P|Pugh||Interior Designers|Interior Designer|21ID00009800|3/9/2007|9/30/2026|64 Prospect St||Demarest|NJ|07627|Bergen|jawhite2@optonline.net|Active|
+NOEL S MUSIAL|NOEL|S|MUSIAL||Interior Designers|Interior Designer|21ID00012000|4/20/2007|9/30/2026|191 Mill Lane||Mountainside|NJ|07092|Union|nsmusial@tmusialg.com|Active|
+NOREEN SCOTT|Noreen||Scott||Interior Designers|Interior Designer||||Noreen Scott Interior Design|132 Oakmont Court|Edison|NJ|08820|Middlesex||Deleted|
+NORMA L POFSKY|Norma|L|Pofsky||Interior Designers|Interior Designer|21ID00031500|1/25/2008|9/30/2014|393 West Main Street||Freehold|NJ|07728|Monmouth|designmatters@verizon.net|Expired|
+OLGA AVELLA|Olga||Avella||Interior Designers|Interior Designer||||123 Autumn Court||Ledgewood|NJ|07852|Morris||Deleted|
+PABLO A DEJESUS|Pablo|A|DeJesus||Interior Designers|Interior Designer|21ID00044300|3/4/2010|9/30/2010|34 East Johnson Avenue||Bergenfield|NJ|07621|Bergen||Inactive|
+PABLO SERRANO|Pablo||Serrano||Interior Designers|Interior Designer|21ID00014400|6/6/2007|9/30/2026|74 Haggerty Road||Branchville|NJ|07826|Sussex|serranop@nkarchitects.com|Active|
+PAMELA D WILSON-BAJRAMOSKA|Pamela|D|Wilson-Bajramoska||Interior Designers|Interior Designer||||23 East Shore Trail||Sparta|NJ|07871|Sussex||Deleted|
+PAMELA J BABUCA|Pamela|J|Babuca||Interior Designers|Interior Designer|21ID00042300|5/27/2009|9/30/2026|StudioJAED|2500 Wrangle Hill Road|Bear|DE|19701|New Castle|babucap@studiojaed.com|Active|
+PAMELA J KRISAN|Pamela|J|Krisan||Interior Designers|Interior Designer|21ID00015300|6/6/2007|9/30/2010|6401 Nasoni Cove||Austin|TX|78749|Travis|pamela@definingspace.org|Expired|
+PANAGIOTIS LEONIDAS LAZAROPOULOS|Panagiotis|Leonidas|Lazaropoulos||Interior Designers|Interior Designer|21ID00044000|1/29/2010|9/30/2018|Notis Professional Services|1926 Green Tree|Cherry Hill|NJ|08003|Camden||Inactive|
+PAT V ZIV|Pat|V|Ziv||Interior Designers|Interior Designer|21ID00005200|12/15/2006|9/30/2022|1389 Outlook Drive||Mountainside|NJ|07092|Union||Expired|
+PATRICIA A BOBKO|Patricia|A|Bobko||Interior Designers|Interior Designer|21ID00011300|4/20/2007|9/30/2026|7 Windward Road||Beach Haven|NJ|08008|Ocean|pbobko@verizon.net|Active|
+PATRICIA A MONTALBANO|Patricia|A|Montalbano||Interior Designers|Interior Designer|21ID00002400|11/30/2006|9/30/2022|31 Morningside Circle||Little Falls|NJ|07424|Passaic|montdsgngrp@aol.com|Expired|
+PATRICIA A RILEY|Patricia|A|Riley||Interior Designers|Interior Designer||||Bauer Riley Design Group Incorporated|135 Fort Lee Road, Suite 202|Leonia|NJ|07605|Bergen||Deleted|
+PATRICIA D MALICK|Patricia|D|Malick||Interior Designers|Interior Designer|21ID00047900|8/4/2015|9/30/2022|Array Architects|1 West Elm Street - Ste 400|Conshohocken|PA|19428|Montgomery|pmalick@array-architects.com|Expired|
+PATRICIA E BLASER|Patricia|E|Blaser||Interior Designers|Interior Designer|21ID00000300|5/24/2006|9/30/2018|Center for the Visual Arts|765 Newman Springs Rd.|Lincroft|NJ|07738|Monmouth|peblaser@gmail.com|Expired|
+PATRICIA M LANDIS|Patricia|M|Landis||Interior Designers|Interior Designer||||1 Baron Court||Manalapan|NJ|07726|Monmouth||Denied|
+PATRICIA P DISQUE|Patricia|P|Disque||Interior Designers|Interior Designer|21ID00021600|10/4/2007|9/30/2012|1771 Belcastel Court||Auburn|AL|36830|Lee|p.disk@verizon.net|Inactive|
+PATRICK A SANCHEZ|Patrick|A|Sanchez||Interior Designers|Interior Designer||||206 Main Street||Keansburg|NJ|07734|Monmouth||Deleted|
+PATRICK J BURKE|PATRICK|J|BURKE||Interior Designers|Interior Designer|21ID00017000|6/14/2007|9/30/2024|Michael Graves & Assoc.|341 Nassau Street|Princeton|NJ|08540|Mercer|pburke@michaelgraves.com|Expired|
+PATRICK W LOBDELL|PATRICK|W|LOBDELL||Interior Designers|Interior Designer|21ID00006900|12/15/2006|9/30/2026|215 West Chestnut Avenue||Metuchen|NJ|08840|Middlesex|lobdell@aol.com|Active|
+PAUL B CRESTI|Paul|B|Cresti||Interior Designers|Interior Designer||||346 Burnt Hill Road||Skillman|NJ|08558|Somerset||Deleted|
+PAUL J DE MASSI|Paul|J|De Massi||Interior Designers|Interior Designer|21ID00000600|11/8/2006|9/30/2016|1704 Grand Central Avenue #4|Unit 4|Lavallette|NJ|08735|Ocean|Bdemassi@optonline.net|Deceased|
+PAUL L BARLO|PAUL|L|BARLO||Interior Designers|Interior Designer|21ID00004400|12/15/2006|9/30/2018|Barlo & Associates Architects LLC|92 Mantoloking Road|Brick|NJ|08723|Ocean|barloassoc@aol.com|Expired|
+PAUL R GRABOWSKI|Paul|R|Grabowski||Interior Designers|Interior Designer||||900 Sea Girt Avenue||Sea Girt|NJ|08750|Monmouth||Deleted|
+PAUL R SWARTZ|Paul|R|Swartz||Interior Designers|Interior Designer||||190 Warsan Road||Frenchtown|NJ|08825|Hunterdon||Deleted|
+PAUL S NEWMAN|Paul|S|Newman||Interior Designers|Interior Designer|21ID00025800|11/5/2007|9/30/2026|Kimmerle Newman Architects|73 Sunset Avenue |Verona|NJ|07044|Essex|pnewman@kimmerle.com|Active|
+PAUL W KIPP|PAUL|W|KIPP||Interior Designers|Interior Designer|21ID00046500|6/14/2012|9/30/2026|33 West Main Street||Clinton|NJ|08809|Hunterdon|pkipp@hotmail.com|Active|
+PAULA ROCHA|Paula||Rocha||Interior Designers|Interior Designer|21ID00050600|7/20/2022|9/30/2026|621 palisade ave||Jersey City|NJ|07030|Hudson|paularocha@icloud.com|Active|
+PEDRO E CAMPOS|PEDRO|E|CAMPOS||Interior Designers|Interior Designer|21ID00019800|9/11/2007|9/30/2016|380 North Fullerton Avenue||Montclair|NJ|07043|Essex|studiopec@aol.com|Expired|
+PEGGY SUE STORER|Peggy|Sue|Storer||Interior Designers|Interior Designer|21ID00033900|3/17/2008|9/30/2026|Storer Designs|3 Pence Road|Manalapan|NJ|07726|Monmouth|psstorer@gmail.com|Active|
+PENELOPE D WISE|Penelope|D|Wise||Interior Designers|Interior Designer||||12 Westminster Place||Morristown|NJ|07960|Morris||Deleted|
+PETER C CAMPISANO|PETER|C|CAMPISANO||Interior Designers|Interior Designer|21ID00026900|11/21/2007|9/30/2026|12 Shari Way||Kendall Park|NJ|08824|Middlesex||Active|
+PETER F GHIORSI|Peter|F|Ghiorsi||Interior Designers|Interior Designer|21ID00010300|3/9/2007|9/30/2026|8 Green Acres Drive #30||Verona|NJ|07044|Essex|pfgnj@aol.com|Active|
+PETER F PULICE|PETER|F|PULICE||Interior Designers|Interior Designer|21ID00007300|12/15/2006|9/30/2026|344 Broad Avenue||Leonia|NJ|07605|Bergen|info@pulicewilliams.com|Active|
+PETER NEILSON|Peter||Neilson||Interior Designers|Interior Designer||||60 Leigh Avenue||Princeton|NJ|08542|Mercer||Deleted|
+PETER T RICCI|PETER|T|RICCI||Interior Designers|Interior Designer|21ID00013700|6/6/2007|9/30/2022|Arkitecture Plus LLC|697 Bloomfield Avenue|West Caldwell|NJ|07006|Essex|ricci@arkitectureplus.com|Expired|
+PETER WASEM|PETER||WASEM||Interior Designers|Interior Designer|21ID00044400|3/4/2010|9/30/2026|213 Carnegie CTR|Unit 3348|Princeton|NJ|08543|Mercer|accounting@pwarchitect.com|Active|
+PHILIP A GIAMBRI|Philip|A|Giambri||Interior Designers|Interior Designer|21ID00030000|1/25/2008|9/30/2026|122 Cedar Lane East||Cape May Court House|NJ|08210|Cape May||Active|
+PHILIP J LA BOSSIERE|Philip|J|La Bossiere||Interior Designers|Interior Designer|21ID00013500|4/20/2007|9/30/2026|154 West Saddle River Road||Saddle River|NJ|07458|Bergen|philip@labossiereinc.com|Active|
+PHYLLIS K MORIN|Phyllis|K|Morin||Interior Designers|Interior Designer|21ID00036000|4/3/2008|9/30/2014|Michel-Alexandre Design Associates|137 Hollow Tree Ridge Rd#913|Darien|CT|06820|Fairfield|malexander70@optimum.net|Expired|
+PHYLLIS WITTENBERG|Phyllis||Wittenberg||Interior Designers|Interior Designer||||4 Brandywine Court||Randolph|NJ|07869|Morris||Deleted|
+PRINCE YU|Prince||Yu||Interior Designers|Interior Designer||||8 Beechwood Court||Dobbs Ferry|NY|10522|Westchester||Deleted|
+R GARY RUFF|R Gary||Ruff||Interior Designers|Interior Designer|21ID00042100|2/27/2009|9/30/2026|Gary Ruff Interiors|450 N. Federal Hwy - Unit 12024|Boynton Beach|FL|33435|Palm Beach|rgruff@me.com|Active|
+RACHEL MEREDITH BEARDSLEE|Rachel|Meredith|Beardslee||Interior Designers|Interior Designer|21ID00051300|5/15/2023|9/30/2026|11282 Howards Mill Rd||Glen Allen|VA|23059|Hanover|rthompson@pshplus.com|Active|
+RADHA R KALARIA|Radha|R|Kalaria||Interior Designers|Interior Designer||||801 Forest Haven Blvd.||Edison|NJ|08817|Middlesex||Deleted|
+RANDALL J WYVILLE|Randall|J|Wyville||Interior Designers|Interior Designer||||Randall's Custom Furniture & Kitchens|102 Browning Lane - Bldg C|Cherry Hill|NJ|08003|Camden||Deleted|
+RAYMOND C NADASKAY|RAYMOND|C|NADASKAY||Interior Designers|Interior Designer|21ID00011600|4/20/2007|9/30/2022|303C Mendham Road W||Mendham|NJ|07945|Morris|nadaskayray@verizon.net|Expired|
+RAYMOND G KUEBLER|Raymond|G|Kuebler||Interior Designers|Interior Designer||||414 Oakridge Avenue||North Plainfield|NJ|07063|Union||Pending|
+RAYMOND V PAULIUS|RAYMOND|V|PAULIUS||Interior Designers|Interior Designer|21ID00040000|10/22/2008|9/30/2026|852 Old Mill Road||Franklin Lakes|NJ|07417|Bergen||Active|
+REBECCA C GARZA|Rebecca|C|Garza||Interior Designers|Interior Designer||||62 Governors Lane||Princeton|NJ|08540|Mercer||Deleted|
+REBECCA D JONES|Rebecca|D|Jones||Interior Designers|Interior Designer|21ID00034300|3/19/2008|9/30/2018|3810 Club Drive||Chevy Chase|MD|20815|Montgomery||Expired|
+REBECCA PAIGE GARNER|Rebecca|Paige|Garner||Interior Designers|Interior Designer|21ID00052500|3/26/2025|9/30/2026|38 Norton Rd||Monmouth Junction|NJ|08852|Middlesex|lrmdgarner@verizon.net|Active|
+REGAN YOUNG|REGAN||YOUNG||Interior Designers|Interior Designer|21ID00037100|4/14/2008|9/30/2026|456A High Street||Mount Holly|NJ|08060|Burlington|rgy@ryebread.com|Active|
+RENEE P HOBSON|RENEE|P|HOBSON||Interior Designers|Interior Designer|21ID00027000|11/21/2007|9/30/2026|CTS Group Architecture Planning PA|17 Commerce Street|Chatham|NJ|07928|Morris|scarton@ctsarch.com|Active|
+RETTA F WEINMANN|Retta|F|Weinmann||Interior Designers|Interior Designer||||55 Ocean Avenue #12K||Monmouth Beach|NJ|07750|Monmouth||Deleted|
+RIA E GULIAN|Ria|E|Gulian||Interior Designers|Interior Designer|21ID00017500|8/1/2007|9/30/2026|Interior Designs by Ria LLC|187 Monmouth blvd.|oceanport|NJ|07757|Monmouth|riagee@aol.com|Active|
+RICHARD B GRAHAM JR|Richard|B|Graham Jr||Interior Designers|Interior Designer|21ID00013800|6/6/2007|9/30/2012|Richard Graham Architect|410 Higgins Avenue|Brielle|NJ|08730|Monmouth|rbgraham@optonline.net|Inactive|
+RICHARD C CULP|RICHARD|C|CULP||Interior Designers|Interior Designer|21ID00029300|1/25/2008|9/30/2026|320 Beverly Way||Neptune|NJ|07753|Monmouth||Active|
+RICHARD F BASTA|Richard|F|Basta||Interior Designers|Interior Designer|21ID00006200|12/15/2006|9/30/2022|21 Washburn Place||Caldwell|NJ|07006|Essex|r2basta@gmail.com|Inactive|
+RICHARD J PALINSKI|Richard|J|Palinski||Interior Designers|Interior Designer||||25 Moiyas Road||Wayne|NJ|07470|Passaic||Deleted|
+RICHARD JAMES TRAUTWEIN|Richard|James|Trautwein||Interior Designers|Interior Designer|21ID00043800|12/10/2009|9/30/2020|32 Hearle Drive||Pequannock|NJ|07440|Morris|trautrich@gmail.com|Expired|
+RICHARD R BARR|Richard|R|Barr||Interior Designers|Interior Designer|21ID00042700|7/30/2009|9/30/2026|Plumberry Designs Inc.|137 Columbia Turnpike|Florham Park|NJ|07932|Morris|richard@plumberry.net|Active|
+RICHARD SCOTT OTTENS|Richard|Scott|Ottens||Interior Designers|Interior Designer|21ID00037200|4/14/2008|9/30/2026|201 E 15 Street|Apt 3E|New York|NY|10003|New York|rottens764@aol.com|Active|
+RICHARD T POTTER|RICHARD|T|POTTER||Interior Designers|Interior Designer|21ID00020800|10/4/2007|9/30/2026|410 Colonial Avenue||Union|NJ|07083|Union|rcpotter@potterarchitects.com|Active|
+RICHARD W ARZBERGER|Richard|W|Arzberger||Interior Designers|Interior Designer||||36 Bruce Road||Middletown|NJ|07701|Monmouth||Deleted|
+RINA HANNA|Rina||Hanna||Interior Designers|Interior Designer||||918 River Road||Fair Haven|NJ|07704|Monmouth||Deleted|
+ROBBIE J CONLEY|Robbie|J|Conley||Interior Designers|Interior Designer||||318 Elm Avenue||Woodbury Heights|NJ|08097|Gloucester||Deleted|
+ROBERT B KAMMERER|Robert|B|Kammerer||Interior Designers|Interior Designer||||39 Bingham Avenue||Rumson|NJ|07760|Monmouth||Deleted|
+ROBERT COZZARELLI|ROBERT||COZZARELLI||Interior Designers|Interior Designer|21ID00005400|12/15/2006|9/30/2026|37 Clearman Place||Belleville|NJ|07109|Essex|bob@cozzcirmarchitects.com|Active|
+ROBERT E SUSSNA|Robert|E|Sussna||Interior Designers|Interior Designer|21ID00028500|12/12/2007|9/30/2008|Sussna Architects PA|57 Raven Rock Road|Stockton|NJ|08559|Hunterdon||Inactive|
+ROBERT F BARRANGER|ROBERT|F|BARRANGER||Interior Designers|Interior Designer|21ID00026000|11/5/2007|9/30/2026|Cornerstone Architectural Group LLC|202 Hamilton Boulevard|South Plainfield|NJ|07080|Middlesex|barranger@cornerstoneag.com|Active|
+ROBERT F DESANTIS|Robert|F|DeSantis||Interior Designers|Interior Designer||||144 Marvin Road||Middletown|NJ|07748|Monmouth||Deleted|
+ROBERT GUARCELLO MENCARINI|Robert|Guarcello|Mencarini||Interior Designers|Interior Designer|21ID00021100|10/4/2007|9/30/2012|15 West Erie Avenue||Rutherford|NJ|07070|Bergen|robert@rgmaarchitecture.com|Inactive|
+ROBERT H REESE|Robert|H|Reese||Interior Designers|Interior Designer||||Norwood Kitchens Incorporated|49 Oak Street|Norwood|NJ|07648|Bergen||Deleted|
+ROBERT J GIACOMELLI|Robert|J|Giacomelli||Interior Designers|Interior Designer|21ID00043200|8/18/2009|9/30/2010|GLP Architects, Planners, Interior Design|230 Williams Avenue|Moorestown|NJ|08057|Burlington||Inactive|
+ROBERT K HOUSEAL|ROBERT|K|HOUSEAL||Interior Designers|Interior Designer|21ID00025400|11/5/2007|9/30/2026|412 Higgins Ave.||Brielle|NJ|08730|Monmouth||Active|
+ROBERT M LONGO|Robert|M|Longo||Interior Designers|Interior Designer|21ID00033300|3/13/2008|9/30/2026|413 Arlington Avenue||South Plainfield|NJ|07080|Middlesex|longo@cornerstoneag.com|Active|
+ROBERT P DEPIPPA|Robert|P|DePippa||Interior Designers|Interior Designer||||57 Kaufman Avenue||Little Ferry|NJ|07643|Bergen||Deleted|
+ROBERT SO|Robert||So||Interior Designers|Interior Designer||||Robert So Designs|19 Baltimore Street|Nutley|NJ|07110|Essex||Deleted|
+ROBERT W CHAMPY|Robert|W|Champy||Interior Designers|Interior Designer||||100 Deer Horn Court||Upper Saddle River|NJ|07458|Bergen||Pending|
+ROBERT W WILSON|Robert|W|Wilson||Interior Designers|Interior Designer||||9 Argo Lane||Northfield|NJ|08225|Atlantic||Withdrawn|
+ROBERTA A PECO-MATIS|Roberta|A|Peco-Matis||Interior Designers|Interior Designer|21ID00023800|10/29/2007|9/30/2024|8025 Black Horse Pike|Suite 107|Pleasantville|NJ|08232|Atlantic|rpm@mpmstudio.com|Expired|
+ROBERTA F GREEN|Roberta|F|Green||Interior Designers|Interior Designer|21ID00028400|12/12/2007|9/30/2026|60 Springhouse Road||Woodcliff Lake|NJ|07677|Bergen|robgr60@gmail.com|Active|
+ROBERTA I SLOAN|Roberta|I|Sloan||Interior Designers|Interior Designer|21ID00003700|11/30/2006|9/30/2026|Roberta I. Sloan Interior Design|46 Sturges Way|Princeton|NJ|08540|Mercer|sloanroberta@yahoo.com|Active|
+ROBERTA S RESNICK|Roberta|S|Resnick||Interior Designers|Interior Designer||||Design Concepts @ Princeton LLC|134 Summerhill Court|New Hope|PA|18938|Bucks||Deleted|
+ROBIN KLEHR AVIA|Robin|Klehr|Avia||Interior Designers|Interior Designer|21ID00016500|6/14/2007|9/30/2026|1700 Broadway|Suite 400|New York|NY|10019|New York|robin_klehr_avia@gensler.com|Active|
+ROBIN MANSFIELD|Robin||Mansfield||Interior Designers|Interior Designer||||62 Elm Road||Caldwell|NJ|07006|Essex||Deleted|
+ROBIN S SCHULTZ|Robin|S|Schultz||Interior Designers|Interior Designer|21ID00014300|6/6/2007|9/30/2026|79 Marion Place||Long Branch|NJ|07740|Monmouth|Robin@robinschultzinteriordesign.com|Active|
+ROBYN H SLATNICK|Robyn|H|Slatnick||Interior Designers|Interior Designer|21ID00010000|3/9/2007|9/30/2026|27 Benjamin Rush Lane||Princeton|NJ|08540|Mercer|rslatnick@bfifurniture.com|Active|
+ROCCO A MARIANNI|Rocco|A|Marianni||Interior Designers|Interior Designer||||Rocco Marianni Interior Designer, Inc.|40 Tanner Street|Haddonfield|NJ|08033|Camden||Denied|
+ROCCO CAMPANELLA|ROCCO||CAMPANELLA||Interior Designers|Interior Designer|21ID00022700|10/4/2007|9/30/2026|Architecture Plus PC|1130 Route 202 South B-5|Raritan|NJ|08869|Somerset|rcamp@architectplus.com|Active|
+ROGER CIRMINIELLO|ROGER||CIRMINIELLO||Interior Designers|Interior Designer|21ID00003800|11/30/2006|9/30/2026|59 North Spring Garden Avenue||Nutley|NJ|07110|Essex|rogerc@cozzcirmarchitects.com|Active|
+ROLANDO DELEON|Rolando||DeLeon||Interior Designers|Interior Designer||||68 Clinton Road||Fairfield|NJ|07004|Essex||Deleted|
+RONA J SPIEGEL|Rona|J|Spiegel||Interior Designers|Interior Designer|21ID00034900|3/27/2008|9/30/2026|2 Summit Street||Englewood Cliffs|NJ|07632|Bergen|rjsid@att.net|Active|
+RONALD J SULPIZIO|Ronald|J|Sulpizio||Interior Designers|Interior Designer||||LeMontage Incorporated|603 Haddonfield-Berlin Road|Voorhees|NJ|08043|Camden||Denied|
+RONALD N BENDIAN|Ronald|N|Bendian||Interior Designers|Interior Designer|21ID00004200|12/15/2006|9/30/2022|115 Franklin Turnpike|Suite 404|Mahwah|NJ|07430|Bergen|Ron@RonNathanInteriors.com|Expired|
+RONALD P TOBIA|Ronald|P|Tobia||Interior Designers|Interior Designer||||Kitchens Direct Incorporated|739 Route 206|Hillsborough|NJ|08844|Somerset||Deleted|
+ROSA J CUCCHIA|Rosa|J|Cucchia||Interior Designers|Interior Designer|21ID00003500|11/30/2006|9/30/2020|PO Box 101||Haddonfield|NJ|08033|Camden|rosa123@comcast.net|Expired|
+ROSALIND L GIBBS|Rosalind|L|Gibbs||Interior Designers|Interior Designer||||Drapery Encores LLC|1275 Bloomfield Avenue 2-11|Fairfield|NJ|07044|Essex||Deleted|
+ROSE G MILAZZO|Rose|G|Milazzo||Interior Designers|Interior Designer||||169 High Street||Nutley|NJ|07110|Essex||Deleted|
+ROSEMARIE RUBINIC TURNER|ROSEMARIE|RUBINIC|TURNER||Interior Designers|Interior Designer|21ID00022600|10/4/2007|9/30/2026|77 Hickory Drive||Oakland|NJ|07436|Bergen|turnerarch@gmail.com|Active|
+RUDY FABIANO|Rudy||Fabiano||Interior Designers|Interior Designer|21ID00032400|2/19/2008|9/30/2026|Fabiano Designs|6 South Fullerton Avenue|Montclair|NJ|07042|Essex|rudy@fabianodesigns.com|Active|
+RUSSELL A DINARDO|Russell|A|DiNardo||Interior Designers|Interior Designer|21ID00022800|10/4/2007|9/30/2026|ThinkForm Design Architect LLC|38 E Broad Street|Hopewell|NJ|08525|Mercer|Russell@ThinkFormArchitects.com|Active|
+RUTH A RICHARDSON|Ruth|A|Richardson||Interior Designers|Interior Designer||||17 Cable Court||Montville|NJ|07045|Morris||Deleted|
+S.J. L DOUGLAS|S.J.|L|DOUGLAS||Interior Designers|Interior Designer|21ID00028700|12/12/2007|9/30/2026|911 Bartlett Avenue||Linwood|NJ|08221|Atlantic|stefan.douglas@comcast.net|Active|
+SAGLINDA HALLET ROBERTS|Saglinda|Hallet|Roberts||Interior Designers|Interior Designer|21ID00042200|2/27/2009|9/30/2026|5559 Glenbrook RD||Stroudsburg|PA|18360|Monroe|shroberts512@gmail.com|Active|
+SALVATORE ANTHONY LAURO|Salvatore|Anthony|Lauro||Interior Designers|Interior Designer|21ID00027400|11/21/2007|9/30/2014|515 Warren Street||Scotch Plains|NJ|07076|Union|slauro10@gmail.com|Inactive|
+SAMANTHA ROSE KARACZUN|Samantha|Rose|Karaczun||Interior Designers|Interior Designer|21ID00052100|7/26/2024|9/30/2026|9 Wilson Ct||Manalapan|NJ|07726|Monmouth|skaraczun@yezziassociates.com|Active|
+SANDEE MARKWITH|Sandee||Markwith||Interior Designers|Interior Designer|21ID00045800|3/21/2011|9/30/2026|42 Woodside Terrace||West Orange|NJ|07052|Essex|sam@studio1200.com|Active|
+SANDRA D ELLIOTT|Sandra|D|Elliott||Interior Designers|Interior Designer|21ID00033400|3/13/2008|9/30/2012|Interiors Interiors Interiors Incorporated|886 Park Ave. Suite 103|Marco Island|FL|34145|Collier|sandy@interiorsinteriorsinteriors.com|Expired|
+SANDRA P LAMBERT|Sandra|P|Lambert||Interior Designers|Interior Designer|21ID00040700|11/7/2008|9/30/2026|240 Lackland Drive East||Middlesex|NJ|08846|Middlesex|slambert@rlmdes.com|Active|
+SANDY M BANKER|Sandy|M|Banker||Interior Designers|Interior Designer||||139 Beech Court||Glassboro|NJ|08028|Gloucester||Deleted|
+SARA A REIDMILLER|Sara|A|Reidmiller||Interior Designers|Interior Designer|21ID00050100|7/21/2021|9/30/2026|197 Edgewood Drive||Toms River|NJ|08755|Ocean|sara.a.reidmiller1@gmail.com|Active|
+SARA DJAZAYERI|Sara||Djazayeri||Interior Designers|Interior Designer|21ID00001400|11/28/2006|9/30/2026|Studio 360 Inc.|2500 Johnson Avenue|Bronx|NY|10463|Bronx|sara@studio360s.com|Active|
+SARAH SCOTT|Sarah||Scott||Interior Designers|Interior Designer|21ID00035900|4/3/2008|9/30/2026|190 Rutgers Place||Nutley|NJ|07110|Essex|sarahrhpscott@gmail.com|Active|
+SATOMI YOSHIDA-KATZ|Satomi||Yoshida-Katz||Interior Designers|Interior Designer||||YZDA / Yoshida + Zanon Design Atrium|22 McDonough Street|Montclair|NJ|07042|Essex||Pending|
+SCOTT CHARLES ENGLAND|SCOTT|CHARLES|ENGLAND||Interior Designers|Interior Designer|21ID00036900|4/14/2008|9/30/2026|456 High Street||Mount Holly|NJ|08060|Burlington|sce@ryebread.com|Active|
+SCOTT DAVID ABRAMOWITZ|Scott|David|Abramowitz||Interior Designers|Interior Designer|21ID00039800|10/8/2008|9/30/2016|25 Kingsley Street||West Orange|NJ|07052|Essex|sdabramo@comcast.net|Expired|
+SCOTT F LURIE|SCOTT|F|LURIE||Interior Designers|Interior Designer|21ID00014500|6/6/2007|9/30/2020|645 Lotus Avenue|645 Lotus Avenue|Oradell|NJ|07649|Bergen|slurie@sflarc.com|Expired|
+SCOTT LUTHERAN|Scott||Lutheran||Interior Designers|Interior Designer||||J. Scott Lutheran Design LLC|519 Easton Road|Riegelsville|PA|18077|Bucks||Deleted|
+SCOTT R SPIEZLE|Scott|R|Spiezle||Interior Designers|Interior Designer||||109 Shelly Lane||Morrisville|PA|19067|Bucks||Deleted|
+SHANNON K HALL|Shannon|K|Hall||Interior Designers|Interior Designer|21ID00023600|10/29/2007|9/30/2010|179 Scott Street||Charleston|SC|29492|Berkeley|shannon@shannonhalldesigns.com|Expired|
+SHANNON K MONTELEONE|Shannon|K|Monteleone||Interior Designers|Interior Designer||||1117 Ivanhoe Path||Manasquan|NJ|08736|Monmouth|shannonkmonteleone@gmail.com|Pending|
+SHARON L SHERMAN|Sharon|L|Sherman||Interior Designers|Interior Designer|21ID00034800|3/27/2008|9/30/2026|Thyme & Place Design LLC|385 Clinton Avenue|Wyckoff|NJ|07481|Bergen||Active|
+SHARON R DRAZNIN|Sharon|R|Draznin||Interior Designers|Interior Designer|21ID00017300|8/1/2007|9/30/2026|Sharon Draznin Interiors LLC|9 Oaklawn Road|Short Hills|NJ|07078|Essex|sharon@draznininteriors.com|Active|
+SHARON T NASH|Sharon|T|Nash||Interior Designers|Interior Designer||||624 Courtney Way||Mount Laurel|NJ|08054|Burlington|sharonnashdesign@gmail.com|Pending|
+SHAWN D PERRY|Shawn|D|Perry||Interior Designers|Interior Designer|21ID00031000|1/25/2008|9/30/2008|12 Beckett Street||Clayton|NJ|08312|Gloucester||Expired|
+SHEILA RICH|Sheila||Rich||Interior Designers|Interior Designer|21ID00003400|11/30/2006|9/30/2026|Sheila Rich Interiors LLC|1 Channel Drive|Monmouth Beach|NJ|07750|Monmouth|SHEILA@SHEILARICHINTERIORS.COM|Active|
+SHERIF Z MESSIHA|SHERIF|Z|MESSIHA||Interior Designers|Interior Designer|21ID00023300|10/29/2007|9/30/2010|24 Van Hise Drive||Perrineville|NJ|08535|Monmouth|messiha@optonline.net|Inactive|
+SHERRY L RUGGIERI|Sherry|L|Ruggieri||Interior Designers|Interior Designer|21ID00013400|4/20/2007|9/30/2024|215 Twin Lakes Drive||Mantua|NJ|08051|Gloucester|sherry.ruggieri@ruggieriandpartners.com|Expired|
+SHERYL ROBIN ROTHMAN|Sheryl|Robin|Rothman||Interior Designers|Interior Designer||||39 Austin Avenue||Somerset|NJ|08873|Somerset||Deleted|
+SIMONE KOUFAKIS|Simone||Koufakis||Interior Designers|Interior Designer||||9204 Tamarron Drive||Plainsboro|NJ|08536|Middlesex||Deleted|
+SIMONE TSIGOUNIS|SIMONE||TSIGOUNIS||Interior Designers|Interior Designer|21ID00008400|3/9/2007|9/30/2026|10 South Pond Road||Cresskill|NJ|07626|Bergen|stsigounis@alum.mit.edu|Active|
+SONDRA L HOWELL|Sondra|L|Howell||Interior Designers|Interior Designer|21ID00049900|3/4/2021|9/30/2026|55 Glen Ridge Avenue||Glen Ridge|NJ|07028|Essex|sondralee.howell@gmail.com|Active|
+SONU E MATHEW|Sonu|E|Mathew||Interior Designers|Interior Designer|21ID00019300|9/11/2007|9/30/2008|234 Claremont Avenue #6||Montclair|NJ|07042|Essex||Expired|
+STACEY D PRAVEC|Stacey|D|Pravec||Interior Designers|Interior Designer||||In Your Space LLC|544 Squaw Brook Road|North Haledon|NJ|07508|Passaic||Deleted|
+STACEY M SEXTON|Stacey|M|Sexton||Interior Designers|Interior Designer|21ID00045300|11/18/2010|9/30/2026|418 West Lincoln Ave||Oakhurst|NJ|07755|Monmouth|stacey@ssextondesigns.com|Active|
+STACEY RUHLE KLIESCH|STACEY|RUHLE|KLIESCH||Interior Designers|Interior Designer|21ID00013100|4/20/2007|9/30/2026|339 So. Van Dien Avenue||Ridgewood|NJ|07450|Bergen|stacey@srkarchitect.net|Active|
+STACY E MILLER|Stacy|E|Miller||Interior Designers|Interior Designer|21ID00049500|6/3/2019|9/30/2022|SJL Design Group|921 N. Riverfront  Blvd - Ste 100|Dallas|TX|75207|Dallas|stacym@sjldesigngroup.com|Expired|
+STEPHANIE L PACKIN|Stephanie|L|Packin||Interior Designers|Interior Designer||||12 Canterbury Court||Mendham|NJ|07945|Morris||Deleted|
+STEPHANIE P MUELLER|Stephanie|P|Mueller||Interior Designers|Interior Designer||||39 Oakwood Village - Apt 4||Flanders|NJ|07836|Morris|spaige711@gmail.com|Pending|
+STEPHEN A KINON|Stephen|A|Kinon||Interior Designers|Interior Designer||||114 Mountain Circle South||West Milford|NJ|07480|Passaic||Deleted|
+STEPHEN E LIS|Stephen|E|Lis||Interior Designers|Interior Designer|21ID00025700|11/5/2007|9/30/2026|21 Rosewood Trail||Long Valley|NJ|07853|Morris|lis.design.nj@gmail.com|Active|
+STEPHEN J CARLIDGE|STEPHEN|J|CARLIDGE||Interior Designers|Interior Designer|21ID00012400|4/20/2007|9/30/2010|Shore Point Architecture PA|108 South Main Street|Ocean Grove|NJ|07756|Monmouth||Expired|
+STEPHEN J KIMAK|Stephen|J|Kimak||Interior Designers|Interior Designer||||159 Spruce Mill Lane||Scotch Plains|NJ|07076|Union||Deleted|
+STEPHEN J SGRO|Stephen|J|Sgro||Interior Designers|Interior Designer|21ID00040800|11/7/2008|9/30/2016|418 Thomas Avenue||Riverton|NJ|08077|Burlington|ssgro@cscarchitects.com|Expired|
+STEPHEN JOHN MATLAGA|Stephen|John|Matlaga||Interior Designers|Interior Designer||||Distinctive Kitchens & Bath|60 E Hanover Avenue - Ste B5|Morris Plains|NJ|07950|Morris||Deleted|
+STEPHEN P ALUOTTO|Stephen|P|Aluotto||Interior Designers|Interior Designer|21ID00011100|4/20/2007|9/30/2026|NK Architects|95 Washington Streeet|Morristown|NJ|07960|Morris|aluottos@nkarchitects.com|Active|
+STEPHEN RADOSTI|STEPHEN||RADOSTI||Interior Designers|Interior Designer|21ID00043500|10/20/2009|9/30/2026|6 North Street||Robbinsville|NJ|08691|Mercer|steve@pranj.com|Active|
+STEVEN A WEIXLER|Steven|A|Weixler||Interior Designers|Interior Designer||||604 South Washington Square #1808||Philadelphia|PA|19106|Philadelphia||Deleted|
+STEVEN G PATRICK|Steven|G|Patrick||Interior Designers|Interior Designer|21ID00006800|12/15/2006|9/30/2026|10 Howell Street||Metuchen|NJ|08840|Middlesex|steve.ascendant@gmail.com|Active|
+STEVEN J LANE|Steven|J|Lane||Interior Designers|Interior Designer||||Contruction Design Technologies|761 Palmer Avenue|Holmdel|NJ|07733|Monmouth||Deleted|
+STEVEN M LEVY|Steven|M|Levy||Interior Designers|Interior Designer||||20 Windmill Drive||Morristown|NJ|07960|Morris||Denied|
+STEVEN R MARCHAK|Steven|R|Marchak||Interior Designers|Interior Designer|21ID00042800|7/30/2009|9/30/2026|SMA Interiors|PO BOX 204|Hazlet|NJ|07730|monmouth|smarchak@smainteriors.net|Active|
+STUART A SCHEPPS|Stuart|A|Schepps||Interior Designers|Interior Designer|21ID00034700|3/27/2008|9/30/2026|181 Long Hill Road|APT 2-13|Little Falls|NJ|07424|Passaic|saschepps@icloud.com|Active|
+SURA MALAGA-STRACHAN|Sura||Malaga-Strachan||Interior Designers|Interior Designer||||236 Holland Road||Holmdel|NJ|07733|Monmouth||Denied|
+SUSAN A HOPKINS|Susan|A|Hopkins||Interior Designers|Interior Designer|21ID00044900|3/22/2010|9/30/2016|Susan Hopkins Interior Design LLC|1000 Quinard Court|Ambler|PA|19002|Montgomery|susan@susan-hopkins.com|Expired|
+SUSAN BARBIERI|Susan||Barbieri||Interior Designers|Interior Designer|21ID00040900|11/18/2008|9/30/2026|Susan Barbieri Interior Design LLC|122 Sunrise Drive|Hawthorne|NJ|07506|Passaic|sbarbieri@sbinteriordesign.net|Active|
+SUSAN COLBERT SHAUB|Susan|Colbert|Shaub||Interior Designers|Interior Designer|21ID00038500|6/23/2008|9/30/2014|5 Horizon Road Apt. 603||Fort Lee|NJ|07024|Bergen||Inactive|
+SUSAN E TREBY|Susan|E|Treby||Interior Designers|Interior Designer||||Treby Spanedda Interiors|231 Greenwood Avenue|Midland Park|NJ|07432|Bergen||Deleted|
+SUSAN FLETCHER|Susan||Fletcher||Interior Designers|Interior Designer||||185 West Ridgewood Avenue||Ridgewood|NJ|07450|Bergen||Deleted|
+SUSAN G GROSS|Susan|G|Gross||Interior Designers|Interior Designer||||63 Hidden Glen Road||Upper Saddle River|NJ|07458|Bergen||Deleted|
+SUSAN KOWAL|Susan||Kowal||Interior Designers|Interior Designer||||834 River Road||Hillsborough|NJ|08844|Somerset||Pending|
+SUSAN L ARANN|Susan|L|Arann||Interior Designers|Interior Designer||||304 Bryson Avenue||Staten Island|NY|10314|Richmond||Deleted|
+SUSAN L MINIMAN|Susan|L|Miniman||Interior Designers|Interior Designer||||SLM Design & Interiors |335 Teetertown Road|Califon|NJ|07830|Hunterdon||Withdrawn|
+SUSAN L PITACCIO|Susan|L|Pitaccio||Interior Designers|Interior Designer|21ID00024600|10/29/2007|9/30/2010|674 East Passaic Avenue||Bloomfield|NJ|07003|Essex||Expired|
+SUSAN L QUICK|Susan|L|Quick||Interior Designers|Interior Designer|21ID00016400|6/14/2007|9/30/2026|Seven Pine Drive||Little Silver|NJ|07739|Monmouth|susan@slqdesign.com|Active|
+SUSAN M ALDRICH|Susan|M|Aldrich||Interior Designers|Interior Designer||||12 East Shore Trail||Sparta|NJ|07871|Sussex||Deleted|
+SUSAN M DEVANNEY|Susan|M|Devanney||Interior Designers|Interior Designer|21ID00003900|12/15/2006|9/30/2026|989 Kipling Road||Elizabeth|NJ|07208|Union|suedevanney@optonline.net|Active|
+SUSAN MARY LUDWICK|Susan|Mary|Ludwick||Interior Designers|Interior Designer|21ID00045100|5/14/2010|9/30/2026|7607 Long Beach Blvd||Harvey Cedars|NJ|08008|Ocean|sdodds25@comcast.net|Active|
+SUSAN MAURO|Susan||Mauro||Interior Designers|Interior Designer|21ID00000500|5/24/2006|9/30/2026|221 Miller Avenue||Branchburg|NJ|08876|Somerset|smauroerd@verizon.net|Active|
+SUSAN T SPANEDDA|Susan|T|Spanedda||Interior Designers|Interior Designer|21ID00015100|6/6/2007|9/30/2020|24 Bentley Drive||Franklin Lakes|NJ|07417|Bergen|trebyspanedda@optonline.net|Expired|
+SUZAN GLOBUS|Suzan||Globus||Interior Designers|Interior Designer|21ID00000200|5/24/2006|9/30/2022|PO BOx 6327||Fair Haven|NJ|07704|Monmouth|suzan@globusdesign.com|Inactive|
+SUZAN M. SANTIAGO|Suzan|M.|Santiago||Interior Designers|Interior Designer|21ID00001500|11/28/2006|9/30/2026|75 North Beverwyck Road|Suite B|Lake Hiawatha|NJ|07034|Morris|suzan@santiagodesigngroup.com|Active|
+SUZAN YENTEMA BIERLY|Suzan|Yentema|Bierly||Interior Designers|Interior Designer|21ID00012200|4/20/2007|9/30/2008|21 Brook Terrace||Fair Haven|NJ|07704|Monmouth|suzan@ionsolutions.com|Inactive|
+SUZANN B FALLON|Suzann|B|Fallon||Interior Designers|Interior Designer|21ID00022400|10/4/2007|9/30/2016|458 South Main Street||Hightstown|NJ|08520|Mercer||Deceased|
+SUZANNE BROWN|Suzanne||Brown||Interior Designers|Interior Designer|21ID00007500|12/15/2006|9/30/2026|19 Elm Place||Nutley|NJ|07110|Essex|sjhiggins3@verizon.net|Active|
+SUZANNE DI GERONIMO|SUZANNE||DI GERONIMO||Interior Designers|Interior Designer|21ID00004100|12/15/2006|9/30/2026|16 Beekman Place||Fair Lawn|NJ|07410|Bergen|sdigeronimo@digeronimo-pc.com|Active|
+SUZANNE M SAYEGH|Suzanne|M|Sayegh||Interior Designers|Interior Designer||||3701 Park Place||Springfield|NJ|07081|Union||Deleted|
+SUZETTE E DONLEAVY|Suzette|E|Donleavy||Interior Designers|Interior Designer||||10 Regent Drive||Shrewsbury|NJ|07702|Monmouth||Denied|
+SY S MAYERSON|Sy|S|Mayerson||Interior Designers|Interior Designer|21ID00012300|4/20/2007|9/30/2026|PO Box 5217||Somerset|NJ|08875|Somerset|maygroupin@aol.com|Active|
+SYDELL S MITTLER|Sydell|S|Mittler||Interior Designers|Interior Designer|21ID00035300|3/27/2008|9/30/2010|709 Natures Way||Franklin Lakes|NJ|07417|Bergen||Deceased|
+SYDNEY E JACOBS|Sydney|E|Jacobs||Interior Designers|Interior Designer|21ID00004300|12/15/2006|9/30/2012|25 Hazen Court||Wayne|NJ|07470|Passaic||Expired|
+SYLVIA STRAUSS|Sylvia||Strauss||Interior Designers|Interior Designer|21ID00015500|6/6/2007|9/30/2016|Design 3 Incorporated|315 Wearimus Road|Ho Ho Kus|NJ|07423|Bergen||Expired|
+TAMMY KAPLAN|Tammy||Kaplan||Interior Designers|Interior Designer|21ID00042900|7/30/2009|9/30/2026|Images In Design LLC|PO Box 396|Cranford|NJ|07016|Union|info@interiordesignernj.com|Active|
+TAMMY L STOUCHKO|Tammy|L|Stouchko||Interior Designers|Interior Designer|21ID00034600|3/19/2008|9/30/2026|50 Division Street|Suite 503|Somerville|NJ|08876|Somerset|tstouchko@ssparchitects.com|Active|
+TAYLOR RENÉE KLINE|Taylor|Renée|Kline||Interior Designers|Interior Designer||||601 11th Avenue, 2906|Apt. 2906|San Diego|CA|92101|CA|taylorkline14@gmail.com|Pending|
+TEAM7 TESTER|Team7||Tester||Interior Designers|Interior Designer|21ID00052900|6/16/2025|9/30/2026|Attn: Renewal Unit|124 Halsey Street|Newark|NJ|07101|Essex|malonec@dca.njoag.gov|Active|
+TERE BRESIN|Tere||Bresin||Interior Designers|Interior Designer|21ID00014900|6/6/2007|9/30/2026|551 VALLEY RD. #180||UPPER MONTCLAIR|NJ|07043|Essex|info@beretdsgn.com|Active|
+TERENCE A GOLDA|Terence|A|Golda||Interior Designers|Interior Designer|21ID00029200|1/25/2008|9/30/2018|49 John Ringo Road||Ringoes|NJ|08551|Hunterdon|tagoldaaia@gmail.com|Inactive|
+TERRI L YOUNGMAN|Terri|L|Youngman||Interior Designers|Interior Designer||||32 Tanager Court||Wayne|NJ|07470|Passaic||Deleted|
+THEODOR M RADOVICI|THEODOR|M|RADOVICI||Interior Designers|Interior Designer|21ID00002100|11/29/2006|9/30/2016|297 Brookside Avenue||Wyckoff|NJ|07481|Bergen||Expired|
+THEODORE BEKIARIDES|Theodore||Bekiarides||Interior Designers|Interior Designer|21ID00031600|1/25/2008|9/30/2008|225 Grand Avenue||Englewood|NJ|07631|Bergen||Expired|
+THERESA BLANCONE|Theresa||Blancone||Interior Designers|Interior Designer||||307 Van Orden Avenue||Leonia|NJ|07605|Bergen||Deleted|
+THERESA E GIULIANI|Theresa|E|Giuliani||Interior Designers|Interior Designer||||635 Spring Avenue||Ridgewood|NJ|07450|Bergen||Deleted|
+THERESA L BATTAGLIOTTI|Theresa|L|Battagliotti||Interior Designers|Interior Designer||||33 Markham Road||Edison|NJ|08817|Middlesex||Deleted|
+THERESA M DONOVAN|Theresa|M|Donovan||Interior Designers|Interior Designer||||4 Rockaway Avenue||Oakland|NJ|07436|Bergen||Deleted|
+THOMAS A GIEGERICH|Thomas|A|Giegerich||Interior Designers|Interior Designer|21ID00028800|12/12/2007|9/30/2016|128 Howell Avenue||Fords|NJ|08863|Middlesex|gieg@comcast.net|Expired|
+THOMAS B SWEENEY|Thomas|B|Sweeney||Interior Designers|Interior Designer||||26 S Westminster Drive||Southampton|NJ|08088|Burlington||Deleted|
+THOMAS BAIO|Thomas||Baio||Interior Designers|Interior Designer|21ID00007700|12/15/2006|9/30/2026|21 North Gate Road||Mendham|NJ|07945|Morris|tomoem@aol.com|Active|
+THOMAS J BERRY|Thomas|J|Berry||Interior Designers|Interior Designer||||46 Ridge Road||Hopewell|NJ|08525|Mercer||Deleted|
+THOMAS J MESUK|THOMAS|J|MESUK||Interior Designers|Interior Designer|21ID00025600|11/5/2007|9/30/2026|197 Valley Boulevard||Wood Ridge|NJ|07075|Bergen|tom@tjmarchitect.com|Active|
+THOMAS JOHN ANDRASZ|Thomas|John|Andrasz||Interior Designers|Interior Designer|21ID00007900|12/15/2006|9/30/2026|14 Kendal Avenue||Maplewood|NJ|07040|Essex|housewizard@aol.com|Active|
+THOMAS M BAUER|Thomas|M|Bauer||Interior Designers|Interior Designer||||Bauer Riley Design Group|135 Fort Lee Road, Suite 202|Leonia|NJ|07605|Bergen||Deleted|
+THOMAS M QUINN|Thomas|M|Quinn||Interior Designers|Interior Designer|21ID00021800|10/4/2007|9/30/2016|50 Cliffwood Road||Chester|NJ|07930|Morris|mike@interiorsunlimited.com|Expired|
+THOMAS MAKRIS|THOMAS||MAKRIS||Interior Designers|Interior Designer|21ID00015800|6/6/2007|9/30/2026|7 Marc Drive||Sussex|NJ|07461|Sussex|thanostunes@gmail.com|Active|
+THOMAS P ROWE|THOMAS|P|ROWE||Interior Designers|Interior Designer|21ID00005900|12/15/2006|9/30/2026|183 Birch Avenue||Princeton|NJ|08540|Mercer|trowe@michaelgraves.com|Active|
+THOMAS R POTTER|THOMAS|R|POTTER||Interior Designers|Interior Designer|21ID00020600|10/4/2007|9/30/2026|1308 Hickory Drive||Basking Ridge|NJ|07920|Somerset|trpotter@potterarchitects.com|Active|
+THOMAS W SANTARSIERO|Thomas|W|Santarsiero||Interior Designers|Interior Designer||||15 Crest Hill Road||Verona|NJ|07044|Essex||Deleted|
+TIFFANI L LINK|Tiffani|L|Link||Interior Designers|Interior Designer|21ID00049700|11/9/2020|9/30/2024|4537 NE Sherwood Drive||Lees Summit|MO|64064|Jackson|tlink@burnsmcd.com|Expired|
+TIFFANY CUCURO|Tiffany||Cucuro||Interior Designers|Interior Designer|21ID00051000|4/14/2023|9/30/2026|256 Colfax Road||Wayne|NJ|07470|Passaic|tcaura@gmail.com|Active|
+TIFFANY M ROSS|Tiffany|M|Ross||Interior Designers|Interior Designer|21ID00049100|3/14/2018|9/30/2026|Shlemmer Algaze Associates|2806 Pierce Street|Wall|NJ|07719|Monmouth|ross.m.tiffany@gmail.com|Active|
+TIMOTHY P KLESSE|TIMOTHY|P|KLESSE||Interior Designers|Interior Designer|21ID00003000|11/30/2006|9/30/2026|38 Chatham rd||Short Hills|NJ|07078|Essex|tim@klesse.com|Active|
+TOMASZ M RYBAK|Tomasz|M|Rybak||Interior Designers|Interior Designer|21ID00026700|11/21/2007|9/30/2026|15 West Erie Ave||Rutherford|NJ|07070|Bergen||Active|
+TRACEY KASPER|Tracey||Kasper||Interior Designers|Interior Designer|21ID00039200|8/26/2008|9/30/2012|116 Demarest Road||Bloomingdale|NJ|07403|Passaic||Expired|
+TRACEY STEPHENS|Tracey||Stephens||Interior Designers|Interior Designer|21ID00036400|4/8/2008|9/30/2026|Tracey Stephens Interior Design Inc.|26 Park Street, Suite 2004|Montclair|NJ|07042|Essex|tracey@traceystephens.com|Active|
+TRACIE E FELDMAN|Tracie|E|Feldman||Interior Designers|Interior Designer|21ID00019100|9/11/2007|9/30/2026|1307 Town Center  Way||Livingston|NJ|07039|Essex|nsfmd3@gmail.com|Active|
+TRACY A CRAIG-PACI|Tracy|A|Craig-Paci||Interior Designers|Interior Designer|21ID00047600|8/19/2014|9/30/2026|262 Mullica Hill Rd||Mullica Hill|NJ|08062|Gloucester|tcp@tkstudioarch.com|Active|
+UNA B O'NEILL|Una|B|O'Neill||Interior Designers|Interior Designer||||401 Kinderkamack Road||Westwood|NJ|07675|Bergen||Deleted|
+VALARIE L DAVIS|Valarie|L|Davis||Interior Designers|Interior Designer||||420 Accolon Court||Mantua|NJ|08051|Gloucester||Deleted|
+VALERIE M VALMAS|Valerie|M|Valmas||Interior Designers|Interior Designer|21ID00005300|12/15/2006|9/30/2008|160 Overlook Avenue - Apt 12d||Hackensack|NJ|07601|Bergen||Expired|
+VAN B BOHANNON|Van|B|Bohannon||Interior Designers|Interior Designer||||710 Amsterdam Avenue|Apt. 3A|New York|NY|10025|New York||Deleted|
+VANESSA M DELEON|Vanessa|M|DeLeon||Interior Designers|Interior Designer||||934 1/2 River Road||Edgewater|NJ|07020|Bergen||Deleted|
+VATCHE SIMONIAN|Vatche||Simonian||Interior Designers|Interior Designer|21ID00024100|10/29/2007|9/30/2026|200 Chambers St|26F|New York|NY|10007|New York|vatche@vatchesimonian.com|Active|
+VICKEY KULAGA|Vickey||Kulaga||Interior Designers|Interior Designer||||175 Topaz Drive||Freehold|NJ|07728|Monmouth||Deleted|
+VINCENT F WOLK|VINCENT|F|WOLK||Interior Designers|Interior Designer|21ID00030200|1/25/2008|9/30/2026|5 Saratoga Avenue||Bound Brook|NJ|08805|Somerset|vince@longopartners.com|Active|
+VINCENT J PICONE|Vincent|J|Picone||Interior Designers|Interior Designer|21ID00019500|9/11/2007|9/30/2026|6 Stanley Place||Far Hills|NJ|07931|Somerset|vjpicone@me.com|Active|
+VINCENT P PUCILLO|Vincent|P|Pucillo||Interior Designers|Interior Designer||||El Taller Colaborativo PC|550 Broad Street|Newark|NJ|07102|Essex||Deleted|
+VIRGINIA H ZONFRILLI|Virginia|H|Zonfrilli||Interior Designers|Interior Designer|21ID00006700|12/15/2006|9/30/2026|3 Barkman Way||Chester|NJ|07930|Morris|gzonfrilli@vhzdesign.com|Active|
+VIVIANE J ROWAN|Viviane|J|Rowan||Interior Designers|Interior Designer||||Viviane Rowan Design LLC|55 Fiddlers Creek Road|Titusville|NJ|08560|Mercer||Deleted|
+WALTER B PETERSON|Walter|B|Peterson||Interior Designers|Interior Designer||||604 South Washington Square #1014||Philadelphia|PA|19103|Philadelphia||Deleted|
+WALTER J KNEIS|Walter|J|Kneis||Interior Designers|Interior Designer|21ID00033600|3/17/2008|9/30/2026|NK Architects|95 Washington St|Morristown|NJ|07960|Morris|kneisw@nkarchitects.com|Active|
+WAYNE M LERMAN|Wayne|M|Lerman||Interior Designers|Interior Designer|21ID00020500|10/4/2007|9/30/2012|22 East Bergen Place||Red Bank|NJ|07701|Monmouth||Expired|
+WAYNE M LERMAN|Wayne|M|Lerman||Interior Designers|Interior Designer||||W. Lerman Architecture|121 Route 36|West Long Branch|NJ|07764|Monmouth||Reinstatement Pending|
+WILLIAM A MATHES|WILLIAM|A|MATHES||Interior Designers|Interior Designer|21ID00043600|12/10/2009|9/30/2026|351 First  Street||Westfield|NJ|07090|Union|william.mathes@altran.com|Active|
+WILLIAM D SCHMITZ|William|D|Schmitz||Interior Designers|Interior Designer|21ID00018800|9/11/2007|9/30/2026|47 Pine Way||New Providence|NJ|07974|Union|pinehill@comcast.net|Active|
+WILLIAM G BROWN|William|G|Brown||Interior Designers|Interior Designer||||William G Brown Architects|241 Madison Avenue|Wyckoff|NJ|07481|Bergen||Deleted|
+WILLIAM M VANWYK|WILLIAM|M|VANWYK||Interior Designers|Interior Designer|21ID00014600|6/6/2007|9/30/2014|550 First Street||Westfield|NJ|07090|Union|william_vanwyk@eiassociates.com|Expired|
+WILLIAM R CORFIELD JR|William|R|Corfield Jr||Interior Designers|Interior Designer|21ID00029400|1/25/2008|9/30/2026|3 Oxford Way||Port Murray|NJ|07865|Warren|wrcorfield@gmail.com|Active|
+WILLIAM R MILLER III|William|R|Miller III||Interior Designers|Interior Designer||||15 Parker Avenue||Fair Haven|NJ|07704|Monmouth||Pending|
+WILLIAM R RYAN JR|WILLIAM|R|RYAN JR||Interior Designers|Interior Designer|21ID00026100|11/5/2007|9/30/2026|30 Hickson Drive||New Providence|NJ|07974|Union|bill@longopartners.com|Active|
+WILLIAM S MANDARA|William|S|Mandara||Interior Designers|Interior Designer|21ID00011700|4/20/2007|9/30/2010|394 Abbott Road||Paramus|NJ|07652|Bergen|william.mandara@tscdesign.com|Expired|
+WILLIAM T SMITH|William|T|Smith||Interior Designers|Interior Designer|21ID00005000|12/15/2006|9/30/2016|50 Mohawk Trail||Medford|NJ|08055|Burlington||Inactive|
+YOGESH B MISTRY|YOGESH|B|MISTRY||Interior Designers|Interior Designer|21ID00033500|3/13/2008|9/30/2026|96 Connelly Avenue||Budd Lake|NJ|07828|Morris|ym@mistrydesignllc.com|Active|
+YOSHITA Y CHANDRANI|Yoshita|Y|Chandrani||Interior Designers|Interior Designer|21ID00031900|1/25/2008|9/30/2026|81 Elsie Drive||Plainsboro|NJ|08536|Middlesex|yoshita.c@studioartform.com|Active|
+YVONNE BONCZA DEBSKI|Yvonne|Boncza|Debski||Interior Designers|Interior Designer|21ID00029700|1/25/2008|9/30/2014|47 Brighton Terrace||Wayne|NJ|07470|Passaic|yvonnedebski@gmail.com|Expired|
